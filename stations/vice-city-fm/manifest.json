@@ -1,0 +1,2947 @@
+{
+  "id": "vice-city-fm",
+  "name": "Vice City FM",
+  "tagline": "80s Classics & Synth",
+  "frequency": "101.5 FM",
+  "accent": "#C4A5FF",
+  "artwork": "stations/vice-city-fm/artwork-512.png",
+  "tracks": [
+    {
+      "id": "track-1790",
+      "code": "1790",
+      "artist": "A Flock Of Seagulls",
+      "title": "Wishing (If I Had A Photograph Of You)",
+      "file": "stations/vice-city-fm/audio/tracks/1790-a-flock-of-seagulls-wishing-if-i-had-a-photograph-of-you.m4a",
+      "duration": 328.7,
+      "intros": [
+        "dj-intro-a-flock-of-seagulls-wishing-if-i-had-a-photograph-of-you-01"
+      ],
+      "outros": [
+        "dj-outro-a-flock-of-seagulls-wishing-if-i-had-a-photograph-of-you-01"
+      ],
+      "album": "Wishing (If I Had A Photograph Of You)",
+      "appleMusicUrl": "https://music.apple.com/us/album/wishing-if-i-had-a-photograph-of-you-extended-remix/1823100949?i=1823100950&uo=4"
+    },
+    {
+      "id": "track-1662",
+      "code": "1662",
+      "artist": "Abc",
+      "title": "Vanity Kills",
+      "file": "stations/vice-city-fm/audio/tracks/1662-abc-vanity-kills.m4a",
+      "duration": 209.22,
+      "intros": [
+        "dj-intro-abc-vanity-kills-01"
+      ],
+      "outros": [
+        "dj-outro-abc-vanity-kills-01"
+      ],
+      "album": "Look of Love: The Very Best of ABC",
+      "appleMusicUrl": "https://music.apple.com/us/album/vanity-kills/1440931128?i=1440932182&uo=4"
+    },
+    {
+      "id": "track-1663",
+      "code": "1663",
+      "artist": "Alexander O'Neal",
+      "title": "Fake",
+      "file": "stations/vice-city-fm/audio/tracks/1663-alexander-o-neal-fake.m4a",
+      "duration": 218.97,
+      "intros": [
+        "dj-intro-alexander-o-neal-fake-01"
+      ],
+      "outros": [
+        "dj-outro-alexander-o-neal-fake-01"
+      ],
+      "album": "Hearsay",
+      "appleMusicUrl": "https://music.apple.com/us/album/fake/1425171863?i=1425172545&uo=4"
+    },
+    {
+      "id": "track-1668",
+      "code": "1668",
+      "artist": "Belouis Some",
+      "title": "Imagination",
+      "file": "stations/vice-city-fm/audio/tracks/1668-belouis-some-imagination.m4a",
+      "duration": 207.06,
+      "intros": [],
+      "outros": [],
+      "album": "Some People",
+      "appleMusicUrl": "https://music.apple.com/us/album/imagination/690816094?i=690816102&uo=4"
+    },
+    {
+      "id": "track-1733",
+      "code": "1733",
+      "artist": "Big Audio Dynamite",
+      "title": "E=MC2",
+      "file": "stations/vice-city-fm/audio/tracks/1733-big-audio-dynamite-e-mc2.m4a",
+      "duration": 354.41,
+      "intros": [
+        "dj-intro-big-audio-dynamite-e-mc2-01"
+      ],
+      "outros": [
+        "dj-outro-big-audio-dynamite-e-mc2-01"
+      ],
+      "album": "Planet BAD: Greatest Hits",
+      "appleMusicUrl": "https://music.apple.com/us/album/e-mc2/194023958?i=194024078&uo=4"
+    },
+    {
+      "id": "track-1601",
+      "code": "1601",
+      "artist": "Billy Idol",
+      "title": "Flesh For Fantasy",
+      "file": "stations/vice-city-fm/audio/tracks/1601-billy-idol-flesh-for-fantasy.m4a",
+      "duration": 271.17,
+      "intros": [
+        "dj-intro-billy-idol-flesh-for-fantasy-01"
+      ],
+      "outros": [
+        "dj-outro-billy-idol-flesh-for-fantasy-01"
+      ],
+      "album": "Rebel Yell",
+      "appleMusicUrl": "https://music.apple.com/us/album/flesh-for-fantasy/1440901660?i=1440902031&uo=4"
+    },
+    {
+      "id": "track-1628",
+      "code": "1628",
+      "artist": "Billy Ocean",
+      "title": "Loverboy",
+      "file": "stations/vice-city-fm/audio/tracks/1628-billy-ocean-loverboy.m4a",
+      "duration": 311.47,
+      "intros": [
+        "dj-intro-billy-ocean-loverboy-01"
+      ],
+      "outros": [
+        "dj-outro-billy-ocean-loverboy-01"
+      ],
+      "album": "Suddenly (Expanded Edition)",
+      "appleMusicUrl": "https://music.apple.com/us/album/loverboy/459720412?i=459720621&uo=4"
+    },
+    {
+      "id": "track-1670",
+      "code": "1670",
+      "artist": "Blancmange",
+      "title": "Don't Tell Me",
+      "file": "stations/vice-city-fm/audio/tracks/1670-blancmange-don-t-tell-me.m4a",
+      "duration": 197.91,
+      "intros": [
+        "dj-intro-blancmange-don-t-tell-me-01"
+      ],
+      "outros": [
+        "dj-outro-blancmange-don-t-tell-me-01"
+      ],
+      "album": "",
+      "appleMusicUrl": "https://music.apple.com/us/search?term=Blancmange+Don%27t+Tell+Me"
+    },
+    {
+      "id": "track-1734",
+      "code": "1734",
+      "artist": "Bryan Ferry",
+      "title": "Kiss And Tell",
+      "file": "stations/vice-city-fm/audio/tracks/1734-bryan-ferry-kiss-and-tell.m4a",
+      "duration": 263.1,
+      "intros": [
+        "dj-intro-bryan-ferry-kiss-and-tell-01"
+      ],
+      "outros": [
+        "dj-outro-bryan-ferry-kiss-and-tell-01"
+      ],
+      "album": "Kiss and Tell - EP",
+      "appleMusicUrl": "https://music.apple.com/us/album/kiss-and-tell-7-edit/1645515619?i=1645515621&uo=4"
+    },
+    {
+      "id": "track-1602",
+      "code": "1602",
+      "artist": "Change",
+      "title": "Searching",
+      "file": "stations/vice-city-fm/audio/tracks/1602-change-searching.m4a",
+      "duration": 461.12,
+      "intros": [
+        "dj-intro-change-searching-01"
+      ],
+      "outros": [
+        "dj-outro-change-searching-01"
+      ],
+      "album": "The Glow of Love",
+      "appleMusicUrl": "https://music.apple.com/us/album/searching-lp-version/63607785?i=63607769&uo=4"
+    },
+    {
+      "id": "track-1674",
+      "code": "1674",
+      "artist": "China Crisis",
+      "title": "Working With Fire And Steel",
+      "file": "stations/vice-city-fm/audio/tracks/1674-china-crisis-working-with-fire-and-steel.m4a",
+      "duration": 214.89,
+      "intros": [],
+      "outros": [
+        "dj-outro-china-crisis-working-with-fire-and-steel-01"
+      ],
+      "album": "",
+      "appleMusicUrl": "https://music.apple.com/us/search?term=China+Crisis+Working+With+Fire+And+Steel"
+    },
+    {
+      "id": "track-1712",
+      "code": "1712",
+      "artist": "Culture Club",
+      "title": "Miss Me Blind",
+      "file": "stations/vice-city-fm/audio/tracks/1712-culture-club-miss-me-blind.m4a",
+      "duration": 271.23,
+      "intros": [],
+      "outros": [],
+      "album": "Colour By Numbers",
+      "appleMusicUrl": "https://music.apple.com/us/album/miss-me-blind/724214023?i=724214062&uo=4"
+    },
+    {
+      "id": "track-1675",
+      "code": "1675",
+      "artist": "Curiosity Killed The Cat",
+      "title": "Name And Number",
+      "file": "stations/vice-city-fm/audio/tracks/1675-curiosity-killed-the-cat-name-and-number.m4a",
+      "duration": 224.92,
+      "intros": [],
+      "outros": [],
+      "album": "Very Best",
+      "appleMusicUrl": "https://music.apple.com/us/album/name-and-number/1846353430?i=1846353606&uo=4"
+    },
+    {
+      "id": "track-1608",
+      "code": "1608",
+      "artist": "Daryl Hall & John Oates",
+      "title": "Crime Pays",
+      "file": "stations/vice-city-fm/audio/tracks/1608-daryl-hall-and-john-oates-crime-pays.m4a",
+      "duration": 246.12,
+      "intros": [
+        "dj-intro-daryl-hall-and-john-oates-crime-pays-01"
+      ],
+      "outros": [
+        "dj-outro-daryl-hall-and-john-oates-crime-pays-01"
+      ],
+      "album": "Hall and Oates - The Collection",
+      "appleMusicUrl": "https://music.apple.com/us/album/crime-pays-remastered/284761784?i=284762029&uo=4"
+    },
+    {
+      "id": "track-1632",
+      "code": "1632",
+      "artist": "Depeche Mode",
+      "title": "People Are People",
+      "file": "stations/vice-city-fm/audio/tracks/1632-depeche-mode-people-are-people.m4a",
+      "duration": 208.34,
+      "intros": [
+        "dj-intro-depeche-mode-people-are-people-01"
+      ],
+      "outros": [
+        "dj-outro-depeche-mode-people-are-people-01"
+      ],
+      "album": "Some Great Reward (Deluxe)",
+      "appleMusicUrl": "https://music.apple.com/us/album/people-are-people/665413158?i=665414308&uo=4"
+    },
+    {
+      "id": "track-1634",
+      "code": "1634",
+      "artist": "Donna Summer",
+      "title": "She Works Hard For The Money",
+      "file": "stations/vice-city-fm/audio/tracks/1634-donna-summer-she-works-hard-for-the-money.m4a",
+      "duration": 307.82,
+      "intros": [
+        "dj-intro-donna-summer-she-works-hard-for-the-money-01"
+      ],
+      "outros": [
+        "dj-outro-donna-summer-she-works-hard-for-the-money-01"
+      ],
+      "album": "She Works Hard For The Money (DJ John Michael Peloton Remixes) - EP",
+      "appleMusicUrl": "https://music.apple.com/us/album/she-works-hard-for-the-money-dj-john-michael-peloton-remix/1734277677?i=1734277682&uo=4"
+    },
+    {
+      "id": "track-1605",
+      "code": "1605",
+      "artist": "Donna Summer",
+      "title": "State Of Independence",
+      "file": "stations/vice-city-fm/audio/tracks/1605-donna-summer-state-of-independence.m4a",
+      "duration": 339.5,
+      "intros": [
+        "dj-intro-donna-summer-state-of-independence-01",
+        "dj-intro-donna-summer-state-of-independence-02",
+        "dj-intro-donna-summer-state-of-independence-03"
+      ],
+      "outros": [
+        "dj-outro-donna-summer-state-of-independence-01",
+        "dj-outro-donna-summer-state-of-independence-02",
+        "dj-outro-donna-summer-state-of-independence-03"
+      ],
+      "album": "Donna Summer",
+      "appleMusicUrl": "https://music.apple.com/us/album/state-of-independence/1587041300?i=1587041659&uo=4"
+    },
+    {
+      "id": "track-1677",
+      "code": "1677",
+      "artist": "Echo & The Bunnymen",
+      "title": "Lips Like Sugar",
+      "file": "stations/vice-city-fm/audio/tracks/1677-echo-and-the-bunnymen-lips-like-sugar.m4a",
+      "duration": 279.08,
+      "intros": [
+        "dj-intro-echo-and-the-bunnymen-lips-like-sugar-01"
+      ],
+      "outros": [
+        "dj-outro-echo-and-the-bunnymen-lips-like-sugar-01"
+      ],
+      "album": "",
+      "appleMusicUrl": "https://music.apple.com/us/search?term=Echo+%26+The+Bunnymen+Lips+Like+Sugar"
+    },
+    {
+      "id": "track-1678",
+      "code": "1678",
+      "artist": "Elton John",
+      "title": "Kiss The Bride",
+      "file": "stations/vice-city-fm/audio/tracks/1678-elton-john-kiss-the-bride.m4a",
+      "duration": 250.99,
+      "intros": [
+        "dj-intro-elton-john-kiss-the-bride-01"
+      ],
+      "outros": [
+        "dj-outro-elton-john-kiss-the-bride-01"
+      ],
+      "album": "Diamonds (Deluxe)",
+      "appleMusicUrl": "https://music.apple.com/us/album/kiss-the-bride-remastered/1652668529?i=1652669456&uo=4"
+    },
+    {
+      "id": "track-1635",
+      "code": "1635",
+      "artist": "Erasure",
+      "title": "Sometimes",
+      "file": "stations/vice-city-fm/audio/tracks/1635-erasure-sometimes.m4a",
+      "duration": 205.91,
+      "intros": [
+        "dj-intro-erasure-sometimes-01"
+      ],
+      "outros": [
+        "dj-outro-erasure-sometimes-01"
+      ],
+      "album": "Pop! - The First 20 Hits",
+      "appleMusicUrl": "https://music.apple.com/us/album/sometimes/306629461?i=306629577&uo=4"
+    },
+    {
+      "id": "track-1679",
+      "code": "1679",
+      "artist": "Feargal Sharkey",
+      "title": "A Good Heart",
+      "file": "stations/vice-city-fm/audio/tracks/1679-feargal-sharkey-a-good-heart.m4a",
+      "duration": 271.23,
+      "intros": [
+        "dj-intro-feargal-sharkey-a-good-heart-01"
+      ],
+      "outros": [
+        "dj-outro-feargal-sharkey-a-good-heart-01"
+      ],
+      "album": "Feargal Sharkey",
+      "appleMusicUrl": "https://music.apple.com/us/album/a-good-heart/724348924?i=724349119&uo=4"
+    },
+    {
+      "id": "track-1680",
+      "code": "1680",
+      "artist": "Fine Young Cannibals",
+      "title": "Good Thing",
+      "file": "stations/vice-city-fm/audio/tracks/1680-fine-young-cannibals-good-thing.m4a",
+      "duration": 187.97,
+      "intros": [],
+      "outros": [
+        "dj-outro-fine-young-cannibals-good-thing-01"
+      ],
+      "album": "The Finest",
+      "appleMusicUrl": "https://music.apple.com/us/album/good-thing/1621292505?i=1621292626&uo=4"
+    },
+    {
+      "id": "track-1743",
+      "code": "1743",
+      "artist": "Fox The Fox",
+      "title": "Precious Little Diamond",
+      "file": "stations/vice-city-fm/audio/tracks/1743-fox-the-fox-precious-little-diamond.m4a",
+      "duration": 291.8,
+      "intros": [
+        "dj-intro-fox-the-fox-precious-little-diamond-01"
+      ],
+      "outros": [
+        "dj-outro-fox-the-fox-precious-little-diamond-01"
+      ],
+      "album": "Collections: Fox the Fox",
+      "appleMusicUrl": "https://music.apple.com/us/album/precious-little-diamond/403946093?i=403946094&uo=4"
+    },
+    {
+      "id": "track-1637",
+      "code": "1637",
+      "artist": "Genesis",
+      "title": "Land Of Confusion",
+      "file": "stations/vice-city-fm/audio/tracks/1637-genesis-land-of-confusion.m4a",
+      "duration": 278.14,
+      "intros": [],
+      "outros": [],
+      "album": "Invisible Touch (2007 Remaster)",
+      "appleMusicUrl": "https://music.apple.com/us/album/land-of-confusion-2007-remaster/396483774?i=396483791&uo=4"
+    },
+    {
+      "id": "track-1684",
+      "code": "1684",
+      "artist": "Howard Jones",
+      "title": "Things Can Only Get Better",
+      "file": "stations/vice-city-fm/audio/tracks/1684-howard-jones-things-can-only-get-better.m4a",
+      "duration": 217.15,
+      "intros": [
+        "dj-intro-howard-jones-things-can-only-get-better-01"
+      ],
+      "outros": [
+        "dj-outro-howard-jones-things-can-only-get-better-01"
+      ],
+      "album": "Dream Into Action",
+      "appleMusicUrl": "https://music.apple.com/us/album/things-can-only-get-better/1760579324?i=1760579480&uo=4"
+    },
+    {
+      "id": "track-1686",
+      "code": "1686",
+      "artist": "Information Society",
+      "title": "What's On Your Mind (Pure Energy)",
+      "file": "stations/vice-city-fm/audio/tracks/1686-information-society-what-s-on-your-mind-pure-energy.m4a",
+      "duration": 270.51,
+      "intros": [
+        "dj-intro-information-society-what-s-on-your-mind-pure-energy-01"
+      ],
+      "outros": [
+        "dj-outro-information-society-what-s-on-your-mind-pure-energy-01"
+      ],
+      "album": "What's on Your Mind (Pure Energy)",
+      "appleMusicUrl": "https://music.apple.com/us/album/whats-on-your-mind-pure-energy-sugarpussy-psychic-funk-mix/1604629807?i=1604629812&uo=4"
+    },
+    {
+      "id": "track-1688",
+      "code": "1688",
+      "artist": "Jellybean Ft. Elisa Fiorillo",
+      "title": "Who Found Who",
+      "file": "stations/vice-city-fm/audio/tracks/1688-jellybean-ft-elisa-fiorillo-who-found-who.m4a",
+      "duration": 282.52,
+      "intros": [
+        "dj-intro-jellybean-ft-elisa-fiorillo-who-found-who-01"
+      ],
+      "outros": [
+        "dj-outro-jellybean-ft-elisa-fiorillo-who-found-who-01"
+      ],
+      "album": "Just Visiting This Planet",
+      "appleMusicUrl": "https://music.apple.com/us/album/who-found-who-feat-elisa-fiorillo/1450969537?i=1450969552&uo=4"
+    },
+    {
+      "id": "track-1645",
+      "code": "1645",
+      "artist": "Jermaine Stewart",
+      "title": "We Don't Have To Take Our Clothes Off",
+      "file": "stations/vice-city-fm/audio/tracks/1645-jermaine-stewart-we-don-t-have-to-take-our-clothes-off.m4a",
+      "duration": 238.87,
+      "intros": [],
+      "outros": [],
+      "album": "Frantic Romantic",
+      "appleMusicUrl": "https://music.apple.com/us/album/we-dont-have-to-take-our-clothes-off/714697907?i=714697997&uo=4"
+    },
+    {
+      "id": "track-1609",
+      "code": "1609",
+      "artist": "Joe Jackson",
+      "title": "Steppin' Out",
+      "file": "stations/vice-city-fm/audio/tracks/1609-joe-jackson-steppin-out.m4a",
+      "duration": 242.03,
+      "intros": [
+        "dj-intro-joe-jackson-steppin-out-01"
+      ],
+      "outros": [
+        "dj-outro-joe-jackson-steppin-out-01"
+      ],
+      "album": "Steppin' Out: The Very Best of Joe Jackson",
+      "appleMusicUrl": "https://music.apple.com/us/album/steppin-out/1435502598?i=1435502785&uo=4"
+    },
+    {
+      "id": "track-1717",
+      "code": "1717",
+      "artist": "Johnny Hates Jazz",
+      "title": "Shattered Dreams",
+      "file": "stations/vice-city-fm/audio/tracks/1717-johnny-hates-jazz-shattered-dreams.m4a",
+      "duration": 193.0,
+      "intros": [
+        "dj-intro-johnny-hates-jazz-shattered-dreams-01"
+      ],
+      "outros": [
+        "dj-outro-johnny-hates-jazz-shattered-dreams-01"
+      ],
+      "album": "Turn Back the Clock (Remastered)",
+      "appleMusicUrl": "https://music.apple.com/us/album/shattered-dreams/714893506?i=714893510&uo=4"
+    },
+    {
+      "id": "track-1610",
+      "code": "1610",
+      "artist": "Kano",
+      "title": "Another Life",
+      "file": "stations/vice-city-fm/audio/tracks/1610-kano-another-life.m4a",
+      "duration": 422.59,
+      "intros": [
+        "dj-intro-kano-another-life-01"
+      ],
+      "outros": [
+        "dj-outro-kano-another-life-01"
+      ],
+      "album": "Another Life",
+      "appleMusicUrl": "https://music.apple.com/us/album/another-life/1721254501?i=1721254511&uo=4"
+    },
+    {
+      "id": "track-2382",
+      "code": "2382",
+      "artist": "Kenny Loggins",
+      "title": "I'm Alright",
+      "file": "stations/vice-city-fm/audio/tracks/2382-kenny-loggins-i-m-alright.m4a",
+      "duration": 215.98,
+      "intros": [],
+      "outros": [],
+      "album": "The Essential Kenny Loggins",
+      "appleMusicUrl": "https://music.apple.com/us/album/im-alright-theme-from-caddyshack/1058077856?i=1058078797&uo=4"
+    },
+    {
+      "id": "track-1751",
+      "code": "1751",
+      "artist": "Laid Back",
+      "title": "Bakerman",
+      "file": "stations/vice-city-fm/audio/tracks/1751-laid-back-bakerman.m4a",
+      "duration": 264.83,
+      "intros": [],
+      "outros": [],
+      "album": "Bakerman",
+      "appleMusicUrl": "https://music.apple.com/us/album/bakerman-extended-ver/269896173?i=269896210&uo=4"
+    },
+    {
+      "id": "track-1690",
+      "code": "1690",
+      "artist": "Laid Back",
+      "title": "White Horse",
+      "file": "stations/vice-city-fm/audio/tracks/1690-laid-back-white-horse.m4a",
+      "duration": 233.51,
+      "intros": [
+        "dj-intro-laid-back-white-horse-01"
+      ],
+      "outros": [
+        "dj-outro-laid-back-white-horse-01"
+      ],
+      "album": "This Is Rave Electro",
+      "appleMusicUrl": "https://music.apple.com/us/album/white-horse-funkstar-de-luxe-mix/217582917?i=217582951&uo=4"
+    },
+    {
+      "id": "track-1646",
+      "code": "1646",
+      "artist": "Lionel Richie",
+      "title": "All Night Long (All Night)",
+      "file": "stations/vice-city-fm/audio/tracks/1646-lionel-richie-all-night-long-all-night.m4a",
+      "duration": 369.6,
+      "intros": [
+        "dj-intro-lionel-richie-all-night-long-all-night-01"
+      ],
+      "outros": [
+        "dj-outro-lionel-richie-all-night-long-all-night-01"
+      ],
+      "album": "20th Century Masters - The Millennium Collection: The Best of Lionel Richie",
+      "appleMusicUrl": "https://music.apple.com/us/album/all-night-long-all-night/1440757546?i=1440757787&uo=4"
+    },
+    {
+      "id": "track-1647",
+      "code": "1647",
+      "artist": "Lionel Richie",
+      "title": "Dancing On The Ceiling",
+      "file": "stations/vice-city-fm/audio/tracks/1647-lionel-richie-dancing-on-the-ceiling.m4a",
+      "duration": 257.54,
+      "intros": [
+        "dj-intro-lionel-richie-dancing-on-the-ceiling-01"
+      ],
+      "outros": [
+        "dj-outro-lionel-richie-dancing-on-the-ceiling-01"
+      ],
+      "album": "Dancing On the Ceiling",
+      "appleMusicUrl": "https://music.apple.com/us/album/dancing-on-the-ceiling/1442843539?i=1442843549&uo=4"
+    },
+    {
+      "id": "track-1648",
+      "code": "1648",
+      "artist": "Living In A Box",
+      "title": "Blow The House Down",
+      "file": "stations/vice-city-fm/audio/tracks/1648-living-in-a-box-blow-the-house-down.m4a",
+      "duration": 252.97,
+      "intros": [
+        "dj-intro-living-in-a-box-blow-the-house-down-01"
+      ],
+      "outros": [
+        "dj-outro-living-in-a-box-blow-the-house-down-01"
+      ],
+      "album": "Living In A Box",
+      "appleMusicUrl": "https://music.apple.com/us/album/blow-the-house-down/402799379?i=402799496&uo=4"
+    },
+    {
+      "id": "track-1689",
+      "code": "1689",
+      "artist": "Matthew Wilder",
+      "title": "Break My Stride",
+      "file": "stations/vice-city-fm/audio/tracks/1689-matthew-wilder-break-my-stride.m4a",
+      "duration": 167.1,
+      "intros": [],
+      "outros": [],
+      "album": "I Don't Speak the Language",
+      "appleMusicUrl": "https://music.apple.com/us/album/break-my-stride/359713649?i=359713650&uo=4"
+    },
+    {
+      "id": "track-1777",
+      "code": "1777",
+      "artist": "Miami Sound Machine",
+      "title": "Dr. Beat",
+      "file": "stations/vice-city-fm/audio/tracks/1777-miami-sound-machine-dr-beat.m4a",
+      "duration": 246.25,
+      "intros": [
+        "dj-intro-miami-sound-machine-dr-beat-01",
+        "dj-intro-miami-sound-machine-dr-beat-02"
+      ],
+      "outros": [],
+      "album": "Club Epic: A Collection of Classic Dance Mixes, Vol. 4",
+      "appleMusicUrl": "https://music.apple.com/us/album/dr-beat-12-mix/190366619?i=190366976&uo=4"
+    },
+    {
+      "id": "track-1792",
+      "code": "1792",
+      "artist": "Missing Persons",
+      "title": "Words",
+      "file": "stations/vice-city-fm/audio/tracks/1792-missing-persons-words.m4a",
+      "duration": 245.01,
+      "intros": [],
+      "outros": [],
+      "album": "Spring Session M",
+      "appleMusicUrl": "https://music.apple.com/us/album/words/716217726?i=716218169&uo=4"
+    },
+    {
+      "id": "track-1778",
+      "code": "1778",
+      "artist": "Naked Eyes",
+      "title": "When the Lights Go Out",
+      "file": "stations/vice-city-fm/audio/tracks/1778-naked-eyes-when-the-lights-go-out.m4a",
+      "duration": 179.44,
+      "intros": [],
+      "outros": [],
+      "album": "Naked Eyes (2025 Remaster)",
+      "appleMusicUrl": "https://music.apple.com/us/album/when-the-lights-go-out-2025-remaster/1830223563?i=1830223566&uo=4"
+    },
+    {
+      "id": "track-1692",
+      "code": "1692",
+      "artist": "New Order",
+      "title": "Thieves Like Us",
+      "file": "stations/vice-city-fm/audio/tracks/1692-new-order-thieves-like-us.m4a",
+      "duration": 230.74,
+      "intros": [
+        "dj-intro-new-order-thieves-like-us-01"
+      ],
+      "outros": [
+        "dj-outro-new-order-thieves-like-us-01"
+      ],
+      "album": "Total",
+      "appleMusicUrl": "https://music.apple.com/us/album/thieves-like-us/439593473?i=439593499&uo=4"
+    },
+    {
+      "id": "track-1723",
+      "code": "1723",
+      "artist": "Orchestral Manoeuvres In The Dark",
+      "title": "If You Leave",
+      "file": "stations/vice-city-fm/audio/tracks/1723-orchestral-manoeuvres-in-the-dark-if-you-leave.m4a",
+      "duration": 258.58,
+      "intros": [
+        "dj-intro-orchestral-manoeuvres-in-the-dark-if-you-leave-01"
+      ],
+      "outros": [
+        "dj-outro-orchestral-manoeuvres-in-the-dark-if-you-leave-01"
+      ],
+      "album": "Pretty In Pink (Original Motion Picture Soundtrack)",
+      "appleMusicUrl": "https://music.apple.com/us/album/if-you-leave-from-pretty-in-pink-soundtrack/1440839065?i=1440839073&uo=4"
+    },
+    {
+      "id": "track-1650",
+      "code": "1650",
+      "artist": "Prefab Sprout",
+      "title": "Cars And Girls",
+      "file": "stations/vice-city-fm/audio/tracks/1650-prefab-sprout-cars-and-girls.m4a",
+      "duration": 260.91,
+      "intros": [],
+      "outros": [],
+      "album": "A Life of Surprises: The Best of Prefab Sprout",
+      "appleMusicUrl": "https://music.apple.com/us/album/cars-and-girls/190110100?i=190110755&uo=4"
+    },
+    {
+      "id": "track-1756",
+      "code": "1756",
+      "artist": "Propaganda",
+      "title": "Duel (Bittersweet)",
+      "file": "stations/vice-city-fm/audio/tracks/1756-propaganda-duel-bittersweet.m4a",
+      "duration": 411.82,
+      "intros": [
+        "dj-intro-propaganda-duel-bittersweet-01"
+      ],
+      "outros": [
+        "dj-outro-propaganda-duel-bittersweet-01"
+      ],
+      "album": "A Secret Sense of Rhythm, A Secret Sense of Sin (The Complete ZTT Propaganda)",
+      "appleMusicUrl": "https://music.apple.com/us/album/duel-bittersweet/1839006747?i=1839007212&uo=4"
+    },
+    {
+      "id": "track-1611",
+      "code": "1611",
+      "artist": "Red 7",
+      "title": "Heartbeat",
+      "file": "stations/vice-city-fm/audio/tracks/1611-red-7-heartbeat.m4a",
+      "duration": 246.04,
+      "intros": [
+        "dj-intro-red-7-heartbeat-01"
+      ],
+      "outros": [
+        "dj-outro-red-7-heartbeat-01"
+      ],
+      "album": "Manhunter: Music From the Motion Picture Soundtrack",
+      "appleMusicUrl": "https://music.apple.com/us/album/heartbeat-single-version/1444025066?i=1444025484&uo=4"
+    },
+    {
+      "id": "track-1653",
+      "code": "1653",
+      "artist": "Robert Palmer",
+      "title": "I Didn't Mean To Turn You On",
+      "file": "stations/vice-city-fm/audio/tracks/1653-robert-palmer-i-didn-t-mean-to-turn-you-on.m4a",
+      "duration": 199.0,
+      "intros": [
+        "dj-intro-robert-palmer-i-didn-t-mean-to-turn-you-on-01"
+      ],
+      "outros": [
+        "dj-outro-robert-palmer-i-didn-t-mean-to-turn-you-on-01"
+      ],
+      "album": "Riptide",
+      "appleMusicUrl": "https://music.apple.com/us/album/i-didnt-mean-to-turn-you-on/1440650966?i=1440651444&uo=4"
+    },
+    {
+      "id": "track-1612",
+      "code": "1612",
+      "artist": "Rod Stewart",
+      "title": "Infatuation",
+      "file": "stations/vice-city-fm/audio/tracks/1612-rod-stewart-infatuation.m4a",
+      "duration": 298.39,
+      "intros": [
+        "dj-intro-rod-stewart-infatuation-01"
+      ],
+      "outros": [
+        "dj-outro-rod-stewart-infatuation-01"
+      ],
+      "album": "The Definitive Rod Stewart",
+      "appleMusicUrl": "https://music.apple.com/us/album/infatuation-2008-remaster/295535258?i=295535363&uo=4"
+    },
+    {
+      "id": "track-1654",
+      "code": "1654",
+      "artist": "Simple Minds",
+      "title": "Alive and Kicking",
+      "file": "stations/vice-city-fm/audio/tracks/1654-simple-minds-alive-and-kicking.m4a",
+      "duration": 317.44,
+      "intros": [
+        "dj-intro-simple-minds-alive-and-kicking-01"
+      ],
+      "outros": [
+        "dj-outro-simple-minds-alive-and-kicking-01"
+      ],
+      "album": "Once Upon a Time",
+      "appleMusicUrl": "https://music.apple.com/us/album/alive-and-kicking/1440841956?i=1440842097&uo=4"
+    },
+    {
+      "id": "track-1699",
+      "code": "1699",
+      "artist": "Simple Minds",
+      "title": "Love Song",
+      "file": "stations/vice-city-fm/audio/tracks/1699-simple-minds-love-song.m4a",
+      "duration": 294.66,
+      "intros": [
+        "dj-intro-simple-minds-love-song-01"
+      ],
+      "outros": [
+        "dj-outro-simple-minds-love-song-01"
+      ],
+      "album": "Sons and Fascination / Sister Feelings Call",
+      "appleMusicUrl": "https://music.apple.com/us/album/love-song/724485552?i=724486078&uo=4"
+    },
+    {
+      "id": "track-1613",
+      "code": "1613",
+      "artist": "Simply Red",
+      "title": "Money's Too Tight (To Mention)",
+      "file": "stations/vice-city-fm/audio/tracks/1613-simply-red-money-s-too-tight-to-mention.m4a",
+      "duration": 257.0,
+      "intros": [
+        "dj-intro-simply-red-money-s-too-tight-to-mention-01"
+      ],
+      "outros": [
+        "dj-outro-simply-red-money-s-too-tight-to-mention-01"
+      ],
+      "album": "Simply Red: Live",
+      "appleMusicUrl": "https://music.apple.com/us/album/moneys-too-tight-to-mention/208299866?i=208300270&uo=4"
+    },
+    {
+      "id": "track-1614",
+      "code": "1614",
+      "artist": "Stanley Clarke & George Duke",
+      "title": "Winners",
+      "file": "stations/vice-city-fm/audio/tracks/1614-stanley-clarke-and-george-duke-winners.m4a",
+      "duration": 232.51,
+      "intros": [
+        "dj-intro-stanley-clarke-and-george-duke-winners-01"
+      ],
+      "outros": [
+        "dj-outro-stanley-clarke-and-george-duke-winners-01"
+      ],
+      "album": "The Clarke / Duke Project",
+      "appleMusicUrl": "https://music.apple.com/us/album/winners/200241312?i=200243460&uo=4"
+    },
+    {
+      "id": "track-1703",
+      "code": "1703",
+      "artist": "Steve Winwood",
+      "title": "Valerie",
+      "file": "stations/vice-city-fm/audio/tracks/1703-steve-winwood-valerie.m4a",
+      "duration": 246.02,
+      "intros": [
+        "dj-intro-steve-winwood-valerie-01"
+      ],
+      "outros": [
+        "dj-outro-steve-winwood-valerie-01"
+      ],
+      "album": "Revolutions: The Very Best of Steve Winwood",
+      "appleMusicUrl": "https://music.apple.com/us/album/valerie/1440758877?i=1440759400&uo=4"
+    },
+    {
+      "id": "track-1761",
+      "code": "1761",
+      "artist": "Stevie Nicks",
+      "title": "Wild Heart",
+      "file": "stations/vice-city-fm/audio/tracks/1761-stevie-nicks-wild-heart.m4a",
+      "duration": 358.31,
+      "intros": [
+        "dj-intro-stevie-nicks-wild-heart-01"
+      ],
+      "outros": [
+        "dj-outro-stevie-nicks-wild-heart-01"
+      ],
+      "album": "The Wild Heart (Deluxe Edition)",
+      "appleMusicUrl": "https://music.apple.com/us/album/wild-heart-remastered/1163931485?i=1163931688&uo=4"
+    },
+    {
+      "id": "track-1655",
+      "code": "1655",
+      "artist": "Sting",
+      "title": "If You Love Somebody Set Them Free",
+      "file": "stations/vice-city-fm/audio/tracks/1655-sting-if-you-love-somebody-set-them-free.m4a",
+      "duration": 247.13,
+      "intros": [
+        "dj-intro-sting-if-you-love-somebody-set-them-free-01"
+      ],
+      "outros": [
+        "dj-outro-sting-if-you-love-somebody-set-them-free-01"
+      ],
+      "album": "The Dream of the Blue Turtles",
+      "appleMusicUrl": "https://music.apple.com/us/album/if-you-love-somebody-set-them-free/1650884598?i=1650884603&uo=4"
+    },
+    {
+      "id": "track-1796",
+      "code": "1796",
+      "artist": "Talk Talk",
+      "title": "Talk Talk",
+      "file": "stations/vice-city-fm/audio/tracks/1796-talk-talk-talk-talk.m4a",
+      "duration": 183.15,
+      "intros": [],
+      "outros": [],
+      "album": "The Party's Over",
+      "appleMusicUrl": "https://music.apple.com/us/album/talk-talk-1997-remaster/697202581?i=697203109&uo=4"
+    },
+    {
+      "id": "track-1616",
+      "code": "1616",
+      "artist": "Tears For Fears",
+      "title": "Head Over Heels",
+      "file": "stations/vice-city-fm/audio/tracks/1616-tears-for-fears-head-over-heels.m4a",
+      "duration": 245.35,
+      "intros": [
+        "dj-intro-tears-for-fears-head-over-heels-01"
+      ],
+      "outros": [
+        "dj-outro-tears-for-fears-head-over-heels-01"
+      ],
+      "album": "Songs From the Big Chair (Super Deluxe Version)",
+      "appleMusicUrl": "https://music.apple.com/us/album/head-over-heels/1440825207?i=1440825700&uo=4"
+    },
+    {
+      "id": "track-1763",
+      "code": "1763",
+      "artist": "The Cars",
+      "title": "You Might Think",
+      "file": "stations/vice-city-fm/audio/tracks/1763-the-cars-you-might-think.m4a",
+      "duration": 180.05,
+      "intros": [],
+      "outros": [],
+      "album": "Heartbeat City",
+      "appleMusicUrl": "https://music.apple.com/us/album/you-might-think/1088528654?i=1088528668&uo=4"
+    },
+    {
+      "id": "track-1691",
+      "code": "1691",
+      "artist": "The Cure",
+      "title": "Just Like Heaven",
+      "file": "stations/vice-city-fm/audio/tracks/1691-the-cure-just-like-heaven.m4a",
+      "duration": 204.97,
+      "intros": [],
+      "outros": [],
+      "album": "Kiss Me, Kiss Me, Kiss Me",
+      "appleMusicUrl": "https://music.apple.com/us/album/just-like-heaven/31739756?i=31739774&uo=4"
+    },
+    {
+      "id": "track-1791",
+      "code": "1791",
+      "artist": "The Flirts",
+      "title": "Passion",
+      "file": "stations/vice-city-fm/audio/tracks/1791-the-flirts-passion.m4a",
+      "duration": 297.34,
+      "intros": [],
+      "outros": [],
+      "album": "10 Cents for a Dance",
+      "appleMusicUrl": "https://music.apple.com/us/album/passion/925645044?i=925645048&uo=4"
+    },
+    {
+      "id": "track-1706",
+      "code": "1706",
+      "artist": "The Motels",
+      "title": "Suddenly Last Summer",
+      "file": "stations/vice-city-fm/audio/tracks/1706-the-motels-suddenly-last-summer.m4a",
+      "duration": 202.13,
+      "intros": [
+        "dj-intro-the-motels-suddenly-last-summer-01"
+      ],
+      "outros": [
+        "dj-outro-the-motels-suddenly-last-summer-01"
+      ],
+      "album": "No Vacancy: The Best Of The Motels",
+      "appleMusicUrl": "https://music.apple.com/us/album/suddenly-last-summer/1496045374?i=1496045591&uo=4"
+    },
+    {
+      "id": "track-1617",
+      "code": "1617",
+      "artist": "The Pointer Sisters",
+      "title": "Hot Together",
+      "file": "stations/vice-city-fm/audio/tracks/1617-the-pointer-sisters-hot-together.m4a",
+      "duration": 245.97,
+      "intros": [
+        "dj-intro-the-pointer-sisters-hot-together-01"
+      ],
+      "outros": [],
+      "album": "Hot Together",
+      "appleMusicUrl": "https://music.apple.com/us/album/hot-together/535572028?i=535572389&uo=4"
+    },
+    {
+      "id": "track-1619",
+      "code": "1619",
+      "artist": "The Pointer Sisters",
+      "title": "Neutron Dance",
+      "file": "stations/vice-city-fm/audio/tracks/1619-the-pointer-sisters-neutron-dance.m4a",
+      "duration": 240.7,
+      "intros": [
+        "dj-intro-the-pointer-sisters-neutron-dance-01"
+      ],
+      "outros": [
+        "dj-outro-the-pointer-sisters-neutron-dance-01"
+      ],
+      "album": "Beverly Hills Cop (Music From the Motion Picture Soundtrack)",
+      "appleMusicUrl": "https://music.apple.com/us/album/neutron-dance/1440856322?i=1440856853&uo=4"
+    },
+    {
+      "id": "track-1658",
+      "code": "1658",
+      "artist": "The Police",
+      "title": "Walking On The Moon",
+      "file": "stations/vice-city-fm/audio/tracks/1658-the-police-walking-on-the-moon.m4a",
+      "duration": 298.52,
+      "intros": [],
+      "outros": [],
+      "album": "Reggatta De Blanc (Remastered 2003)",
+      "appleMusicUrl": "https://music.apple.com/us/album/walking-on-the-moon-remastered-2003/1440744161?i=1440744171&uo=4"
+    },
+    {
+      "id": "track-1728",
+      "code": "1728",
+      "artist": "The Sisters Of Mercy",
+      "title": "Lucretia My Reflection",
+      "file": "stations/vice-city-fm/audio/tracks/1728-the-sisters-of-mercy-lucretia-my-reflection.m4a",
+      "duration": 270.81,
+      "intros": [
+        "dj-intro-the-sisters-of-mercy-lucretia-my-reflection-01"
+      ],
+      "outros": [
+        "dj-outro-the-sisters-of-mercy-lucretia-my-reflection-01"
+      ],
+      "album": "Floodland (Deluxe Version)",
+      "appleMusicUrl": "https://music.apple.com/us/album/lucretia-my-reflection/202274174?i=202274585&uo=4"
+    },
+    {
+      "id": "track-1799",
+      "code": "1799",
+      "artist": "The The",
+      "title": "This Is The Day",
+      "file": "stations/vice-city-fm/audio/tracks/1799-the-the-this-is-the-day.m4a",
+      "duration": 259.52,
+      "intros": [],
+      "outros": [],
+      "album": "Soul Mining",
+      "appleMusicUrl": "https://music.apple.com/us/album/this-is-the-day/210039073?i=210039343&uo=4"
+    },
+    {
+      "id": "track-1765",
+      "code": "1765",
+      "artist": "The Thompson Twins",
+      "title": "Love On Your Side",
+      "file": "stations/vice-city-fm/audio/tracks/1765-the-thompson-twins-love-on-your-side.m4a",
+      "duration": 191.51,
+      "intros": [
+        "dj-intro-the-thompson-twins-love-on-your-side-01"
+      ],
+      "outros": [
+        "dj-outro-the-thompson-twins-love-on-your-side-01"
+      ],
+      "album": "Quick Step and Side Kick (Deluxe Edition)",
+      "appleMusicUrl": "https://music.apple.com/us/album/love-on-your-side/1675320714?i=1675320715&uo=4"
+    },
+    {
+      "id": "track-1795",
+      "code": "1795",
+      "artist": "Tina Turner",
+      "title": "Steamy Windows",
+      "file": "stations/vice-city-fm/audio/tracks/1795-tina-turner-steamy-windows.m4a",
+      "duration": 228.16,
+      "intros": [],
+      "outros": [],
+      "album": "Simply the Best",
+      "appleMusicUrl": "https://music.apple.com/us/album/steamy-windows/697251025?i=697252325&uo=4"
+    },
+    {
+      "id": "track-1660",
+      "code": "1660",
+      "artist": "Tina Turner",
+      "title": "We Don't Need Another Hero (Thunderdome)",
+      "file": "stations/vice-city-fm/audio/tracks/1660-tina-turner-we-don-t-need-another-hero-thunderdome.m4a",
+      "duration": 241.32,
+      "intros": [
+        "dj-intro-tina-turner-we-don-t-need-another-hero-thunderdome-01"
+      ],
+      "outros": [
+        "dj-outro-tina-turner-we-don-t-need-another-hero-thunderdome-01"
+      ],
+      "album": "All the Best: The Hits",
+      "appleMusicUrl": "https://music.apple.com/us/album/we-dont-need-another-hero-thunderdome/697409321?i=697410052&uo=4"
+    },
+    {
+      "id": "track-1622",
+      "code": "1622",
+      "artist": "Wang Chung",
+      "title": "Everybody Have Fun Tonight",
+      "file": "stations/vice-city-fm/audio/tracks/1622-wang-chung-everybody-have-fun-tonight.m4a",
+      "duration": 269.29,
+      "intros": [
+        "dj-intro-wang-chung-everybody-have-fun-tonight-01"
+      ],
+      "outros": [
+        "dj-outro-wang-chung-everybody-have-fun-tonight-01"
+      ],
+      "album": "Mosaic",
+      "appleMusicUrl": "https://music.apple.com/us/album/everybody-have-fun-tonight/1444090564?i=1444090821&uo=4"
+    },
+    {
+      "id": "track-1767",
+      "code": "1767",
+      "artist": "Wax",
+      "title": "Bridge To Your Heart",
+      "file": "stations/vice-city-fm/audio/tracks/1767-wax-bridge-to-your-heart.m4a",
+      "duration": 234.79,
+      "intros": [
+        "dj-intro-wax-bridge-to-your-heart-01"
+      ],
+      "outros": [
+        "dj-outro-wax-bridge-to-your-heart-01"
+      ],
+      "album": "",
+      "appleMusicUrl": "https://music.apple.com/us/search?term=Wax+Bridge+To+Your+Heart"
+    }
+  ],
+  "dj": {
+    "welcomes": [
+      {
+        "id": "dj-intro-23",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-23.m4a",
+        "duration": 14.81,
+        "label": "Vice City FM DJ",
+        "transcript": "Oh, mama, I love this song so much that I had all the lyrics tattooed on my chest. But if you read them backwards, it's a satanic message. The conspiracies were right, I guess. Al, no one cares."
+      },
+      {
+        "id": "dj-intro-24",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-24.m4a",
+        "duration": 15.01,
+        "label": "Vice City FM DJ",
+        "transcript": "This song is perhaps the greatest artistic achievement in history. And I don't deserve to listen to it, Madame Brigitte. That's right. You don't, little piggy."
+      },
+      {
+        "id": "dj-intro-25",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-25.m4a",
+        "duration": 16.57,
+        "label": "Vice City FM DJ",
+        "transcript": "This is DJ Al on Vice City FM, broadcasting from our bunker. Because when the apocalypse hits, and I'm stuck underground with Madame Brigitte, there's only one genre I wanna listen to while she's whipping my, you know, anyway, the 80s."
+      },
+      {
+        "id": "dj-intro-26",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-26.m4a",
+        "duration": 12.87,
+        "label": "Vice City FM DJ",
+        "transcript": "Feeling listless, tired, sluggish, limp, and lazy? Well, not to worry, because DJ Al's got your prescription. It's slamming dope 80s hits straight into your veins!"
+      },
+      {
+        "id": "dj-intro-27",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-27.m4a",
+        "duration": 14.71,
+        "label": "Vice City FM DJ",
+        "transcript": "Vice City FM. We stop for babies. We stop for old people. We stop for trains. But one thing we never stop is the music. Get ready to never stop not stopping. Yeah."
+      },
+      {
+        "id": "dj-intro-28",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-28.m4a",
+        "duration": 22.21,
+        "label": "Vice City FM DJ",
+        "transcript": "Hey, Brigitte, why don't you enter this next song? Really? Okay. Here's the song for all you pitiful worms out there. Yeah! Please don't whip me! And you're supposed to keep talking until the singer starts. All right. Get on your knees, worm. I hope you choke on it. Aah!"
+      }
+    ],
+    "genericIntros": [
+      {
+        "id": "dj-banter-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-01.m4a",
+        "duration": 16.58,
+        "label": "Vice City FM DJ",
+        "transcript": "Uh, remember all the floppy disks in the 80s? I think that was because of the cocaine. It really affected men. If you know what I mean. Uh, no floppy disks. Oh, yeah. Okay, whatever."
+      },
+      {
+        "id": "dj-banter-02",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-02.m4a",
+        "duration": 24.98,
+        "label": "Vice City FM DJ",
+        "transcript": "Were you a dominatrix in the 80s too? Yes, different vibes then. I won't name names, but I had just about every member of Lufist. Ball Gact at one point or another. Oh, hate those guys. Love those guys. Yeah, yeah, yeah, yeah, yeah, man, that's a... Yeah, that's what I meant. I love those guys."
+      },
+      {
+        "id": "dj-banter-03",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-03.m4a",
+        "duration": 22.36,
+        "label": "Vice City FM DJ",
+        "transcript": "D.J.L. What were you up to 40 years ago? 40 years ago exactly? I lived in the North Point Mall. Oh, expensive. Were you there all the time? No. I would save on rent by pretending to be a mannequin at night. So weird. In my line of work, I've encountered far more people pretending to be toilets."
+      },
+      {
+        "id": "dj-banter-04",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-04.m4a",
+        "duration": 20.48,
+        "label": "Vice City FM DJ",
+        "transcript": "There was a big push for a robex back in the 80s. And what was up with that? Alright, a robex is pretty tame now with all these new trends like eating raw, dunky foreskin, or whatever. Are people doing that? Oh, well, you should really download Snuppmatic."
+      },
+      {
+        "id": "dj-banter-05",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-05.m4a",
+        "duration": 19.73,
+        "label": "Vice City FM DJ",
+        "transcript": "Hey, remember all those yuppy, yacht parties we'd go to back in the 80s? What are those guys who are up to these days? Well, they're either dead or currently in my sex dungeon. Oh shit, I just realized I left a few people down there. Be right back. Oh, you didn't. Oh, jeez. Not again."
+      },
+      {
+        "id": "dj-banter-06",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-06.m4a",
+        "duration": 25.66,
+        "label": "Vice City FM DJ",
+        "transcript": "Hey there, you're on with DJ Al. Hey Al. That's DJ Al to you buddy. Oh, okay. DJ Al. Do you think it could play some love fist? Oh, you want to hear love fist, huh? Madam Brigitte could tell you some stories about those guys. And it won't feel like spending four minutes picturing these guys on the stern, yet loving embrace of Madam Brigitte's bosom. So I'll pass. Next dollar!"
+      },
+      {
+        "id": "dj-banter-07",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-07.m4a",
+        "duration": 21.33,
+        "label": "Vice City FM DJ",
+        "transcript": "Vice City FM, the best in music from the 80s. And for people in their 80s too, I guess we don't discriminate. Shout out to Sans of Time Retirement Home, baby! Al, you'd be shocked by how many of my clients are in there right now. Hello, my angels. Hi, Bridgete Sandjels."
+      },
+      {
+        "id": "dj-banter-08",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-08.m4a",
+        "duration": 19.16,
+        "label": "Vice City FM DJ",
+        "transcript": "Back in the 80s, I used to drive a landstalker. I worked all summer, bought it in cash. And then it was stolen by the Star Quarterback at my high school. Who steals a landstalker? That's just weird. He also stole my first and only girlfriend. Maybe that's why I let you do the things you do to me."
+      },
+      {
+        "id": "dj-banter-09",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-09.m4a",
+        "duration": 37.67,
+        "label": "Vice City FM DJ",
+        "transcript": "Oh, there's so much I miss about the 80s, like the dawn of the cell phone and the birth of home computing. Really? What I miss is the men. It was an era of macho. Oiled up, right at out freaks all over my city. They thought they were so tough until I got my hands on them. I'd had them all hog-tied in Madame Brigitte's dungeon. And I spanked them until they cried. But they'd also say, thank you. Um, yeah, that's too Brigitte."
+      },
+      {
+        "id": "dj-banter-10",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-10.m4a",
+        "duration": 20.99,
+        "label": "Vice City FM DJ",
+        "transcript": "Well, you know what time it is now, don't you? No, I don't. Why don't you tell me, big boy? Uh, well, of course it's time for my keyboard guitar. Also known as a keytower. And off, not sexy at all. Nope, it never is."
+      },
+      {
+        "id": "dj-banter-11",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-11.m4a",
+        "duration": 62.87,
+        "label": "Vice City FM DJ",
+        "transcript": "Man, all these 80s hits are so fun. One of the producers at VCFM actually found this cool PSA someone left at the station from back then. Let's see here. Every day, along every highway and roadway in Vice City, people are dying. Every year, thousands are killed by gunfire from passing vehicles. Obviously, we think that number should be much, much higher. The fact is, drive-by shooters are getting sloppy. People really need to work on their aiming. Remember, whether you're firing a pistol or a rifle, it's important to keep one hand on the wheel at all times, so you can focus on your target and keep your aim steady. Just don't be reckless. And never forget the number one rule of the road. Headshots, headshots, headshots. They get the job done. Hmm, I guess some things never change. Well, back to the 80s hits on VCFM."
+      },
+      {
+        "id": "dj-banter-12",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-12.m4a",
+        "duration": 36.61,
+        "label": "Vice City FM DJ",
+        "transcript": "Believe it or not, I actually had a brief stint in the street wannabes. What? Really? I find that very surprising. What? What do you mean? I don't give off tough guy? Al, no one can imagine you in the criminal underbelly. I can imagine you in other things. Oh, like an arcade? No, something with a lot of buttons. I like buttons. Wait, no, that isn't what you meant, is it? I think you know what I mean."
+      },
+      {
+        "id": "dj-banter-13",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-13.m4a",
+        "duration": 30.89,
+        "label": "Vice City FM DJ",
+        "transcript": "This is Vice City FM, bringing you the best of the 80s. And what I love about the 80s were all the role playing games. How about we do a little role play now, DJ L? Okay, great. Happy and elf wizard. And I'll be myself Madame Brigitte, powerful Dominatrix, master of a dungeon. Oh, yeah, cool. Wait, hold on. What's in your dungeon? Let's go on a little adventure, shall we? Please, no."
+      },
+      {
+        "id": "dj-banter-14",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-14.m4a",
+        "duration": 26.9,
+        "label": "Vice City FM DJ",
+        "transcript": "Back in the 80s, I always dreamed of driving a banshee. I dreamed of having the president fully spread eagle on my wall. Baking me to administer the pain he's dreamed about for so long but been afraid to ask for. Oh. Hmm. Anyway, how about those shutter shades, huh? I can change the entire way you view the world, Al. Don't look out. Don't look just, just don't look at her."
+      },
+      {
+        "id": "dj-banter-15",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-15.m4a",
+        "duration": 20.71,
+        "label": "Vice City FM DJ",
+        "transcript": "I really try to stay safe in Vice City. I basically just drive two and from the station, then I go home, make one peanut butter sandwich, eat it, and immediately go to bed. I don't interact with a soul. I don't leave the house under any circumstance. Then I come to a VCFM and play more 80s hits."
+      },
+      {
+        "id": "dj-banter-16",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-16.m4a",
+        "duration": 14.57,
+        "label": "Vice City FM DJ",
+        "transcript": "Oh, the dodo's freed an orca. I'm against that. What? Why? What if the whale liked to be locked up? What if that was its kink? Mm? I really don't think that's what was going on there, Bridget."
+      },
+      {
+        "id": "dj-banter-17",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-17.m4a",
+        "duration": 19.48,
+        "label": "Vice City FM DJ",
+        "transcript": "Hey, Brigitte, did you know the doodos keep taping themselves to the ground all over Vice City? Oh, yeah. I think someone needs to walk all over them and spit in their mouth or something. Oh gosh, yeah? Okay, is that like really a thing? To each the own, Al. To each the own."
+      },
+      {
+        "id": "dj-banter-18",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-18.m4a",
+        "duration": 27.54,
+        "label": "Vice City FM DJ",
+        "transcript": "Picture this, it's 1986. You're wearing a crop top with your favorite band on it. Your Jerry curls are flowing in the wind as your hot ring racer whips down base or avenue. Life is simple. Life is simple? How is it fucking simple? I'd be happy to answer that when you let me head at this cage, Madam Briez. You're listening to Vice City FM, playing 80s hits from simpler times."
+      },
+      {
+        "id": "dj-banter-19",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-19.m4a",
+        "duration": 16.77,
+        "label": "Vice City FM DJ",
+        "transcript": "On Vice City FM, Tic Statchu still come with a pound of sushi-grade cocaine. Yes, they do! Now let's rail another block of 80s hits! I'm DJ Al, along with a lovely Dominatrix madam Brigitte, and you're listening to Vice City FM."
+      },
+      {
+        "id": "dj-banter-20",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-20.m4a",
+        "duration": 20.42,
+        "label": "Vice City FM DJ",
+        "transcript": "This is Vice City FM, your home for the 80s. Taking you back to the days when Maluwoo Club just opened. He's DJL. I'm Madame Porjeet, and we are all wearing shoulder pads. And she's trying to get me to wear a ball gag? Well, let's get them. I'm me. I'm me. I'm me. Yeah."
+      },
+      {
+        "id": "dj-banter-21",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-21.m4a",
+        "duration": 27.2,
+        "label": "Vice City FM DJ",
+        "transcript": "You are listening to the Vice City FM with Madam Brigitte and DJL. We are keeping the 80s alive. Brigitte, quick FYI. I tried acid washing a pair of jeans this morning while wearing them. And I think I need you to drive me to the hospital. Ooh, nasty! Well, hopefully these nostalgic hits make you feel a lot better."
+      },
+      {
+        "id": "dj-banter-22",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-22.m4a",
+        "duration": 39.1,
+        "label": "Vice City FM DJ",
+        "transcript": "One time back in 86 while walking down Ocean Beach Avenue, I got jumped by a gang of bikini-clad women on roller skates. Beat the living crowd out of me. Honestly, it was the greatest day of my life. Ah, I see nasty you. So you were always into this stuff. Um, I'm DJ Al, and this is my Dominatrix co-host, Madam Brigitte, who just pulled out a pair of roller skates on a bikini. Get ready to get your ass kicked. Wow! No! Not the face, please! Not the face!"
+      },
+      {
+        "id": "dj-banter-23",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-23.m4a",
+        "duration": 18.88,
+        "label": "Vice City FM DJ",
+        "transcript": "on vise city fm where the drug dealers wear white linen and my co-host is forcing me to wear black leather 80s hits are coming to you from DJL and by dumb boys eat you better be a good boy wow"
+      },
+      {
+        "id": "dj-banter-24",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-24.m4a",
+        "duration": 29.65,
+        "label": "Vice City FM DJ",
+        "transcript": "I'm DJ Al, joined by the lovely and often frightening, Madame Brigitte. This is Vice City FM, you're home for the 80s. Back then, if you knew how to work one of those stupid possible cubes, women would throw themselves at you non-stop. Oh, I did that. I was really good at them. I was pulling so many chicks, I practically paid rent at the moist palms hotel. No, you didn't. I did. No, I didn't. No, I didn't."
+      },
+      {
+        "id": "dj-banter-25",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-25.m4a",
+        "duration": 24.7,
+        "label": "Vice City FM DJ",
+        "transcript": "The 80s never ended on Vysity FM. Delicious! So let's put on some pastel suits and light a sicky indoors. Yeah. Well, the indoor sicky part ended. That's illegal now. None of that, please. Or you are going to get extra punished. OK, fine. Yeah, what if you want? Just don't hurt me. Please?"
+      },
+      {
+        "id": "dj-banter-26",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-26.m4a",
+        "duration": 9.98,
+        "label": "Vice City FM DJ",
+        "transcript": "I'm DJ Al with my co-host, Madam Brigitte. Start emptying those hairspray cans and let's show the ozone layer whose boss. Here on Vice City FM."
+      },
+      {
+        "id": "dj-banter-27",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-27.m4a",
+        "duration": 11.26,
+        "label": "Vice City FM DJ",
+        "transcript": "You're listening to Vice City FM with DJ Al and Madam Bridgette. And I'm pumped to bring you all the hits from the 80s, baby! Keep it shut. Little piggy. Yes, ma'am."
+      },
+      {
+        "id": "dj-banter-28",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-28.m4a",
+        "duration": 8.94,
+        "label": "Vice City FM DJ",
+        "transcript": "Snapmatic, life invader? Whatever happened to hitchhiking and asbestos. You can have it all back. You're on Vice City FM."
+      },
+      {
+        "id": "dj-banter-29",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-29.m4a",
+        "duration": 30.81,
+        "label": "Vice City FM DJ",
+        "transcript": "You are driving your saber-turbo into the 80s on Vice City FM. Ah, the 80s. Mmm, I miss all those floral shirts and that big, curly hair. Floral shirts? Mmm. Big curly hair? Mmm. Blush. Genuinely disgusting. Easy tiger. Oh, good music back then though. I'm DJ Al, she's the all-powerful madambrigit."
+      },
+      {
+        "id": "dj-banter-30",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-30.m4a",
+        "duration": 14.89,
+        "label": "Vice City FM DJ",
+        "transcript": "Everything is Neon and Cocaine is legal on Vytt City FM. So get ready for some 80s nostalgia overload with DJL and me Madam Brigitte. Ow my butt!"
+      },
+      {
+        "id": "dj-banter-31",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-31.m4a",
+        "duration": 21.72,
+        "label": "Vice City FM DJ",
+        "transcript": "Vice City FM taking you all the way back to the 1980s. Man, if you survived in Vice City from then till now, wow! You deserve a key to the city because you're living on borrowed time! So are you DJ L. Assumed the position? No, no, no, no, no, no, no, no, no, no!"
+      },
+      {
+        "id": "dj-banter-32",
+        "file": "stations/vice-city-fm/audio/dj/dj-banter-32.m4a",
+        "duration": 19.99,
+        "label": "Vice City FM DJ",
+        "transcript": "Vice City FM with DJ Al and Madam Brigitte is taking you all the way back to the 80s. Ya know? Back in the day, the dance is at the pole position club, crimped all their hair. And when I say all, I mean all of their hair."
+      },
+      {
+        "id": "dj-intro-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-01.m4a",
+        "duration": 9.31,
+        "label": "Vice City FM DJ",
+        "transcript": "You got DJ Al on your radio playing all the songs that I want to hear. Nothing but 80s all day, every day, until the 2080s."
+      },
+      {
+        "id": "dj-intro-02",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-02.m4a",
+        "duration": 7.35,
+        "label": "Vice City FM DJ",
+        "transcript": "This is Vice City FM, giving you all things 80s, from 8 bits to 8 balls and beyond, baby!"
+      },
+      {
+        "id": "dj-intro-03",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-03.m4a",
+        "duration": 8.45,
+        "label": "Vice City FM DJ",
+        "transcript": "This is DJ Al playing the best of the 80s for you, until I get tired, which is never gonna happen because of a little thing I like to call speed."
+      },
+      {
+        "id": "dj-intro-04",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-04.m4a",
+        "duration": 15.25,
+        "label": "Vice City FM DJ",
+        "transcript": "Ah, this song really brings back memories. Repressed memories. Of horrific traumatic events my subconscious mind is blocked as a defense mechanism. Anyway, this is Vice City FM, the station you were born to listen to."
+      },
+      {
+        "id": "dj-intro-05",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-05.m4a",
+        "duration": 15.29,
+        "label": "Vice City FM DJ",
+        "transcript": "I've been playing this one so much in my sex dungeon. They begged me to stop. Roshid! Stop! Please, Roshid! Stop! I didn't become a dominatorics to take orders."
+      },
+      {
+        "id": "dj-intro-06",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-06.m4a",
+        "duration": 14.15,
+        "label": "Vice City FM DJ",
+        "transcript": "Ah, I bet a lot of you weren't even born when this one came out. This is way back before all music was digitally tuned garbage played by soulless robots in a mindless crap factory. Turn it up!"
+      },
+      {
+        "id": "dj-intro-07",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-07.m4a",
+        "duration": 8.79,
+        "label": "Vice City FM DJ",
+        "transcript": "I remember hearing this one back in the heyday of Club Capri. You know? Your parents probably did hand stuff in there."
+      },
+      {
+        "id": "dj-intro-08",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-08.m4a",
+        "duration": 13.39,
+        "label": "Vice City FM DJ",
+        "transcript": "DJ Al coming at you. That's right. I'm a professional disjockey. Watch me talk right up until the correct moment Just about Now"
+      },
+      {
+        "id": "dj-intro-09",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-09.m4a",
+        "duration": 13.81,
+        "label": "Vice City FM DJ",
+        "transcript": "Now people ask me why I became a DJ. When I could be the next governor of Leonida. Well lucky for you, my election campaign starts right now baby. Be a pal and vote for Al. Let's rock!"
+      },
+      {
+        "id": "dj-intro-10",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-10.m4a",
+        "duration": 8.45,
+        "label": "Vice City FM DJ",
+        "transcript": "Just plant a chip in my brain already so I can listen to this song all day man. I'll be your guinea pig for this tune. I don't care."
+      },
+      {
+        "id": "dj-intro-11",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-11.m4a",
+        "duration": 13.71,
+        "label": "Vice City FM DJ",
+        "transcript": "This song was so addictive, it should be illegal in all 50 states. I should be arrested for even playing it. Yes, and you need to be punished. Ah! Okay, okay, I surrender."
+      },
+      {
+        "id": "dj-intro-12",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-12.m4a",
+        "duration": 14.03,
+        "label": "Vice City FM DJ",
+        "transcript": "Hey, you guys remember back when those Pearl Clutchers were trying to prove that the music on the radio was satanic? What nonsense! Not all 80 songs are satanic. Just the good ones."
+      },
+      {
+        "id": "dj-intro-13",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-13.m4a",
+        "duration": 16.69,
+        "label": "Vice City FM DJ",
+        "transcript": "The best of the 80s all day, all night on VCFM. Hey, I'm sure you guys know the words to this one, so if you want to sing along, please don't. Yeah, don't. In fact, shut the hell up. Just leave it to the professionals."
+      },
+      {
+        "id": "dj-intro-14",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-14.m4a",
+        "duration": 13.69,
+        "label": "Vice City FM DJ",
+        "transcript": "Vice City FM is keeping the 80s alive. Just try to stop us. That you can't! No one in Vice City has killed me in almost 70 years! You think you're gonna be the one?"
+      },
+      {
+        "id": "dj-intro-15",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-15.m4a",
+        "duration": 6.71,
+        "label": "Vice City FM DJ",
+        "transcript": "There were two big things in the 80s. One was microwavable meat pies. The other was this song."
+      },
+      {
+        "id": "dj-intro-16",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-16.m4a",
+        "duration": 12.39,
+        "label": "Vice City FM DJ",
+        "transcript": "Alright, I did the math, and I figured this song should give me just enough time to run down the hall for a quick bathroom break. If I don't make it back before it's over, just talk amongst yourselves."
+      },
+      {
+        "id": "dj-intro-17",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-17.m4a",
+        "duration": 11.91,
+        "label": "Vice City FM DJ",
+        "transcript": "Ah, says here, 78% of the people that played this song at their wedding in the 80s were eventually arrested for grand larceny. Seems pretty unlikely, but hey, the internet never lives."
+      },
+      {
+        "id": "dj-intro-18",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-18.m4a",
+        "duration": 12.39,
+        "label": "Vice City FM DJ",
+        "transcript": "Oh man, this song just puts me in my happy place. Which is way better than the place Madam Brigitte just had me. Oh no. Why did I just say that out loud? Anyway, and enjoy!"
+      },
+      {
+        "id": "dj-intro-19",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-19.m4a",
+        "duration": 12.89,
+        "label": "Vice City FM DJ",
+        "transcript": "This is DJ Al, and so let me tell ya, nobody loves 80s music more than me. And if they say they do, they're lying liars. And Madame Brigitte has a special cage just for you."
+      },
+      {
+        "id": "dj-intro-20",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-20.m4a",
+        "duration": 7.19,
+        "label": "Vice City FM DJ",
+        "transcript": "Ah, people don't write songs like this anymore. Because now, the computers do it. Enjoy this human-made song."
+      },
+      {
+        "id": "dj-intro-21",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-21.m4a",
+        "duration": 12.83,
+        "label": "Vice City FM DJ",
+        "transcript": "DJ Al on Vice City FM playing one of my favorite tunes right now. I really hope they have this song in the afterlife because if they don't, I don't want to die!"
+      },
+      {
+        "id": "dj-intro-22",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-22.m4a",
+        "duration": 12.27,
+        "label": "Vice City FM DJ",
+        "transcript": "Hey, you crazy listeners. What's your favorite decade? If you answered the 80s, you are right! Call and now at a claim your prize! Intent, it's drugs."
+      }
+    ],
+    "genericOutros": [
+      {
+        "id": "dj-outro-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-01.m4a",
+        "duration": 10.73,
+        "label": "Vice City FM DJ",
+        "transcript": "Wow! I could just listen to that song over and over and over and over and over and over and over and over and over and over. Oh! Oh! Sorry!"
+      },
+      {
+        "id": "dj-outro-02",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-02.m4a",
+        "duration": 9.13,
+        "label": "Vice City FM DJ",
+        "transcript": "I want that one played on repeat at my funeral. It's gonna drive people crazy. Oh, hilarious."
+      },
+      {
+        "id": "dj-outro-03",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-03.m4a",
+        "duration": 9.81,
+        "label": "Vice City FM DJ",
+        "transcript": "I got the 80s flowing through me. I can hear the angels playing their sense, greeting me at the pearly gates of Evergreen Mall."
+      },
+      {
+        "id": "dj-outro-04",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-04.m4a",
+        "duration": 15.77,
+        "label": "Vice City FM DJ",
+        "transcript": "The 80s were invented just so this song could exist. Oh man, I never get tired of hearing it. And I've heard it over 500,000 times. And I still don't know the words. That'll wow. It's about the vibes."
+      },
+      {
+        "id": "dj-outro-05",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-05.m4a",
+        "duration": 12.47,
+        "label": "Vice City FM DJ",
+        "transcript": "Can you think of a song that's more 80s than that one? If you can, write it down on a piece of paper, put it in your mouth, make it into a spit wad, and blow it right into somebody's face, and see what happens."
+      },
+      {
+        "id": "dj-outro-06",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-06.m4a",
+        "duration": 17.87,
+        "label": "Vice City FM DJ",
+        "transcript": "Oh, that one really brings back memories. Oh, hey, Brigitte, remember where you were the first time you heard that song? Yeah, I was making some weasily pig-dog of a man, buck like a chicken. Okay, well, that doesn't really narrow it down very much."
+      },
+      {
+        "id": "dj-outro-07",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-07.m4a",
+        "duration": 12.57,
+        "label": "Vice City FM DJ",
+        "transcript": "Rockin' the 80s on Vice City FM! Interesting fact about that song. If you play it backwards, it sounds like my mom kicking my dad out of the house. Not as sad as it sounds."
+      },
+      {
+        "id": "dj-outro-08",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-08.m4a",
+        "duration": 11.01,
+        "label": "Vice City FM DJ",
+        "transcript": "Vice City FM were the best of the 80s. Why would you ever listen to anything else? Why? It won't be the point! You're never gonna hear anything better! Don't even try!"
+      },
+      {
+        "id": "dj-outro-09",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-09.m4a",
+        "duration": 8.11,
+        "label": "Vice City FM DJ",
+        "transcript": "That song really takes me back. My little pigs were screaming so much, but in a good way."
+      },
+      {
+        "id": "dj-outro-10",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-10.m4a",
+        "duration": 22.45,
+        "label": "Vice City FM DJ",
+        "transcript": "Oh, what a classic. I can't believe I get to just play this music all the time. I've got the best job in the world. What? What about gardeners? Gardeners get all the hose. Oh, wait. Hold on. That was a joke, right? Oh, dear, right? I can't read you sometimes."
+      },
+      {
+        "id": "dj-outro-11",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-11.m4a",
+        "duration": 17.73,
+        "label": "Vice City FM DJ",
+        "transcript": "Awesome track! You're listening to Vise City FM, the 80 station that makes all the other decades look like Maggie infested garbage that's covered in human fecal matter and vomit! Hmm... Interesting, you know, a lot of my clients love that stuff."
+      },
+      {
+        "id": "dj-outro-12",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-12.m4a",
+        "duration": 18.61,
+        "label": "Vice City FM DJ",
+        "transcript": "Ah, remember when all music sounded this good? Or am I just having massively distorted nostalgia for an idealized past that never really existed? Anyway, for the best in all things 80s, keep it right here on Vice City FM. Or I'll kill you!"
+      },
+      {
+        "id": "dj-outro-13",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-13.m4a",
+        "duration": 11.47,
+        "label": "Vice City FM DJ",
+        "transcript": "That song is so good. I lost complete control of my bodily functions. I can't move my body right now, but the 80s keep rolling on. You're listening to Vice City FM."
+      },
+      {
+        "id": "dj-outro-14",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-14.m4a",
+        "duration": 11.47,
+        "label": "Vice City FM DJ",
+        "transcript": "Oh, that one really takes me back to the days we'd carry a transistor radio and explore abandoned houses looking for dead bodies and porno mags."
+      }
+    ],
+    "idents": [
+      {
+        "id": "ident-01",
+        "file": "stations/vice-city-fm/audio/dj/ident-01.m4a",
+        "duration": 11.22,
+        "label": "Station Ident",
+        "transcript": "I'm fucking steady. My city FM is so 80s that our DJs were pastel cotton suits. With shoulder pads. Non-stop 80s."
+      },
+      {
+        "id": "ident-03",
+        "file": "stations/vice-city-fm/audio/dj/ident-03.m4a",
+        "duration": 10.52,
+        "label": "Station Ident",
+        "transcript": "Vice City FM, taking you back to the Maldives and parking lot cruising the sound of the 80s."
+      },
+      {
+        "id": "ident-04",
+        "file": "stations/vice-city-fm/audio/dj/ident-04.m4a",
+        "duration": 8.88,
+        "label": "Station Ident",
+        "transcript": "Big hair? Tight pants! It's all 80s on Vice City FM!"
+      },
+      {
+        "id": "ident-05",
+        "file": "stations/vice-city-fm/audio/dj/ident-05.m4a",
+        "duration": 11.18,
+        "label": "Station Ident",
+        "transcript": "Advice City FM. Music's so easy. It still smells like... It smells like cocaine!"
+      },
+      {
+        "id": "ident-06",
+        "file": "stations/vice-city-fm/audio/dj/ident-06.m4a",
+        "duration": 17.43,
+        "label": "Station Ident",
+        "transcript": "Big hair. Loud dunes. The 80s understood that volume was a love language. This is my city FM. This is this flammable. This is this flammable. This is the flammable."
+      },
+      {
+        "id": "ident-07",
+        "file": "stations/vice-city-fm/audio/dj/ident-07.m4a",
+        "duration": 8.55,
+        "label": "Station Ident",
+        "transcript": "NONE! What's up? The sound of the 80s! Vice City FM!"
+      },
+      {
+        "id": "ident-08",
+        "file": "stations/vice-city-fm/audio/dj/ident-08.m4a",
+        "duration": 11.73,
+        "label": "Station Ident",
+        "transcript": "From the gym... To the mall... To the arcade... And the VADIES had no boundaries! Neither did the attire. Vice City FM..."
+      },
+      {
+        "id": "ident-09",
+        "file": "stations/vice-city-fm/audio/dj/ident-09.m4a",
+        "duration": 10.73,
+        "label": "Station Ident",
+        "transcript": "80s all day. 80s all night. 80s for the rest of your miserable life. On Vice City FM."
+      },
+      {
+        "id": "ident-10",
+        "file": "stations/vice-city-fm/audio/dj/ident-10.m4a",
+        "duration": 11.16,
+        "label": "Station Ident",
+        "transcript": "V-C-F-M. Be kind, rewind. The sound of the 80s. Bye, City FM."
+      },
+      {
+        "id": "ident-11",
+        "file": "stations/vice-city-fm/audio/dj/ident-11.m4a",
+        "duration": 5.89,
+        "label": "Station Ident",
+        "transcript": "My City FM, where the 80's live on!"
+      },
+      {
+        "id": "ident-12",
+        "file": "stations/vice-city-fm/audio/dj/ident-12.m4a",
+        "duration": 7.15,
+        "label": "Station Ident",
+        "transcript": "The VZ FM, the sound of the 80s!"
+      },
+      {
+        "id": "ident-13",
+        "file": "stations/vice-city-fm/audio/dj/ident-13.m4a",
+        "duration": 13.74,
+        "label": "Station Ident",
+        "transcript": "The 80s never stopped on Vice City FM. Neither have our dial up. Hey, I'm getting a fax to not pick up the phone."
+      },
+      {
+        "id": "ident-14",
+        "file": "stations/vice-city-fm/audio/dj/ident-14.m4a",
+        "duration": 11.88,
+        "label": "Station Ident",
+        "transcript": "Parachute pants Zero parachutes, zero questions asked No, I'm stop 80's, vice city FM"
+      },
+      {
+        "id": "ident-15",
+        "file": "stations/vice-city-fm/audio/dj/ident-15.m4a",
+        "duration": 10.71,
+        "label": "Station Ident",
+        "transcript": "You went to school looking like that? What you city, yeah, them! We still have those pictures."
+      },
+      {
+        "id": "ident-16",
+        "file": "stations/vice-city-fm/audio/dj/ident-16.m4a",
+        "duration": 11.31,
+        "label": "Station Ident",
+        "transcript": "Your VCR blinked 12 o'clock! Wait for a decade! I see you now! Playing your blinking 80s!"
+      },
+      {
+        "id": "ident-17",
+        "file": "stations/vice-city-fm/audio/dj/ident-17.m4a",
+        "duration": 12.39,
+        "label": "Station Ident",
+        "transcript": "80's music powered by hairspray and zippers Vice City at M"
+      },
+      {
+        "id": "ident-18",
+        "file": "stations/vice-city-fm/audio/dj/ident-18.m4a",
+        "duration": 9.49,
+        "label": "Station Ident",
+        "transcript": "Nonstop 80s. Fun fight city FM. Your parents probably bang to this."
+      },
+      {
+        "id": "ident-19",
+        "file": "stations/vice-city-fm/audio/dj/ident-19.m4a",
+        "duration": 8.02,
+        "label": "Station Ident",
+        "transcript": "By City FM Wherever era is ignored by the 80s"
+      },
+      {
+        "id": "ident-20",
+        "file": "stations/vice-city-fm/audio/dj/ident-20.m4a",
+        "duration": 12.59,
+        "label": "Station Ident",
+        "transcript": "In 1984, someone was watching you. Now it's just your phone. Vice City FM. Watch that dial."
+      },
+      {
+        "id": "ident-21",
+        "file": "stations/vice-city-fm/audio/dj/ident-21.m4a",
+        "duration": 10.73,
+        "label": "Station Ident",
+        "transcript": "Life, 50, and 80s music, 100% of the time. This is Vice City FM."
+      },
+      {
+        "id": "ident-22",
+        "file": "stations/vice-city-fm/audio/dj/ident-22.m4a",
+        "duration": 7.23,
+        "label": "Station Ident",
+        "transcript": "Take it back! Nonstop 80s on Vice City FM!"
+      },
+      {
+        "id": "ident-23",
+        "file": "stations/vice-city-fm/audio/dj/ident-23.m4a",
+        "duration": 6.98,
+        "label": "Station Ident",
+        "transcript": "Vice City FM. Take it back. Non-stop, 80s."
+      },
+      {
+        "id": "ident-24",
+        "file": "stations/vice-city-fm/audio/dj/ident-24.m4a",
+        "duration": 7.32,
+        "label": "Station Ident",
+        "transcript": "Taking it all the way back to the 80s. On Vice City FM."
+      },
+      {
+        "id": "ident-25",
+        "file": "stations/vice-city-fm/audio/dj/ident-25.m4a",
+        "duration": 12.97,
+        "label": "Station Ident",
+        "transcript": "Remember when music dick and suck? We do! We do! The City FM. The Sound of the 80s."
+      },
+      {
+        "id": "ident-26",
+        "file": "stations/vice-city-fm/audio/dj/ident-26.m4a",
+        "duration": 9.98,
+        "label": "Station Ident",
+        "transcript": "DJL and Madam Brigie! They're like your personal guides through the 80s! Goodnight City FM!"
+      },
+      {
+        "id": "ident-27",
+        "file": "stations/vice-city-fm/audio/dj/ident-27.m4a",
+        "duration": 10.3,
+        "label": "Station Ident",
+        "transcript": "You're listening to DJ Al and Madam Brigitte on Vice City FM"
+      },
+      {
+        "id": "ident-28",
+        "file": "stations/vice-city-fm/audio/dj/ident-28.m4a",
+        "duration": 10.97,
+        "label": "Station Ident",
+        "transcript": "DJL! You're listening to Vite City Radio! And Madam Brigitte! The sound of the 80s! Today! F-E-C FM!"
+      },
+      {
+        "id": "ident-29",
+        "file": "stations/vice-city-fm/audio/dj/ident-29.m4a",
+        "duration": 8.75,
+        "label": "Station Ident",
+        "transcript": "DJL and Metam Brigitte, the sound of the 80s My City FM"
+      },
+      {
+        "id": "ident-30",
+        "file": "stations/vice-city-fm/audio/dj/ident-30.m4a",
+        "duration": 10.65,
+        "label": "Station Ident",
+        "transcript": "You're listening to DJO, the 80s Never Stop, and Madame Brigitte, right here on Vice City FM."
+      },
+      {
+        "id": "ident-31",
+        "file": "stations/vice-city-fm/audio/dj/ident-31.m4a",
+        "duration": 8.19,
+        "label": "Station Ident",
+        "transcript": "It's DJL and Madam Brigitte, PCFL on Vice City FM."
+      },
+      {
+        "id": "ident-32",
+        "file": "stations/vice-city-fm/audio/dj/ident-32.m4a",
+        "duration": 24.83,
+        "label": "Station Ident",
+        "transcript": "The best of the 80s 24-7 Take it back Vice City of them"
+      },
+      {
+        "id": "ident-33",
+        "file": "stations/vice-city-fm/audio/dj/ident-33.m4a",
+        "duration": 19.95,
+        "label": "Station Ident",
+        "transcript": "The 80s energy lives here. You're right and wide. Whoa. Take it back. We know how to take off. Go wrong. Non-stop 80s. I will miss me because... You're on Vice City, FM."
+      },
+      {
+        "id": "ident-34",
+        "file": "stations/vice-city-fm/audio/dj/ident-34.m4a",
+        "duration": 24.34,
+        "label": "Station Ident",
+        "transcript": "The best of the 80s. 24-7. Take it back. You're on my city, FM."
+      },
+      {
+        "id": "ident-35",
+        "file": "stations/vice-city-fm/audio/dj/ident-35.m4a",
+        "duration": 17.54,
+        "label": "Station Ident",
+        "transcript": "The 80s energy lives here. A two-way shirt. Take it back. Non-stop 80s. You're on Vice City. FM."
+      }
+    ],
+    "timeLines": [
+      {
+        "id": "dj-line-001",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-001.m4a",
+        "duration": 11.61,
+        "label": "Vice City FM DJ",
+        "transcript": "Wow, another gorgeous day in Vice City. Half fun at the beach, everybody, but for crying out loud, I always remember to use sunscreen. Or in my case, a ledge shield.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-002",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-002.m4a",
+        "duration": 8.21,
+        "label": "Vice City FM DJ",
+        "transcript": "And the weather is crazy beautiful here in Vice City. If you're not outside right now, what is wrong with you?",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-003",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-003.m4a",
+        "duration": 13.73,
+        "label": "Vice City FM DJ",
+        "transcript": "Right now is a great time to go to the beach. If you're an idiot, it's raining like crazy! Just slip on your robe, kick back with a hot chocolate, and let the 80s wash over you. This is Vice City FM.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-004",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-004.m4a",
+        "duration": 7.25,
+        "label": "Vice City FM DJ",
+        "transcript": "When the sun goes down here in Vice City, you know we like to get wild. Here's a little something to kickstart your evening!",
+        "timeOfDay": "evening"
+      },
+      {
+        "id": "dj-line-005",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-005.m4a",
+        "duration": 7.97,
+        "label": "Vice City FM DJ",
+        "transcript": "Hope you're having a good day by city. It is daytime, right? Kind of hard to tell if it's day or night. I never leave this control room.",
+        "timeOfDay": "evening"
+      },
+      {
+        "id": "dj-line-006",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-006.m4a",
+        "duration": 7.41,
+        "label": "Vice City FM DJ",
+        "transcript": "Hey, if you're just waking up, that's a good sign. It's still the 80s here on Fight City FM.",
+        "timeOfDay": "morning"
+      },
+      {
+        "id": "dj-line-007",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-007.m4a",
+        "duration": 22.71,
+        "label": "Vice City FM DJ",
+        "transcript": "Now the rain still hasn't stopped here in Vice City, so if you can, just honker down. If you go outside, ha ha ha! I guarantee, you're gonna get wet. Well, I haven't been outside all day, so what's my excuse? I... I... ...more 80s for you right now on Vice City FM.",
+        "timeOfDay": "day"
+      },
+      {
+        "id": "dj-line-008",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-008.m4a",
+        "duration": 9.21,
+        "label": "Vice City FM DJ",
+        "transcript": "Now my spies on the outside tell me the sun is starting to peek through the clouds. Looks like it's gonna be another beautiful day here in Vice City.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-009",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-009.m4a",
+        "duration": 8.77,
+        "label": "Vice City FM DJ",
+        "transcript": "Well, I'm stuck in this control room for the foreseeable future, but I hope you guys have a chance to go out and enjoy this glorious day here in Vice City!",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-010",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-010.m4a",
+        "duration": 8.23,
+        "label": "Vice City FM DJ",
+        "transcript": "Good afternoon, Vice City! Right now, I'm gonna choke down a burger-shot meal. That's the only thing that's been keeping me alive all these years.",
+        "timeOfDay": "afternoon"
+      },
+      {
+        "id": "dj-line-011",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-011.m4a",
+        "duration": 16.23,
+        "label": "Vice City FM DJ",
+        "transcript": "Hey, don't be alarmed, but I just got word that it's dark outside. Whoa, does this happen every night here? Be not a feared, just kick back and let the 80s wash over you. Ahhh.",
+        "timeOfDay": "evening"
+      },
+      {
+        "id": "dj-line-012",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-012.m4a",
+        "duration": 17.97,
+        "label": "Vice City FM DJ",
+        "transcript": "If you're thinking about leaving your house anytime in the immediate future, I'd think again. It's bad out there people, like, like, plagues of Egypt bad. The forms of locusts, the whole works. Just chill inside and enjoy the tunes.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-013",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-013.m4a",
+        "duration": 9.87,
+        "label": "Vice City FM DJ",
+        "transcript": "Good afternoon everyone. The clocks in this radio station aren't very accurate, but one thing I do know is that it's 80s all the time!",
+        "timeOfDay": "afternoon"
+      },
+      {
+        "id": "dj-line-014",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-014.m4a",
+        "duration": 12.63,
+        "label": "Vice City FM DJ",
+        "transcript": "That's a beautiful sunny day here in Vice City. Hope you're all enjoying it. I'm not much of a sun worshipper myself. When I'm exposed to direct sunlight, my skin bursts into flames. Very painful.",
+        "timeOfDay": "day"
+      },
+      {
+        "id": "dj-line-015",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-015.m4a",
+        "duration": 5.47,
+        "label": "Vice City FM DJ",
+        "transcript": "Nighttime is the right time in Vice City. Here's a little something to get you in the mood.",
+        "timeOfDay": "evening"
+      },
+      {
+        "id": "dj-line-016",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-016.m4a",
+        "duration": 9.51,
+        "label": "Vice City FM DJ",
+        "transcript": "Oh man, has the weather ever been better here in Vice City? That's a real question, I have no idea. I left my almanac at home.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-017",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-017.m4a",
+        "duration": 9.31,
+        "label": "Vice City FM DJ",
+        "transcript": "Waky Waky all rise and shine DJ Al here and I'll be playing all the tunes Scientifically proven to help you get through your morning",
+        "timeOfDay": "morning"
+      },
+      {
+        "id": "dj-line-018",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-018.m4a",
+        "duration": 8.87,
+        "label": "Vice City FM DJ",
+        "transcript": "Well, it's the middle of the day. I can feel him that early afternoon dip. Don't worry. Here's a tune to snap you right out of it",
+        "timeOfDay": "afternoon"
+      },
+      {
+        "id": "dj-line-019",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-019.m4a",
+        "duration": 11.11,
+        "label": "Vice City FM DJ",
+        "transcript": "I know it's early, but here's a special message for any of you that still happened to be asleep. WAKE UP! It's a brand new day, people! Let's get a move on!",
+        "timeOfDay": "morning"
+      },
+      {
+        "id": "dj-line-020",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-020.m4a",
+        "duration": 9.03,
+        "label": "Vice City FM DJ",
+        "transcript": "Whoo, I'm digging the nice weather here today. I wish I could leave my DJ booth and step outside, but then who would be playing all the 80s? It's for you!",
+        "timeOfDay": "day"
+      },
+      {
+        "id": "dj-line-021",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-021.m4a",
+        "duration": 7.77,
+        "label": "Vice City FM DJ",
+        "transcript": "Can you believe this weather? Haha! Another perfect day in Vice City. I guess that's why we all live here, right?",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-022",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-022.m4a",
+        "duration": 5.21,
+        "label": "Vice City FM DJ",
+        "transcript": "The clock says it's night, but DJL says it's the 1980s.",
+        "timeOfDay": "evening"
+      },
+      {
+        "id": "dj-line-023",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-023.m4a",
+        "duration": 12.31,
+        "label": "Vice City FM DJ",
+        "transcript": "Ugh, I love when it's rainy out because I get to stay all warm and cozy in my little control room and laugh at all you fools getting soaked outside. Just kidding, that was mean.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-024",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-024.m4a",
+        "duration": 13.73,
+        "label": "Vice City FM DJ",
+        "transcript": "Hey, hope you're having a lovely afternoon. DJ Al on your radio, playing Al with it until the sun goes down. And then I'll still keep playing him. I never leave.",
+        "timeOfDay": "afternoon"
+      },
+      {
+        "id": "dj-line-025",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-025.m4a",
+        "duration": 16.51,
+        "label": "Vice City FM DJ",
+        "transcript": "Hey, the sun is out today in Vyaside! So, go on! Exposure, sultry, those dangerous ultraviolet rays, and spend all my peeling sheets of charred skin off your back. Me? I'm just staying in my dark little, hidey hole and playing all the hits for ya.",
+        "timeOfDay": "day"
+      },
+      {
+        "id": "dj-line-026",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-026.m4a",
+        "duration": 6.57,
+        "label": "Vice City FM DJ",
+        "transcript": "If you're heading out for the evening, don't forget to take Vice City FM with you! Keep the 80s alive wherever you go!",
+        "timeOfDay": "evening"
+      },
+      {
+        "id": "dj-line-027",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-027.m4a",
+        "duration": 9.01,
+        "label": "Vice City FM DJ",
+        "transcript": "Good morning, Vice City! Haha, the birds are singing kind of a lot. I wonder if he snorted some of that 80's dust?",
+        "timeOfDay": "morning"
+      },
+      {
+        "id": "dj-line-028",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-028.m4a",
+        "duration": 10.01,
+        "label": "Vice City FM DJ",
+        "transcript": "If you're a fan of horrible weather, I'm afraid I've got some bad news for you. It's a glorious day in Vice City! Go on outside and... Caught some trouble!",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-029",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-029.m4a",
+        "duration": 19.77,
+        "label": "Vice City FM DJ",
+        "transcript": "Oh man, it's a hot one today in Vice City. Real scorcher. I'm burning up in here. Umm... so tempting, but I think I'll just turn on the cool sounds of the 80s here on Vice City FM.",
+        "timeOfDay": "day"
+      },
+      {
+        "id": "dj-line-030",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-030.m4a",
+        "duration": 7.23,
+        "label": "Vice City FM DJ",
+        "transcript": "Oh man, can you believe this weather? Whoever's been doing the rain dance, please, stop it already! We've had enough!",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-031",
+        "file": "stations/vice-city-fm/audio/dj/dj-line-031.m4a",
+        "duration": 10.77,
+        "label": "Vice City FM DJ",
+        "transcript": "Hey, good morning! DJ Al here, and I've got some great 80s music to help you get through your day. So hop glue that radio dial to VCFM.",
+        "timeOfDay": "morning"
+      }
+    ],
+    "songIntros": {
+      "dj-intro-a-flock-of-seagulls-wishing-if-i-had-a-photograph-of-you-01": {
+        "id": "dj-intro-a-flock-of-seagulls-wishing-if-i-had-a-photograph-of-you-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-a-flock-of-seagulls-wishing-if-i-had-a-photograph-of-you-01.m4a",
+        "duration": 10.81,
+        "label": "DJ Intro — A Flock Of Seagulls",
+        "transcript": "If your radio is on right now, and I'm pretty sure it is, then you're listening to a flock of seagulls on Vice City's only all-AVE radio station VCFM.",
+        "trackId": "track-1790"
+      },
+      "dj-intro-abc-vanity-kills-01": {
+        "id": "dj-intro-abc-vanity-kills-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-abc-vanity-kills-01.m4a",
+        "duration": 8.31,
+        "label": "DJ Intro — Abc",
+        "transcript": "What's the point of having gun control in Vice City? ABC knows all about what's really lethal. This is Vanity Kills.",
+        "trackId": "track-1662"
+      },
+      "dj-intro-alexander-o-neal-fake-01": {
+        "id": "dj-intro-alexander-o-neal-fake-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-alexander-o-neal-fake-01.m4a",
+        "duration": 4.97,
+        "label": "DJ Intro — Alexander O'Neal",
+        "transcript": "Here's a song called Fake from the very real Alexander O'Neill.",
+        "trackId": "track-1663"
+      },
+      "dj-intro-big-audio-dynamite-e-mc2-01": {
+        "id": "dj-intro-big-audio-dynamite-e-mc2-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-big-audio-dynamite-e-mc2-01.m4a",
+        "duration": 9.31,
+        "label": "DJ Intro — Big Audio Dynamite",
+        "transcript": "Did you know British people make music too? It's true! I'm serious! Check it out! This is E equals MC squared by big audio dynamite.",
+        "trackId": "track-1733"
+      },
+      "dj-intro-billy-idol-flesh-for-fantasy-01": {
+        "id": "dj-intro-billy-idol-flesh-for-fantasy-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-billy-idol-flesh-for-fantasy-01.m4a",
+        "duration": 5.37,
+        "label": "DJ Intro — Billy Idol",
+        "transcript": "Vy city FM with a little Billy Idol, the best sneer in all of rock and roll.",
+        "trackId": "track-1601"
+      },
+      "dj-intro-billy-ocean-loverboy-01": {
+        "id": "dj-intro-billy-ocean-loverboy-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-billy-ocean-loverboy-01.m4a",
+        "duration": 6.87,
+        "label": "DJ Intro — Billy Ocean",
+        "transcript": "Next we have Loverboy by Billy Ocean. That's your theme song, right? Hey, what, no, what, what would you think that?",
+        "trackId": "track-1628"
+      },
+      "dj-intro-blancmange-don-t-tell-me-01": {
+        "id": "dj-intro-blancmange-don-t-tell-me-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-blancmange-don-t-tell-me-01.m4a",
+        "duration": 8.01,
+        "label": "DJ Intro — Blancmange",
+        "transcript": "Okay, Brigitte, do you know what the next song is? Umm... Don't... don't tell me! That's right! It's don't tell me by Blamange.",
+        "trackId": "track-1670"
+      },
+      "dj-intro-bryan-ferry-kiss-and-tell-01": {
+        "id": "dj-intro-bryan-ferry-kiss-and-tell-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-bryan-ferry-kiss-and-tell-01.m4a",
+        "duration": 12.03,
+        "label": "DJ Intro — Bryan Ferry",
+        "transcript": "You ever have a girlfriend dump you and write a tell-all book about your relationship so you respond by writing a hit song? If yes, you've got a lot in common with Brian Ferry. Here's Kiss and Tell.",
+        "trackId": "track-1734"
+      },
+      "dj-intro-change-searching-01": {
+        "id": "dj-intro-change-searching-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-change-searching-01.m4a",
+        "duration": 8.77,
+        "label": "DJ Intro — Change",
+        "transcript": "This next one is kinda weird. And you know me, I ain't weird! But I dig this, it's searching by change.",
+        "trackId": "track-1602"
+      },
+      "dj-intro-daryl-hall-and-john-oates-crime-pays-01": {
+        "id": "dj-intro-daryl-hall-and-john-oates-crime-pays-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-daryl-hall-and-john-oates-crime-pays-01.m4a",
+        "duration": 7.31,
+        "label": "DJ Intro — Daryl Hall & John Oates",
+        "transcript": "I'm sure everyone in Vice City can relate to this next one. It's crime pays by Darryl Hall and John Oates.",
+        "trackId": "track-1608"
+      },
+      "dj-intro-depeche-mode-people-are-people-01": {
+        "id": "dj-intro-depeche-mode-people-are-people-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-depeche-mode-people-are-people-01.m4a",
+        "duration": 1.77,
+        "label": "DJ Intro — Depeche Mode",
+        "transcript": "Here's the passion mode.",
+        "trackId": "track-1632"
+      },
+      "dj-intro-donna-summer-she-works-hard-for-the-money-01": {
+        "id": "dj-intro-donna-summer-she-works-hard-for-the-money-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-donna-summer-she-works-hard-for-the-money-01.m4a",
+        "duration": 9.17,
+        "label": "DJ Intro — Donna Summer",
+        "transcript": "You'll probably like this next one, Brigitte. It's She Works hard for the money by Donna Summer. Hard for the money. Was she a dumb, too?",
+        "trackId": "track-1634"
+      },
+      "dj-intro-donna-summer-state-of-independence-01": {
+        "id": "dj-intro-donna-summer-state-of-independence-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-donna-summer-state-of-independence-01.m4a",
+        "duration": 6.37,
+        "label": "DJ Intro — Donna Summer",
+        "transcript": "Where's all my Calypso sent heads at? Next up, State of Independence by Donna Summer.",
+        "trackId": "track-1605"
+      },
+      "dj-intro-donna-summer-state-of-independence-02": {
+        "id": "dj-intro-donna-summer-state-of-independence-02",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-donna-summer-state-of-independence-02.m4a",
+        "duration": 10.33,
+        "label": "DJ Intro — Donna Summer",
+        "transcript": "Originally released by John and Van Jealous. It didn't chart, but then Donna Sommer made this cover version uh, hit a year later in 1982.",
+        "trackId": "track-1605"
+      },
+      "dj-intro-donna-summer-state-of-independence-03": {
+        "id": "dj-intro-donna-summer-state-of-independence-03",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-donna-summer-state-of-independence-03.m4a",
+        "duration": 11.11,
+        "label": "DJ Intro — Donna Summer",
+        "transcript": "Originally released by John and Van Jealous, it didn't chart but then, Donna Sammer made this cover version a hit, a year later in 1982.",
+        "trackId": "track-1605"
+      },
+      "dj-intro-echo-and-the-bunnymen-lips-like-sugar-01": {
+        "id": "dj-intro-echo-and-the-bunnymen-lips-like-sugar-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-echo-and-the-bunnymen-lips-like-sugar-01.m4a",
+        "duration": 3.31,
+        "label": "DJ Intro — Echo & The Bunnymen",
+        "transcript": "Here's lips like sugar by Echo and the Bunnyman.",
+        "trackId": "track-1677"
+      },
+      "dj-intro-elton-john-kiss-the-bride-01": {
+        "id": "dj-intro-elton-john-kiss-the-bride-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-elton-john-kiss-the-bride-01.m4a",
+        "duration": 12.17,
+        "label": "DJ Intro — Elton John",
+        "transcript": "Here's a track from my close personal friend, Elton, Hercules, John. I remember when we used to cover ourselves head to toe and whipped cream and give each other piggyback rides backstage at the Enormodome. Good times.",
+        "trackId": "track-1678"
+      },
+      "dj-intro-erasure-sometimes-01": {
+        "id": "dj-intro-erasure-sometimes-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-erasure-sometimes-01.m4a",
+        "duration": 9.37,
+        "label": "DJ Intro — Erasure",
+        "transcript": "This next one is about the pleasure and pain you feel with a partner. Brzeit approves. It's sometimes by a ratio.",
+        "trackId": "track-1635"
+      },
+      "dj-intro-feargal-sharkey-a-good-heart-01": {
+        "id": "dj-intro-feargal-sharkey-a-good-heart-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-feargal-sharkey-a-good-heart-01.m4a",
+        "duration": 8.11,
+        "label": "DJ Intro — Feargal Sharkey",
+        "transcript": "Just like my cardio thoracic surgeon, this next song claims a good heart is hard to find these days. Here's Fergal Sharky.",
+        "trackId": "track-1679"
+      },
+      "dj-intro-fox-the-fox-precious-little-diamond-01": {
+        "id": "dj-intro-fox-the-fox-precious-little-diamond-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-fox-the-fox-precious-little-diamond-01.m4a",
+        "duration": 3.51,
+        "label": "DJ Intro — Fox The Fox",
+        "transcript": "Here's Fox the Fox with precious little diamond.",
+        "trackId": "track-1743"
+      },
+      "dj-intro-howard-jones-things-can-only-get-better-01": {
+        "id": "dj-intro-howard-jones-things-can-only-get-better-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-howard-jones-things-can-only-get-better-01.m4a",
+        "duration": 10.83,
+        "label": "DJ Intro — Howard Jones",
+        "transcript": "I remember saying this exact thing, the last time I was dragged on my face by a horse across Ocean Beach Avenue. Things can only get better! Here's Howard Jones.",
+        "trackId": "track-1684"
+      },
+      "dj-intro-information-society-what-s-on-your-mind-pure-energy-01": {
+        "id": "dj-intro-information-society-what-s-on-your-mind-pure-energy-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-information-society-what-s-on-your-mind-pure-energy-01.m4a",
+        "duration": 7.77,
+        "label": "DJ Intro — Information Society",
+        "transcript": "What's on your mind? All the executive board members I've tied up. Now, Brishaite, that's the name of this song.",
+        "trackId": "track-1686"
+      },
+      "dj-intro-jellybean-ft-elisa-fiorillo-who-found-who-01": {
+        "id": "dj-intro-jellybean-ft-elisa-fiorillo-who-found-who-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-jellybean-ft-elisa-fiorillo-who-found-who-01.m4a",
+        "duration": 7.81,
+        "label": "DJ Intro — Jellybean Ft. Elisa Fiorillo",
+        "transcript": "Here's who found who by Jellybean. Hey, did you know that the United States is the world's number one supplier of Jellybeans?",
+        "trackId": "track-1688"
+      },
+      "dj-intro-joe-jackson-steppin-out-01": {
+        "id": "dj-intro-joe-jackson-steppin-out-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-joe-jackson-steppin-out-01.m4a",
+        "duration": 11.23,
+        "label": "DJ Intro — Joe Jackson",
+        "transcript": "Here's a stone-cold, vise city anthem from 1982 by Joe Jackson. In the piano mannet to Wat Dore lobby bar plays a beautiful rendition of this song. Check him in this out!",
+        "trackId": "track-1609"
+      },
+      "dj-intro-johnny-hates-jazz-shattered-dreams-01": {
+        "id": "dj-intro-johnny-hates-jazz-shattered-dreams-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-johnny-hates-jazz-shattered-dreams-01.m4a",
+        "duration": 10.31,
+        "label": "DJ Intro — Johnny Hates Jazz",
+        "transcript": "Okay, okay. Let's keep it fun and festive. This next one is called... Oh, shattered dreams. By Johnny Hates Jazz.",
+        "trackId": "track-1717"
+      },
+      "dj-intro-kano-another-life-01": {
+        "id": "dj-intro-kano-another-life-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-kano-another-life-01.m4a",
+        "duration": 6.93,
+        "label": "DJ Intro — Kano",
+        "transcript": "This next song highly influenced a lot of modern electronic music. This is another life by KNO.",
+        "trackId": "track-1610"
+      },
+      "dj-intro-laid-back-white-horse-01": {
+        "id": "dj-intro-laid-back-white-horse-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-laid-back-white-horse-01.m4a",
+        "duration": 9.11,
+        "label": "DJ Intro — Laid Back",
+        "transcript": "This next song is called White Horse. Someone told me it's a metaphor for drugs, but I don't know any drug that makes you act like a horse.",
+        "trackId": "track-1690"
+      },
+      "dj-intro-lionel-richie-all-night-long-all-night-01": {
+        "id": "dj-intro-lionel-richie-all-night-long-all-night-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-lionel-richie-all-night-long-all-night-01.m4a",
+        "duration": 3.05,
+        "label": "DJ Intro — Lionel Richie",
+        "transcript": "Here's Lionel Richie with All Night Long.",
+        "trackId": "track-1646"
+      },
+      "dj-intro-lionel-richie-dancing-on-the-ceiling-01": {
+        "id": "dj-intro-lionel-richie-dancing-on-the-ceiling-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-lionel-richie-dancing-on-the-ceiling-01.m4a",
+        "duration": 11.33,
+        "label": "DJ Intro — Lionel Richie",
+        "transcript": "I've been trying to grow a Lionel Richie mustache for years. I'm still of a couple dozen hairs away, but I'll get there. Here he is with Dense on the ceiling.",
+        "trackId": "track-1647"
+      },
+      "dj-intro-living-in-a-box-blow-the-house-down-01": {
+        "id": "dj-intro-living-in-a-box-blow-the-house-down-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-living-in-a-box-blow-the-house-down-01.m4a",
+        "duration": 9.67,
+        "label": "DJ Intro — Living In A Box",
+        "transcript": "This next song is by a band called Living in a Box, which is what I have some of my clients do for weeks at a time.",
+        "trackId": "track-1648"
+      },
+      "dj-intro-miami-sound-machine-dr-beat-01": {
+        "id": "dj-intro-miami-sound-machine-dr-beat-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-miami-sound-machine-dr-beat-01.m4a",
+        "duration": 5.21,
+        "label": "DJ Intro — Miami Sound Machine",
+        "transcript": "This is Dr. Beat by Vice City's favorite Vice City sound machine.",
+        "trackId": "track-1777"
+      },
+      "dj-intro-miami-sound-machine-dr-beat-02": {
+        "id": "dj-intro-miami-sound-machine-dr-beat-02",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-miami-sound-machine-dr-beat-02.m4a",
+        "duration": 4.75,
+        "label": "DJ Intro — Miami Sound Machine",
+        "transcript": "This is Dr. Pete by Vice City's favorite Miami sound machine.",
+        "trackId": "track-1777"
+      },
+      "dj-intro-new-order-thieves-like-us-01": {
+        "id": "dj-intro-new-order-thieves-like-us-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-new-order-thieves-like-us-01.m4a",
+        "duration": 4.83,
+        "label": "DJ Intro — New Order",
+        "transcript": "Holy synthpop! Next is Thieves Like Us by New Order.",
+        "trackId": "track-1692"
+      },
+      "dj-intro-orchestral-manoeuvres-in-the-dark-if-you-leave-01": {
+        "id": "dj-intro-orchestral-manoeuvres-in-the-dark-if-you-leave-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-orchestral-manoeuvres-in-the-dark-if-you-leave-01.m4a",
+        "duration": 6.91,
+        "label": "DJ Intro — Orchestral Manoeuvres In The Dark",
+        "transcript": "This is one of the sounds of the 80s. It's If You Leave by orchestral maneuvers in the dark.",
+        "trackId": "track-1723"
+      },
+      "dj-intro-propaganda-duel-bittersweet-01": {
+        "id": "dj-intro-propaganda-duel-bittersweet-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-propaganda-duel-bittersweet-01.m4a",
+        "duration": 11.27,
+        "label": "DJ Intro — Propaganda",
+        "transcript": "Next is dual by propaganda. Don't worry, this is the good kind of propaganda. Not the kind that justifies violence and polarizes society.",
+        "trackId": "track-1756"
+      },
+      "dj-intro-red-7-heartbeat-01": {
+        "id": "dj-intro-red-7-heartbeat-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-red-7-heartbeat-01.m4a",
+        "duration": 7.21,
+        "label": "DJ Intro — Red 7",
+        "transcript": "If you're a fan of the human circulatory system, he'll love this next one. It's heartbeat by Red7.",
+        "trackId": "track-1611"
+      },
+      "dj-intro-robert-palmer-i-didn-t-mean-to-turn-you-on-01": {
+        "id": "dj-intro-robert-palmer-i-didn-t-mean-to-turn-you-on-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-robert-palmer-i-didn-t-mean-to-turn-you-on-01.m4a",
+        "duration": 11.57,
+        "label": "DJ Intro — Robert Palmer",
+        "transcript": "DJ Al here playing some Robert Palmer on Vice City FM. The two of us go way back. Hey, are you seeing those guitar playing music video mannequin girls in your head right now?",
+        "trackId": "track-1653"
+      },
+      "dj-intro-rod-stewart-infatuation-01": {
+        "id": "dj-intro-rod-stewart-infatuation-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-rod-stewart-infatuation-01.m4a",
+        "duration": 6.01,
+        "label": "DJ Intro — Rod Stewart",
+        "transcript": "Here's a song for all you creepy obsessives everywhere. This is infatuation by Rod Stewart.",
+        "trackId": "track-1612"
+      },
+      "dj-intro-simple-minds-alive-and-kicking-01": {
+        "id": "dj-intro-simple-minds-alive-and-kicking-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-simple-minds-alive-and-kicking-01.m4a",
+        "duration": 6.63,
+        "label": "DJ Intro — Simple Minds",
+        "transcript": "It's simple minds with a live in kicking. Oh, the kicking part is my favorite.",
+        "trackId": "track-1654"
+      },
+      "dj-intro-simple-minds-love-song-01": {
+        "id": "dj-intro-simple-minds-love-song-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-simple-minds-love-song-01.m4a",
+        "duration": 2.43,
+        "label": "DJ Intro — Simple Minds",
+        "transcript": "This one's called Love Song.",
+        "trackId": "track-1699"
+      },
+      "dj-intro-simply-red-money-s-too-tight-to-mention-01": {
+        "id": "dj-intro-simply-red-money-s-too-tight-to-mention-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-simply-red-money-s-too-tight-to-mention-01.m4a",
+        "duration": 2.41,
+        "label": "DJ Intro — Simply Red",
+        "transcript": "It's Money's Too tight by Simply Red.",
+        "trackId": "track-1613"
+      },
+      "dj-intro-stanley-clarke-and-george-duke-winners-01": {
+        "id": "dj-intro-stanley-clarke-and-george-duke-winners-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-stanley-clarke-and-george-duke-winners-01.m4a",
+        "duration": 6.57,
+        "label": "DJ Intro — Stanley Clarke & George Duke",
+        "transcript": "Alright, let's kick it up a notch. Up next, it's winners by Stanley Clark in George Duke.",
+        "trackId": "track-1614"
+      },
+      "dj-intro-steve-winwood-valerie-01": {
+        "id": "dj-intro-steve-winwood-valerie-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-steve-winwood-valerie-01.m4a",
+        "duration": 2.05,
+        "label": "DJ Intro — Steve Winwood",
+        "transcript": "It's Valerie by Steve Wynwood.",
+        "trackId": "track-1703"
+      },
+      "dj-intro-stevie-nicks-wild-heart-01": {
+        "id": "dj-intro-stevie-nicks-wild-heart-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-stevie-nicks-wild-heart-01.m4a",
+        "duration": 2.51,
+        "label": "DJ Intro — Stevie Nicks",
+        "transcript": "It's Stevie Nix with Wild Heart.",
+        "trackId": "track-1761"
+      },
+      "dj-intro-sting-if-you-love-somebody-set-them-free-01": {
+        "id": "dj-intro-sting-if-you-love-somebody-set-them-free-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-sting-if-you-love-somebody-set-them-free-01.m4a",
+        "duration": 8.61,
+        "label": "DJ Intro — Sting",
+        "transcript": "Next up is staying with if you love somebody, set them free. I couldn't disagree with that sentiment more.",
+        "trackId": "track-1655"
+      },
+      "dj-intro-tears-for-fears-head-over-heels-01": {
+        "id": "dj-intro-tears-for-fears-head-over-heels-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-tears-for-fears-head-over-heels-01.m4a",
+        "duration": 8.31,
+        "label": "DJ Intro — Tears For Fears",
+        "transcript": "Now what do you say? Let's get into a little tears for fears and attract from their insanely popular second album songs from the big chair",
+        "trackId": "track-1616"
+      },
+      "dj-intro-the-motels-suddenly-last-summer-01": {
+        "id": "dj-intro-the-motels-suddenly-last-summer-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-the-motels-suddenly-last-summer-01.m4a",
+        "duration": 12.73,
+        "label": "DJ Intro — The Motels",
+        "transcript": "This is suddenly last summer by the motels. Hey Brigitte, you ever have any weird experiences at motels? Almost exclusively. Wanna have another? No thanks.",
+        "trackId": "track-1706"
+      },
+      "dj-intro-the-pointer-sisters-hot-together-01": {
+        "id": "dj-intro-the-pointer-sisters-hot-together-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-the-pointer-sisters-hot-together-01.m4a",
+        "duration": 5.97,
+        "label": "DJ Intro — The Pointer Sisters",
+        "transcript": "Alright, it's time for some sibling rock! Here's the pointer sisters with hot together!",
+        "trackId": "track-1617"
+      },
+      "dj-intro-the-pointer-sisters-neutron-dance-01": {
+        "id": "dj-intro-the-pointer-sisters-neutron-dance-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-the-pointer-sisters-neutron-dance-01.m4a",
+        "duration": 8.07,
+        "label": "DJ Intro — The Pointer Sisters",
+        "transcript": "Alright, here's a song for all of you nuclear and particle physicists out there. It's Neutron Dance by the Pointer Sisters.",
+        "trackId": "track-1619"
+      },
+      "dj-intro-the-sisters-of-mercy-lucretia-my-reflection-01": {
+        "id": "dj-intro-the-sisters-of-mercy-lucretia-my-reflection-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-the-sisters-of-mercy-lucretia-my-reflection-01.m4a",
+        "duration": 10.99,
+        "label": "DJ Intro — The Sisters Of Mercy",
+        "transcript": "Yeah, as you could probably tell, I am VERY goth. I am SUPER goth. No one's gothier than me. This is the Sisters of Mercy with Lucretia My Reflection.",
+        "trackId": "track-1728"
+      },
+      "dj-intro-the-thompson-twins-love-on-your-side-01": {
+        "id": "dj-intro-the-thompson-twins-love-on-your-side-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-the-thompson-twins-love-on-your-side-01.m4a",
+        "duration": 10.33,
+        "label": "DJ Intro — The Thompson Twins",
+        "transcript": "What am I all time favorite bands? The Thompson Twins! There's just one thing that's always bugged me about these guys. The Thompson Twins are actually three people!",
+        "trackId": "track-1765"
+      },
+      "dj-intro-tina-turner-we-don-t-need-another-hero-thunderdome-01": {
+        "id": "dj-intro-tina-turner-we-don-t-need-another-hero-thunderdome-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-tina-turner-we-don-t-need-another-hero-thunderdome-01.m4a",
+        "duration": 4.31,
+        "label": "DJ Intro — Tina Turner",
+        "transcript": "The great Tina Turner with we don't need another hero.",
+        "trackId": "track-1660"
+      },
+      "dj-intro-wang-chung-everybody-have-fun-tonight-01": {
+        "id": "dj-intro-wang-chung-everybody-have-fun-tonight-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-wang-chung-everybody-have-fun-tonight-01.m4a",
+        "duration": 3.23,
+        "label": "DJ Intro — Wang Chung",
+        "transcript": "Alright, Wang Chung on by City FM.",
+        "trackId": "track-1622"
+      },
+      "dj-intro-wax-bridge-to-your-heart-01": {
+        "id": "dj-intro-wax-bridge-to-your-heart-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-intro-wax-bridge-to-your-heart-01.m4a",
+        "duration": 14.57,
+        "label": "DJ Intro — Wax",
+        "transcript": "Next up, we have wax with bridge to your heart. Wax? I put hot wax on many world leaders. Now that's great, Brigitte. Thanks for always contributing something relevant to the conversation.",
+        "trackId": "track-1767"
+      }
+    },
+    "songOutros": {
+      "dj-outro-a-flock-of-seagulls-wishing-if-i-had-a-photograph-of-you-01": {
+        "id": "dj-outro-a-flock-of-seagulls-wishing-if-i-had-a-photograph-of-you-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-a-flock-of-seagulls-wishing-if-i-had-a-photograph-of-you-01.m4a",
+        "duration": 3.01,
+        "label": "DJ Outro — A Flock Of Seagulls",
+        "transcript": "A flock of seagulls on Vice City FM.",
+        "trackId": "track-1790"
+      },
+      "dj-outro-abc-vanity-kills-01": {
+        "id": "dj-outro-abc-vanity-kills-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-abc-vanity-kills-01.m4a",
+        "duration": 3.07,
+        "label": "DJ Outro — Abc",
+        "transcript": "ABC with Vanity Kills!",
+        "trackId": "track-1662"
+      },
+      "dj-outro-alexander-o-neal-fake-01": {
+        "id": "dj-outro-alexander-o-neal-fake-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-alexander-o-neal-fake-01.m4a",
+        "duration": 5.27,
+        "label": "DJ Outro — Alexander O'Neal",
+        "transcript": "Whoo, better put some ice on that burn! That was fake by Alexander O'Neill.",
+        "trackId": "track-1663"
+      },
+      "dj-outro-big-audio-dynamite-e-mc2-01": {
+        "id": "dj-outro-big-audio-dynamite-e-mc2-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-big-audio-dynamite-e-mc2-01.m4a",
+        "duration": 7.51,
+        "label": "DJ Outro — Big Audio Dynamite",
+        "transcript": "Way to go, Einstein! You inspired E equals MC squared by big audio dynamite! Great job!",
+        "trackId": "track-1733"
+      },
+      "dj-outro-billy-idol-flesh-for-fantasy-01": {
+        "id": "dj-outro-billy-idol-flesh-for-fantasy-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-billy-idol-flesh-for-fantasy-01.m4a",
+        "duration": 2.41,
+        "label": "DJ Outro — Billy Idol",
+        "transcript": "Flush for fantasy from Billy Idol.",
+        "trackId": "track-1601"
+      },
+      "dj-outro-billy-ocean-loverboy-01": {
+        "id": "dj-outro-billy-ocean-loverboy-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-billy-ocean-loverboy-01.m4a",
+        "duration": 8.97,
+        "label": "DJ Outro — Billy Ocean",
+        "transcript": "Billiojan with his hit song, Loverboy. Man, I wish Loverboy would release a song called Billiojan. That'd be really cool.",
+        "trackId": "track-1628"
+      },
+      "dj-outro-blancmange-don-t-tell-me-01": {
+        "id": "dj-outro-blancmange-don-t-tell-me-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-blancmange-don-t-tell-me-01.m4a",
+        "duration": 4.33,
+        "label": "DJ Outro — Blancmange",
+        "transcript": "Love it, love it, love it! That was Don't Tell Me by Blomange.",
+        "trackId": "track-1670"
+      },
+      "dj-outro-bryan-ferry-kiss-and-tell-01": {
+        "id": "dj-outro-bryan-ferry-kiss-and-tell-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-bryan-ferry-kiss-and-tell-01.m4a",
+        "duration": 2.87,
+        "label": "DJ Outro — Bryan Ferry",
+        "transcript": "That was Kiss and Tell by Brian Ferry.",
+        "trackId": "track-1734"
+      },
+      "dj-outro-change-searching-01": {
+        "id": "dj-outro-change-searching-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-change-searching-01.m4a",
+        "duration": 6.91,
+        "label": "DJ Outro — Change",
+        "transcript": "Oh, so funky! That was searching by change with an uncredited vocal by Luther Bandros.",
+        "trackId": "track-1602"
+      },
+      "dj-outro-china-crisis-working-with-fire-and-steel-01": {
+        "id": "dj-outro-china-crisis-working-with-fire-and-steel-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-china-crisis-working-with-fire-and-steel-01.m4a",
+        "duration": 7.57,
+        "label": "DJ Outro — China Crisis",
+        "transcript": "Too much synthesizer? Never! It's the 80s! And that was working with Fire and Steel by China Crisis.",
+        "trackId": "track-1674"
+      },
+      "dj-outro-daryl-hall-and-john-oates-crime-pays-01": {
+        "id": "dj-outro-daryl-hall-and-john-oates-crime-pays-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-daryl-hall-and-john-oates-crime-pays-01.m4a",
+        "duration": 9.91,
+        "label": "DJ Outro — Daryl Hall & John Oates",
+        "transcript": "I hope you were only doing completely legal, wholesome, family-friendly things while you were listening to that song. Darryl Holland, John Oates with CrimePays.",
+        "trackId": "track-1608"
+      },
+      "dj-outro-depeche-mode-people-are-people-01": {
+        "id": "dj-outro-depeche-mode-people-are-people-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-depeche-mode-people-are-people-01.m4a",
+        "duration": 9.67,
+        "label": "DJ Outro — Depeche Mode",
+        "transcript": "Non-violence brotherhood? Yeah, those are pretty alien concepts here in Vice City. That was people are people by the Peshmoad.",
+        "trackId": "track-1632"
+      },
+      "dj-outro-donna-summer-she-works-hard-for-the-money-01": {
+        "id": "dj-outro-donna-summer-she-works-hard-for-the-money-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-donna-summer-she-works-hard-for-the-money-01.m4a",
+        "duration": 6.37,
+        "label": "DJ Outro — Donna Summer",
+        "transcript": "That one was about a bathroom attendant. Seriously, she works hard for the money by Donna Summer.",
+        "trackId": "track-1634"
+      },
+      "dj-outro-donna-summer-state-of-independence-01": {
+        "id": "dj-outro-donna-summer-state-of-independence-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-donna-summer-state-of-independence-01.m4a",
+        "duration": 8.03,
+        "label": "DJ Outro — Donna Summer",
+        "transcript": "That song delivered me to a sacred place of universal oneness. Thank you, Donna Summer! That was State of Independence!",
+        "trackId": "track-1605"
+      },
+      "dj-outro-donna-summer-state-of-independence-02": {
+        "id": "dj-outro-donna-summer-state-of-independence-02",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-donna-summer-state-of-independence-02.m4a",
+        "duration": 4.63,
+        "label": "DJ Outro — Donna Summer",
+        "transcript": "How good was that, Donna Summer, State of Independence?",
+        "trackId": "track-1605"
+      },
+      "dj-outro-donna-summer-state-of-independence-03": {
+        "id": "dj-outro-donna-summer-state-of-independence-03",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-donna-summer-state-of-independence-03.m4a",
+        "duration": 4.83,
+        "label": "DJ Outro — Donna Summer",
+        "transcript": "How good was that? Donna Sama, State of Independence.",
+        "trackId": "track-1605"
+      },
+      "dj-outro-echo-and-the-bunnymen-lips-like-sugar-01": {
+        "id": "dj-outro-echo-and-the-bunnymen-lips-like-sugar-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-echo-and-the-bunnymen-lips-like-sugar-01.m4a",
+        "duration": 5.83,
+        "label": "DJ Outro — Echo & The Bunnymen",
+        "transcript": "You were just repeatedly smooched by lips like sugar from Echo and the Bunnyman.",
+        "trackId": "track-1677"
+      },
+      "dj-outro-elton-john-kiss-the-bride-01": {
+        "id": "dj-outro-elton-john-kiss-the-bride-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-elton-john-kiss-the-bride-01.m4a",
+        "duration": 9.63,
+        "label": "DJ Outro — Elton John",
+        "transcript": "Now, Elton apparently wants to kiss the bride. I say, go for it. But in home, no tongue. Let's keep this wedding classy.",
+        "trackId": "track-1678"
+      },
+      "dj-outro-erasure-sometimes-01": {
+        "id": "dj-outro-erasure-sometimes-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-erasure-sometimes-01.m4a",
+        "duration": 7.77,
+        "label": "DJ Outro — Erasure",
+        "transcript": "Jeez, explore the complexities of love and emotional vulnerability much? That was sometimes fire ratio.",
+        "trackId": "track-1635"
+      },
+      "dj-outro-feargal-sharkey-a-good-heart-01": {
+        "id": "dj-outro-feargal-sharkey-a-good-heart-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-feargal-sharkey-a-good-heart-01.m4a",
+        "duration": 2.91,
+        "label": "DJ Outro — Feargal Sharkey",
+        "transcript": "That was a good heart by Fergal Sharkey.",
+        "trackId": "track-1679"
+      },
+      "dj-outro-fine-young-cannibals-good-thing-01": {
+        "id": "dj-outro-fine-young-cannibals-good-thing-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-fine-young-cannibals-good-thing-01.m4a",
+        "duration": 9.27,
+        "label": "DJ Outro — Fine Young Cannibals",
+        "transcript": "That's fine young cannibals on your radio, and I command you to keep it right here on Vice City FM. You're one stop shop for all things 80s.",
+        "trackId": "track-1680"
+      },
+      "dj-outro-fox-the-fox-precious-little-diamond-01": {
+        "id": "dj-outro-fox-the-fox-precious-little-diamond-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-fox-the-fox-precious-little-diamond-01.m4a",
+        "duration": 9.17,
+        "label": "DJ Outro — Fox The Fox",
+        "transcript": "Did it sound like an extraterrestrial was playing guitar for a part of that? Yeah, maybe it's just me. That was precious little diamond by Fox the Fox.",
+        "trackId": "track-1743"
+      },
+      "dj-outro-howard-jones-things-can-only-get-better-01": {
+        "id": "dj-outro-howard-jones-things-can-only-get-better-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-howard-jones-things-can-only-get-better-01.m4a",
+        "duration": 5.53,
+        "label": "DJ Outro — Howard Jones",
+        "transcript": "And the WOZ have it! That was THINGS CAN ONLY GET BETTER by Howard Jones.",
+        "trackId": "track-1684"
+      },
+      "dj-outro-information-society-what-s-on-your-mind-pure-energy-01": {
+        "id": "dj-outro-information-society-what-s-on-your-mind-pure-energy-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-information-society-what-s-on-your-mind-pure-energy-01.m4a",
+        "duration": 11.11,
+        "label": "DJ Outro — Information Society",
+        "transcript": "Sure, you might think you're cool, but are you cool enough to use a Leonard Nimoy voice sample in your hit song? No, I didn't think so because you're not information society",
+        "trackId": "track-1686"
+      },
+      "dj-outro-jellybean-ft-elisa-fiorillo-who-found-who-01": {
+        "id": "dj-outro-jellybean-ft-elisa-fiorillo-who-found-who-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-jellybean-ft-elisa-fiorillo-who-found-who-01.m4a",
+        "duration": 2.33,
+        "label": "DJ Outro — Jellybean Ft. Elisa Fiorillo",
+        "transcript": "Jellybean with who found who?",
+        "trackId": "track-1688"
+      },
+      "dj-outro-joe-jackson-steppin-out-01": {
+        "id": "dj-outro-joe-jackson-steppin-out-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-joe-jackson-steppin-out-01.m4a",
+        "duration": 9.41,
+        "label": "DJ Outro — Joe Jackson",
+        "transcript": "Ah, my BFF Joe Jackson. Great guy. You ever meet him, Brichite? Meet him. I used to shave his uncle. I'm not even gonna ask.",
+        "trackId": "track-1609"
+      },
+      "dj-outro-johnny-hates-jazz-shattered-dreams-01": {
+        "id": "dj-outro-johnny-hates-jazz-shattered-dreams-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-johnny-hates-jazz-shattered-dreams-01.m4a",
+        "duration": 6.63,
+        "label": "DJ Outro — Johnny Hates Jazz",
+        "transcript": "I think I love that song even more than Johnny Hates Jazz. That was Shatter Dreams.",
+        "trackId": "track-1717"
+      },
+      "dj-outro-kano-another-life-01": {
+        "id": "dj-outro-kano-another-life-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-kano-another-life-01.m4a",
+        "duration": 5.93,
+        "label": "DJ Outro — Kano",
+        "transcript": "Italian disco. Is there any other kind that was cano with another life?",
+        "trackId": "track-1610"
+      },
+      "dj-outro-laid-back-white-horse-01": {
+        "id": "dj-outro-laid-back-white-horse-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-laid-back-white-horse-01.m4a",
+        "duration": 3.63,
+        "label": "DJ Outro — Laid Back",
+        "transcript": "We all just wrote that white horse together with laid back.",
+        "trackId": "track-1690"
+      },
+      "dj-outro-lionel-richie-all-night-long-all-night-01": {
+        "id": "dj-outro-lionel-richie-all-night-long-all-night-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-lionel-richie-all-night-long-all-night-01.m4a",
+        "duration": 5.51,
+        "label": "DJ Outro — Lionel Richie",
+        "transcript": "All night long by Lionel Richie, amazing sex dungeon song.",
+        "trackId": "track-1646"
+      },
+      "dj-outro-lionel-richie-dancing-on-the-ceiling-01": {
+        "id": "dj-outro-lionel-richie-dancing-on-the-ceiling-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-lionel-richie-dancing-on-the-ceiling-01.m4a",
+        "duration": 9.03,
+        "label": "DJ Outro — Lionel Richie",
+        "transcript": "Lionel Richie there with dancing on the ceiling. Doesn't that just put you in a good mode? Yeah, for something. Oops.",
+        "trackId": "track-1647"
+      },
+      "dj-outro-living-in-a-box-blow-the-house-down-01": {
+        "id": "dj-outro-living-in-a-box-blow-the-house-down-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-living-in-a-box-blow-the-house-down-01.m4a",
+        "duration": 4.51,
+        "label": "DJ Outro — Living In A Box",
+        "transcript": "Oh yeah, that was blow the house down by living in a box.",
+        "trackId": "track-1648"
+      },
+      "dj-outro-new-order-thieves-like-us-01": {
+        "id": "dj-outro-new-order-thieves-like-us-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-new-order-thieves-like-us-01.m4a",
+        "duration": 10.93,
+        "label": "DJ Outro — New Order",
+        "transcript": "That was thieves like us by new order. Yes, love can be painful. You have no idea, not yet.",
+        "trackId": "track-1692"
+      },
+      "dj-outro-orchestral-manoeuvres-in-the-dark-if-you-leave-01": {
+        "id": "dj-outro-orchestral-manoeuvres-in-the-dark-if-you-leave-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-orchestral-manoeuvres-in-the-dark-if-you-leave-01.m4a",
+        "duration": 3.47,
+        "label": "DJ Outro — Orchestral Manoeuvres In The Dark",
+        "transcript": "That was If You Leave by orchestral maneuvers on the dark.",
+        "trackId": "track-1723"
+      },
+      "dj-outro-propaganda-duel-bittersweet-01": {
+        "id": "dj-outro-propaganda-duel-bittersweet-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-propaganda-duel-bittersweet-01.m4a",
+        "duration": 3.13,
+        "label": "DJ Outro — Propaganda",
+        "transcript": "That was propaganda on Vice City FM.",
+        "trackId": "track-1756"
+      },
+      "dj-outro-red-7-heartbeat-01": {
+        "id": "dj-outro-red-7-heartbeat-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-red-7-heartbeat-01.m4a",
+        "duration": 7.53,
+        "label": "DJ Outro — Red 7",
+        "transcript": "I sing that one every time I see my cardiologist. So basically every single day, that was Heartbeat by Red Seven.",
+        "trackId": "track-1611"
+      },
+      "dj-outro-robert-palmer-i-didn-t-mean-to-turn-you-on-01": {
+        "id": "dj-outro-robert-palmer-i-didn-t-mean-to-turn-you-on-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-robert-palmer-i-didn-t-mean-to-turn-you-on-01.m4a",
+        "duration": 14.43,
+        "label": "DJ Outro — Robert Palmer",
+        "transcript": "It's okay, Robert. I forgive you. Don't worry about it. No harm. No foul. Look, I didn't mean to turn you on either. Let's just forget about the whole thing. Hey, Al. I did mean to turn you on. Yikes.",
+        "trackId": "track-1653"
+      },
+      "dj-outro-rod-stewart-infatuation-01": {
+        "id": "dj-outro-rod-stewart-infatuation-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-rod-stewart-infatuation-01.m4a",
+        "duration": 2.93,
+        "label": "DJ Outro — Rod Stewart",
+        "transcript": "That was infatuation by Rod Stewart.",
+        "trackId": "track-1612"
+      },
+      "dj-outro-simple-minds-alive-and-kicking-01": {
+        "id": "dj-outro-simple-minds-alive-and-kicking-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-simple-minds-alive-and-kicking-01.m4a",
+        "duration": 9.11,
+        "label": "DJ Outro — Simple Minds",
+        "transcript": "I sing that song every single time they check me out of the emergency room. The nurses hate it! A live in kicking by simple minds.",
+        "trackId": "track-1654"
+      },
+      "dj-outro-simple-minds-love-song-01": {
+        "id": "dj-outro-simple-minds-love-song-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-simple-minds-love-song-01.m4a",
+        "duration": 4.31,
+        "label": "DJ Outro — Simple Minds",
+        "transcript": "Great song! That was love song by Simple Minds!",
+        "trackId": "track-1699"
+      },
+      "dj-outro-simply-red-money-s-too-tight-to-mention-01": {
+        "id": "dj-outro-simply-red-money-s-too-tight-to-mention-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-simply-red-money-s-too-tight-to-mention-01.m4a",
+        "duration": 9.83,
+        "label": "DJ Outro — Simply Red",
+        "transcript": "Again, apologies to all the CEOs and 1%ors that were... you confused by that song. That was Money's Too tight by Simply Red.",
+        "trackId": "track-1613"
+      },
+      "dj-outro-stanley-clarke-and-george-duke-winners-01": {
+        "id": "dj-outro-stanley-clarke-and-george-duke-winners-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-stanley-clarke-and-george-duke-winners-01.m4a",
+        "duration": 3.07,
+        "label": "DJ Outro — Stanley Clarke & George Duke",
+        "transcript": "That was winners by Stanley Clark and George Duke.",
+        "trackId": "track-1614"
+      },
+      "dj-outro-steve-winwood-valerie-01": {
+        "id": "dj-outro-steve-winwood-valerie-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-steve-winwood-valerie-01.m4a",
+        "duration": 9.07,
+        "label": "DJ Outro — Steve Winwood",
+        "transcript": "I wonder if they ever found each other again. Do you think she's Valerie Wynwood now? I guess I could go look it up, but that would involve effort.",
+        "trackId": "track-1703"
+      },
+      "dj-outro-stevie-nicks-wild-heart-01": {
+        "id": "dj-outro-stevie-nicks-wild-heart-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-stevie-nicks-wild-heart-01.m4a",
+        "duration": 2.33,
+        "label": "DJ Outro — Stevie Nicks",
+        "transcript": "That was Wildheart on BCFM.",
+        "trackId": "track-1761"
+      },
+      "dj-outro-sting-if-you-love-somebody-set-them-free-01": {
+        "id": "dj-outro-sting-if-you-love-somebody-set-them-free-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-sting-if-you-love-somebody-set-them-free-01.m4a",
+        "duration": 6.17,
+        "label": "DJ Outro — Sting",
+        "transcript": "Alright, Gordon Sumner, AKA Sting, with if you love somebody, set them free.",
+        "trackId": "track-1655"
+      },
+      "dj-outro-tears-for-fears-head-over-heels-01": {
+        "id": "dj-outro-tears-for-fears-head-over-heels-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-tears-for-fears-head-over-heels-01.m4a",
+        "duration": 18.63,
+        "label": "DJ Outro — Tears For Fears",
+        "transcript": "Tears for fears with head over heels. Yeah, I never really understood where that expression came from I mean most people usually do have their heads over their heels, right? Not me Brzeesh people can see us in here, but your legs down. Ah, you are no fun",
+        "trackId": "track-1616"
+      },
+      "dj-outro-the-motels-suddenly-last-summer-01": {
+        "id": "dj-outro-the-motels-suddenly-last-summer-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-the-motels-suddenly-last-summer-01.m4a",
+        "duration": 4.61,
+        "label": "DJ Outro — The Motels",
+        "transcript": "You just checked into the Motels with suddenly last summer.",
+        "trackId": "track-1706"
+      },
+      "dj-outro-the-pointer-sisters-neutron-dance-01": {
+        "id": "dj-outro-the-pointer-sisters-neutron-dance-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-the-pointer-sisters-neutron-dance-01.m4a",
+        "duration": 6.15,
+        "label": "DJ Outro — The Pointer Sisters",
+        "transcript": "Ooh, we love that song! That was Neutron Dance by the Pointer Sisters!",
+        "trackId": "track-1619"
+      },
+      "dj-outro-the-sisters-of-mercy-lucretia-my-reflection-01": {
+        "id": "dj-outro-the-sisters-of-mercy-lucretia-my-reflection-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-the-sisters-of-mercy-lucretia-my-reflection-01.m4a",
+        "duration": 4.03,
+        "label": "DJ Outro — The Sisters Of Mercy",
+        "transcript": "That was the Sisters of Mercy with Lucretia my reflection.",
+        "trackId": "track-1728"
+      },
+      "dj-outro-the-thompson-twins-love-on-your-side-01": {
+        "id": "dj-outro-the-thompson-twins-love-on-your-side-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-the-thompson-twins-love-on-your-side-01.m4a",
+        "duration": 12.11,
+        "label": "DJ Outro — The Thompson Twins",
+        "transcript": "Great song. The Thompson Twins with love on your side. I like love on my side. Front, back, all force, every position really.",
+        "trackId": "track-1765"
+      },
+      "dj-outro-tina-turner-we-don-t-need-another-hero-thunderdome-01": {
+        "id": "dj-outro-tina-turner-we-don-t-need-another-hero-thunderdome-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-tina-turner-we-don-t-need-another-hero-thunderdome-01.m4a",
+        "duration": 16.77,
+        "label": "DJ Outro — Tina Turner",
+        "transcript": "Tina Turner on Vice City FM. Hey, I do Tina Turner cosplay. Have you seen me in my costume? Yes, appreciate you've wanted to work many times. I've got it in my car. Would you like to try it on? Oh! Oh! That's a hard pass.",
+        "trackId": "track-1660"
+      },
+      "dj-outro-wang-chung-everybody-have-fun-tonight-01": {
+        "id": "dj-outro-wang-chung-everybody-have-fun-tonight-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-wang-chung-everybody-have-fun-tonight-01.m4a",
+        "duration": 8.91,
+        "label": "DJ Outro — Wang Chung",
+        "transcript": "Alright, we're to the wise, if you ARE going to Wang Chiang tonight, please Wang Chiang responsibly. We don't want anybody to get hurt out there.",
+        "trackId": "track-1622"
+      },
+      "dj-outro-wax-bridge-to-your-heart-01": {
+        "id": "dj-outro-wax-bridge-to-your-heart-01",
+        "file": "stations/vice-city-fm/audio/dj/dj-outro-wax-bridge-to-your-heart-01.m4a",
+        "duration": 4.07,
+        "label": "DJ Outro — Wax",
+        "transcript": "We've all been covered in wax with bridge to your heart.",
+        "trackId": "track-1767"
+      }
+    }
+  }
+}

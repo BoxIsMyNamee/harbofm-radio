@@ -9,6 +9,24 @@
       "accent": "#C4A5FF",
       "artwork": "stations/stockyard-fm/artwork-512.png",
       "manifest": "stations/stockyard-fm/manifest.json"
+    },
+    {
+      "id": "flash-fm",
+      "name": "Flash FM",
+      "tagline": "Vice City's Pop & New Wave",
+      "frequency": "98.1 FM",
+      "accent": "#C4A5FF",
+      "artwork": "stations/flash-fm/artwork-512.png",
+      "manifest": "stations/flash-fm/manifest.json"
+    },
+    {
+      "id": "vice-city-fm",
+      "name": "Vice City FM",
+      "tagline": "80s Classics & Synth",
+      "frequency": "101.5 FM",
+      "accent": "#C4A5FF",
+      "artwork": "stations/vice-city-fm/artwork-512.png",
+      "manifest": "stations/vice-city-fm/manifest.json"
     }
   ]
 }

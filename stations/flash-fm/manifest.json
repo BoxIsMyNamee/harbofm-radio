@@ -1,0 +1,3830 @@
+{
+  "id": "flash-fm",
+  "name": "Flash FM",
+  "tagline": "Vice City's Pop & New Wave",
+  "frequency": "98.1 FM",
+  "accent": "#C4A5FF",
+  "artwork": "stations/flash-fm/artwork-512.png",
+  "tracks": [
+    {
+      "id": "track-7055",
+      "code": "7055",
+      "artist": "Addison Rae",
+      "title": "Fame Is A Gun",
+      "file": "stations/flash-fm/audio/tracks/7055-addison-rae-fame-is-a-gun.m4a",
+      "duration": 181.61,
+      "intros": [
+        "dj-intro-addison-rae-fame-is-a-gun-01"
+      ],
+      "outros": [
+        "dj-outro-addison-rae-fame-is-a-gun-01"
+      ],
+      "album": "Addison",
+      "appleMusicUrl": "https://music.apple.com/us/album/fame-is-a-gun/1809015416?i=1809015879&uo=4"
+    },
+    {
+      "id": "track-7019",
+      "code": "7019",
+      "artist": "Aluna & Jayda G",
+      "title": "Mine O' Mine",
+      "file": "stations/flash-fm/audio/tracks/7019-aluna-and-jayda-g-mine-o-mine.m4a",
+      "duration": 183.21,
+      "intros": [
+        "dj-intro-aluna-and-jayda-g-mine-o-mine-01"
+      ],
+      "outros": [
+        "dj-outro-aluna-and-jayda-g-mine-o-mine-01"
+      ],
+      "album": "Mine O' Mine - Single",
+      "appleMusicUrl": "https://music.apple.com/us/album/mine-o-mine/1617366972?i=1617366981&uo=4"
+    },
+    {
+      "id": "track-7058",
+      "code": "7058",
+      "artist": "Ariana Grande Ft. Zedd",
+      "title": "Break Free",
+      "file": "stations/flash-fm/audio/tracks/7058-ariana-grande-ft-zedd-break-free.m4a",
+      "duration": 213.89,
+      "intros": [
+        "dj-intro-ariana-grande-ft-zedd-break-free-01"
+      ],
+      "outros": [
+        "dj-outro-ariana-grande-ft-zedd-break-free-01"
+      ],
+      "album": "My Everything (Bonus Tracks Edition)",
+      "appleMusicUrl": "https://music.apple.com/us/album/break-free-feat-zedd/1440852353?i=1440852687&uo=4"
+    },
+    {
+      "id": "track-7059",
+      "code": "7059",
+      "artist": "Billie Eilish",
+      "title": "Lunch",
+      "file": "stations/flash-fm/audio/tracks/7059-billie-eilish-lunch.m4a",
+      "duration": 174.36,
+      "intros": [
+        "dj-intro-billie-eilish-lunch-01"
+      ],
+      "outros": [
+        "dj-outro-billie-eilish-lunch-01"
+      ],
+      "album": "HIT ME HARD AND SOFT",
+      "appleMusicUrl": "https://music.apple.com/us/album/lunch/1739659134?i=1739659140&uo=4"
+    },
+    {
+      "id": "track-7138",
+      "code": "7138",
+      "artist": "Booty Luv",
+      "title": "Shine",
+      "file": "stations/flash-fm/audio/tracks/7138-booty-luv-shine.m4a",
+      "duration": 192.09,
+      "intros": [],
+      "outros": [],
+      "album": "Boogie 2Nite",
+      "appleMusicUrl": "https://music.apple.com/us/album/shine/1216919301?i=1216919304&uo=4"
+    },
+    {
+      "id": "track-7060",
+      "code": "7060",
+      "artist": "Brittany Howard",
+      "title": "Prove It To You",
+      "file": "stations/flash-fm/audio/tracks/7060-brittany-howard-prove-it-to-you.m4a",
+      "duration": 183.23,
+      "intros": [
+        "dj-intro-brittany-howard-prove-it-to-you-01"
+      ],
+      "outros": [
+        "dj-outro-brittany-howard-prove-it-to-you-01"
+      ],
+      "album": "Prove It To You (Extended Edit) - EP",
+      "appleMusicUrl": "https://music.apple.com/us/album/prove-it-to-you/1728749739?i=1728749900&uo=4"
+    },
+    {
+      "id": "track-7109",
+      "code": "7109",
+      "artist": "Ca7Riel & Paco Amoroso, Pinkpantheress, Fred Again.., Etienne De Crécy",
+      "title": "Sexy Magic",
+      "file": "stations/flash-fm/audio/tracks/7109-ca7riel-and-paco-amoroso-pinkpantheress-fred-again-etienne-de-crecy-sexy-magic.m4a",
+      "duration": 190.08,
+      "intros": [
+        "dj-intro-ca7riel-and-paco-amoroso-pinkpantheress-fred-again-etienne-de-crecy-sexy-magic-01"
+      ],
+      "outros": [
+        "dj-outro-ca7riel-and-paco-amoroso-pinkpantheress-fred-again-etienne-de-crecy-sexy-magic-01"
+      ],
+      "album": "Grand Theft Auto VI: The Album",
+      "appleMusicUrl": "https://music.apple.com/us/album/sexy-magic/6812476961?i=6812477269&uo=4"
+    },
+    {
+      "id": "track-7098",
+      "code": "7098",
+      "artist": "Calvin Harris Ft. Pharrell Williams, Katy Perry & Big Sean",
+      "title": "Feels",
+      "file": "stations/flash-fm/audio/tracks/7098-calvin-harris-ft-pharrell-williams-katy-perry-and-big-sean-feels.m4a",
+      "duration": 200.66,
+      "intros": [
+        "dj-intro-calvin-harris-ft-pharrell-williams-katy-perry-and-big-sean-feels-01"
+      ],
+      "outros": [
+        "dj-outro-calvin-harris-ft-pharrell-williams-katy-perry-and-big-sean-feels-01"
+      ],
+      "album": "Feels (Originally Performed by Calvin Harris, Pharrell Williams, Katy Perry & Big Sean) [Karaoke Instrumental] - Single",
+      "appleMusicUrl": "https://music.apple.com/us/album/feels-originally-performed-by-calvin-harris-pharrell/1263083325?i=1263083343&uo=4"
+    },
+    {
+      "id": "track-7089",
+      "code": "7089",
+      "artist": "Camelphat & Elderbrook",
+      "title": "Cola",
+      "file": "stations/flash-fm/audio/tracks/7089-camelphat-and-elderbrook-cola.m4a",
+      "duration": 213.59,
+      "intros": [
+        "dj-intro-camelphat-and-elderbrook-cola-01"
+      ],
+      "outros": [
+        "dj-outro-camelphat-and-elderbrook-cola-01"
+      ],
+      "album": "Cola - Single",
+      "appleMusicUrl": "https://music.apple.com/us/album/cola-club-mix/1783998382?i=1783998384&uo=4"
+    },
+    {
+      "id": "track-7125",
+      "code": "7125",
+      "artist": "Camila Cabello",
+      "title": "Sweet Like Candy",
+      "file": "stations/flash-fm/audio/tracks/7125-camila-cabello-sweet-like-candy.m4a",
+      "duration": 178.2,
+      "intros": [
+        "dj-intro-camila-cabello-sweet-like-candy-01"
+      ],
+      "outros": [
+        "dj-outro-camila-cabello-sweet-like-candy-01"
+      ],
+      "album": "Grand Theft Auto VI: The Album",
+      "appleMusicUrl": "https://music.apple.com/us/album/sweet-like-candy/6812476961?i=6812477314&uo=4"
+    },
+    {
+      "id": "track-7002",
+      "code": "7002",
+      "artist": "Carly Rae Jepsen",
+      "title": "Run Away With Me",
+      "file": "stations/flash-fm/audio/tracks/7002-carly-rae-jepsen-run-away-with-me.m4a",
+      "duration": 248.15,
+      "intros": [
+        "dj-intro-carly-rae-jepsen-run-away-with-me-01"
+      ],
+      "outros": [
+        "dj-outro-carly-rae-jepsen-run-away-with-me-01"
+      ],
+      "album": "E•MO•TION",
+      "appleMusicUrl": "https://music.apple.com/us/album/run-away-with-me/1442810070?i=1442810074&uo=4"
+    },
+    {
+      "id": "track-7061",
+      "code": "7061",
+      "artist": "Chappell Roan",
+      "title": "HOT TO GO!",
+      "file": "stations/flash-fm/audio/tracks/7061-chappell-roan-hot-to-go.m4a",
+      "duration": 180.74,
+      "intros": [
+        "dj-intro-chappell-roan-hot-to-go-01",
+        "dj-intro-chappell-roan-hot-to-go-02"
+      ],
+      "outros": [
+        "dj-outro-chappell-roan-hot-to-go-01",
+        "dj-outro-chappell-roan-hot-to-go-02"
+      ],
+      "album": "The Rise and Fall of a Midwest Princess",
+      "appleMusicUrl": "https://music.apple.com/us/album/hot-to-go/1707412988?i=1707413105&uo=4"
+    },
+    {
+      "id": "track-7046",
+      "code": "7046",
+      "artist": "Charli Xcx",
+      "title": "Good Ones",
+      "file": "stations/flash-fm/audio/tracks/7046-charli-xcx-good-ones.m4a",
+      "duration": 132.16,
+      "intros": [
+        "dj-intro-charli-xcx-good-ones-01"
+      ],
+      "outros": [
+        "dj-outro-charli-xcx-good-ones-01"
+      ],
+      "album": "CRASH (Deluxe)",
+      "appleMusicUrl": "https://music.apple.com/us/album/good-ones/1615112991?i=1615112997&uo=4"
+    },
+    {
+      "id": "track-7047",
+      "code": "7047",
+      "artist": "Chloe Moriondo",
+      "title": "Oyster",
+      "file": "stations/flash-fm/audio/tracks/7047-chloe-moriondo-oyster.m4a",
+      "duration": 173.57,
+      "intros": [
+        "dj-intro-chloe-moriondo-oyster-01"
+      ],
+      "outros": [
+        "dj-outro-chloe-moriondo-oyster-01"
+      ],
+      "album": "oyster",
+      "appleMusicUrl": "https://music.apple.com/us/album/oyster/1791818367?i=1791818760&uo=4"
+    },
+    {
+      "id": "track-7155",
+      "code": "7155",
+      "artist": "Ciara Ft. Justin Timberlake",
+      "title": "Love Sex Magic",
+      "file": "stations/flash-fm/audio/tracks/7155-ciara-ft-justin-timberlake-love-sex-magic.m4a",
+      "duration": 217.32,
+      "intros": [
+        "dj-intro-ciara-ft-justin-timberlake-love-sex-magic-01"
+      ],
+      "outros": [
+        "dj-outro-ciara-ft-justin-timberlake-love-sex-magic-01"
+      ],
+      "album": "Fantasy Ride (Deluxe Version)",
+      "appleMusicUrl": "https://music.apple.com/us/album/love-sex-magic-feat-justin-timberlake/311954384?i=311954480&uo=4"
+    },
+    {
+      "id": "track-7110",
+      "code": "7110",
+      "artist": "Coldplay",
+      "title": "Adventure of a Lifetime",
+      "file": "stations/flash-fm/audio/tracks/7110-coldplay-adventure-of-a-lifetime.m4a",
+      "duration": 254.06,
+      "intros": [
+        "dj-intro-coldplay-adventure-of-a-lifetime-01",
+        "dj-intro-coldplay-adventure-of-a-lifetime-02"
+      ],
+      "outros": [
+        "dj-outro-coldplay-adventure-of-a-lifetime-01",
+        "dj-outro-coldplay-adventure-of-a-lifetime-02"
+      ],
+      "album": "A Head Full of Dreams",
+      "appleMusicUrl": "https://music.apple.com/us/album/adventure-of-a-lifetime/1053933969?i=1053934846&uo=4"
+    },
+    {
+      "id": "track-7067",
+      "code": "7067",
+      "artist": "Daft Punk",
+      "title": "Around The World",
+      "file": "stations/flash-fm/audio/tracks/7067-daft-punk-around-the-world.m4a",
+      "duration": 231.04,
+      "intros": [
+        "dj-intro-daft-punk-around-the-world-01",
+        "dj-intro-daft-punk-around-the-world-02"
+      ],
+      "outros": [
+        "dj-outro-daft-punk-around-the-world-01",
+        "dj-outro-daft-punk-around-the-world-02"
+      ],
+      "album": "Homework",
+      "appleMusicUrl": "https://music.apple.com/us/album/around-the-world/696884422?i=696886431&uo=4"
+    },
+    {
+      "id": "track-7127",
+      "code": "7127",
+      "artist": "Disclosure",
+      "title": "Jaded",
+      "file": "stations/flash-fm/audio/tracks/7127-disclosure-jaded.m4a",
+      "duration": 248.41,
+      "intros": [
+        "dj-intro-disclosure-jaded-01"
+      ],
+      "outros": [
+        "dj-outro-disclosure-jaded-01"
+      ],
+      "album": "Caracal (Deluxe)",
+      "appleMusicUrl": "https://music.apple.com/us/album/jaded/1440828453?i=1440829160&uo=4"
+    },
+    {
+      "id": "track-7069",
+      "code": "7069",
+      "artist": "Doechii & Sza",
+      "title": "Persuasive",
+      "file": "stations/flash-fm/audio/tracks/7069-doechii-and-sza-persuasive.m4a",
+      "duration": 162.35,
+      "intros": [
+        "dj-intro-doechii-and-sza-persuasive-01"
+      ],
+      "outros": [
+        "dj-outro-doechii-and-sza-persuasive-01"
+      ],
+      "album": "she / her / black bitch - EP",
+      "appleMusicUrl": "https://music.apple.com/us/album/persuasive/1636735065?i=1636735287&uo=4"
+    },
+    {
+      "id": "track-7025",
+      "code": "7025",
+      "artist": "Drake Ft. Majid Jordan",
+      "title": "Hold On, We're Going Home",
+      "file": "stations/flash-fm/audio/tracks/7025-drake-ft-majid-jordan-hold-on-we-re-going-home.m4a",
+      "duration": 203.61,
+      "intros": [
+        "dj-intro-drake-ft-majid-jordan-hold-on-we-re-going-home-01"
+      ],
+      "outros": [
+        "dj-outro-drake-ft-majid-jordan-hold-on-we-re-going-home-01"
+      ],
+      "album": "Nothing Was the Same (Deluxe)",
+      "appleMusicUrl": "https://music.apple.com/us/album/hold-on-were-going-home-feat-majid-jordan/1440829462?i=1440829630&uo=4"
+    },
+    {
+      "id": "track-7118",
+      "code": "7118",
+      "artist": "Dua Lipa",
+      "title": "Go Easy",
+      "file": "stations/flash-fm/audio/tracks/7118-dua-lipa-go-easy.m4a",
+      "duration": 191.06,
+      "intros": [
+        "dj-intro-dua-lipa-go-easy-01"
+      ],
+      "outros": [
+        "dj-outro-dua-lipa-go-easy-01"
+      ],
+      "album": "Grand Theft Auto VI: The Album",
+      "appleMusicUrl": "https://music.apple.com/us/album/go-easy/6812476961?i=6812477282&uo=4"
+    },
+    {
+      "id": "track-7119",
+      "code": "7119",
+      "artist": "Dua Lipa",
+      "title": "Houdini",
+      "file": "stations/flash-fm/audio/tracks/7119-dua-lipa-houdini.m4a",
+      "duration": 182.49,
+      "intros": [
+        "dj-intro-dua-lipa-houdini-01"
+      ],
+      "outros": [
+        "dj-outro-dua-lipa-houdini-01"
+      ],
+      "album": "Houdini - Single",
+      "appleMusicUrl": "https://music.apple.com/us/album/houdini/1714502820?i=1714502827&uo=4"
+    },
+    {
+      "id": "track-7143",
+      "code": "7143",
+      "artist": "Echosmith",
+      "title": "Cool Kids",
+      "file": "stations/flash-fm/audio/tracks/7143-echosmith-cool-kids.m4a",
+      "duration": 209.26,
+      "intros": [
+        "dj-intro-echosmith-cool-kids-01"
+      ],
+      "outros": [
+        "dj-outro-echosmith-cool-kids-01"
+      ],
+      "album": "Talking Dreams",
+      "appleMusicUrl": "https://music.apple.com/us/album/cool-kids/924487443?i=924487455&uo=4"
+    },
+    {
+      "id": "track-7140",
+      "code": "7140",
+      "artist": "Ella Langley",
+      "title": "Be Her",
+      "file": "stations/flash-fm/audio/tracks/7140-ella-langley-be-her.m4a",
+      "duration": 202.22,
+      "intros": [
+        "dj-intro-ella-langley-be-her-01"
+      ],
+      "outros": [
+        "dj-outro-ella-langley-be-her-01"
+      ],
+      "album": "Dandelion",
+      "appleMusicUrl": "https://music.apple.com/us/album/be-her/1869436835?i=1869436845&uo=4"
+    },
+    {
+      "id": "track-7006",
+      "code": "7006",
+      "artist": "Foster The People",
+      "title": "Pumped Up Kicks",
+      "file": "stations/flash-fm/audio/tracks/7006-foster-the-people-pumped-up-kicks.m4a",
+      "duration": 215.7,
+      "intros": [
+        "dj-intro-foster-the-people-pumped-up-kicks-01"
+      ],
+      "outros": [
+        "dj-outro-foster-the-people-pumped-up-kicks-01"
+      ],
+      "album": "Torches",
+      "appleMusicUrl": "https://music.apple.com/us/album/pumped-up-kicks/435761204?i=435761212&uo=4"
+    },
+    {
+      "id": "track-7027",
+      "code": "7027",
+      "artist": "Frank Ocean",
+      "title": "Lost",
+      "file": "stations/flash-fm/audio/tracks/7027-frank-ocean-lost.m4a",
+      "duration": 212.84,
+      "intros": [
+        "dj-intro-frank-ocean-lost-01"
+      ],
+      "outros": [
+        "dj-outro-frank-ocean-lost-01"
+      ],
+      "album": "Frank Ocean Channel Orange: Solo Rhodes (feat. Rob Arthur)",
+      "appleMusicUrl": "https://music.apple.com/us/album/lost-feat-rob-arthur/1260767753?i=1260767766&uo=4"
+    },
+    {
+      "id": "track-7101",
+      "code": "7101",
+      "artist": "Garbage",
+      "title": "Only Happy When It Rains",
+      "file": "stations/flash-fm/audio/tracks/7101-garbage-only-happy-when-it-rains.m4a",
+      "duration": 219.01,
+      "intros": [
+        "dj-intro-garbage-only-happy-when-it-rains-01"
+      ],
+      "outros": [
+        "dj-outro-garbage-only-happy-when-it-rains-01"
+      ],
+      "album": "Garbage (20th Anniversary Edition) [2015 Remaster]",
+      "appleMusicUrl": "https://music.apple.com/us/album/only-happy-when-it-rains/1440827138?i=1440827326&uo=4"
+    },
+    {
+      "id": "track-7153",
+      "code": "7153",
+      "artist": "George Michael",
+      "title": "Fastlove, Pt. 1",
+      "file": "stations/flash-fm/audio/tracks/7153-george-michael-fastlove-pt-1.m4a",
+      "duration": 260.89,
+      "intros": [
+        "dj-intro-george-michael-fastlove-pt-1-01"
+      ],
+      "outros": [
+        "dj-outro-george-michael-fastlove-pt-1-01"
+      ],
+      "album": "Older",
+      "appleMusicUrl": "https://music.apple.com/us/album/fastlove-pt-1/412453578?i=412453580&uo=4"
+    },
+    {
+      "id": "track-7007",
+      "code": "7007",
+      "artist": "Goldfrapp",
+      "title": "Strict Machine",
+      "file": "stations/flash-fm/audio/tracks/7007-goldfrapp-strict-machine.m4a",
+      "duration": 209.64,
+      "intros": [
+        "dj-intro-goldfrapp-strict-machine-01"
+      ],
+      "outros": [
+        "dj-outro-goldfrapp-strict-machine-01"
+      ],
+      "album": "Black Cherry",
+      "appleMusicUrl": "https://music.apple.com/us/album/strict-machine/1435643051?i=1435643065&uo=4"
+    },
+    {
+      "id": "track-7008",
+      "code": "7008",
+      "artist": "Gorillaz Ft. Shaun Ryder & Roses Gabor",
+      "title": "DARE",
+      "file": "stations/flash-fm/audio/tracks/7008-gorillaz-ft-shaun-ryder-and-roses-gabor-dare.m4a",
+      "duration": 244.07,
+      "intros": [
+        "dj-intro-gorillaz-ft-shaun-ryder-and-roses-gabor-dare-01"
+      ],
+      "outros": [
+        "dj-outro-gorillaz-ft-shaun-ryder-and-roses-gabor-dare-01"
+      ],
+      "album": "Demon Days",
+      "appleMusicUrl": "https://music.apple.com/us/album/dare-feat-shaun-ryder-roses-gabor/850571319?i=850571388&uo=4"
+    },
+    {
+      "id": "track-7009",
+      "code": "7009",
+      "artist": "Gwen Stefani",
+      "title": "What You Waiting For_",
+      "file": "stations/flash-fm/audio/tracks/7009-gwen-stefani-what-you-waiting-for.m4a",
+      "duration": 196.1,
+      "intros": [
+        "dj-intro-gwen-stefani-what-you-waiting-for-01"
+      ],
+      "outros": [
+        "dj-outro-gwen-stefani-what-you-waiting-for-01"
+      ],
+      "album": "Love. Angel. Music. Baby (Deluxe Version)",
+      "appleMusicUrl": "https://music.apple.com/us/album/what-you-waiting-for/1452869898?i=1452870028&uo=4"
+    },
+    {
+      "id": "track-7072",
+      "code": "7072",
+      "artist": "Gwen Stefani Ft. Eve",
+      "title": "Rich Girl",
+      "file": "stations/flash-fm/audio/tracks/7072-gwen-stefani-ft-eve-rich-girl.m4a",
+      "duration": 206.55,
+      "intros": [
+        "dj-intro-gwen-stefani-ft-eve-rich-girl-01"
+      ],
+      "outros": [
+        "dj-outro-gwen-stefani-ft-eve-rich-girl-01"
+      ],
+      "album": "Love. Angel. Music. Baby. - 15th Anniversary Edition (Remastered 2019)",
+      "appleMusicUrl": "https://music.apple.com/us/album/rich-girl-feat-eve-remastered-2019/1488136194?i=1488136754&uo=4"
+    },
+    {
+      "id": "track-7043",
+      "code": "7043",
+      "artist": "Jennie",
+      "title": "Power Trip",
+      "file": "stations/flash-fm/audio/tracks/7043-jennie-power-trip.m4a",
+      "duration": 195.44,
+      "intros": [
+        "dj-intro-jennie-power-trip-01"
+      ],
+      "outros": [
+        "dj-outro-jennie-power-trip-01"
+      ],
+      "album": "Grand Theft Auto VI: The Album",
+      "appleMusicUrl": "https://music.apple.com/us/album/power-trip/6812476961?i=6812477311&uo=4"
+    },
+    {
+      "id": "track-7144",
+      "code": "7144",
+      "artist": "Jennifer Paige",
+      "title": "Crush",
+      "file": "stations/flash-fm/audio/tracks/7144-jennifer-paige-crush.m4a",
+      "duration": 189.4,
+      "intros": [
+        "dj-intro-jennifer-paige-crush-01"
+      ],
+      "outros": [
+        "dj-outro-jennifer-paige-crush-01"
+      ],
+      "album": "Jennifer Paige",
+      "appleMusicUrl": "https://music.apple.com/us/album/crush/1443763922?i=1443763926&uo=4"
+    },
+    {
+      "id": "track-7157",
+      "code": "7157",
+      "artist": "Jessie Murph & Jelly Roll",
+      "title": "Wild Ones",
+      "file": "stations/flash-fm/audio/tracks/7157-jessie-murph-and-jelly-roll-wild-ones.m4a",
+      "duration": 143.17,
+      "intros": [
+        "dj-intro-jessie-murph-and-jelly-roll-wild-ones-01"
+      ],
+      "outros": [
+        "dj-outro-jessie-murph-and-jelly-roll-wild-ones-01"
+      ],
+      "album": "Wild Ones - Single",
+      "appleMusicUrl": "https://music.apple.com/us/album/wild-ones/1727004097?i=1727004103&uo=4"
+    },
+    {
+      "id": "track-7073",
+      "code": "7073",
+      "artist": "Jisoo",
+      "title": "Earthquake",
+      "file": "stations/flash-fm/audio/tracks/7073-jisoo-earthquake.m4a",
+      "duration": 188.33,
+      "intros": [
+        "dj-intro-jisoo-earthquake-01"
+      ],
+      "outros": [
+        "dj-outro-jisoo-earthquake-01"
+      ],
+      "album": "",
+      "appleMusicUrl": "https://music.apple.com/us/search?term=Jisoo+Earthquake"
+    },
+    {
+      "id": "track-7156",
+      "code": "7156",
+      "artist": "Justice",
+      "title": "DVNO",
+      "file": "stations/flash-fm/audio/tracks/7156-justice-dvno.m4a",
+      "duration": 230.59,
+      "intros": [
+        "dj-intro-justice-dvno-01"
+      ],
+      "outros": [
+        "dj-outro-justice-dvno-01"
+      ],
+      "album": "Justice",
+      "appleMusicUrl": "https://music.apple.com/us/album/dvno/259751732?i=259753415&uo=4"
+    },
+    {
+      "id": "track-7161",
+      "code": "7161",
+      "artist": "Justice Ft. Djo",
+      "title": "The Night's Coming",
+      "file": "stations/flash-fm/audio/tracks/7161-justice-ft-djo-the-night-s-coming.m4a",
+      "duration": 256.51,
+      "intros": [
+        "dj-intro-justice-ft-djo-the-night-s-coming-01"
+      ],
+      "outros": [
+        "dj-outro-justice-ft-djo-the-night-s-coming-01"
+      ],
+      "album": "",
+      "appleMusicUrl": "https://music.apple.com/us/search?term=Justice+Ft.+Djo+The+Night%27s+Coming"
+    },
+    {
+      "id": "track-7159",
+      "code": "7159",
+      "artist": "Justice Ft. Tame Impala, Sza, King Gizzard & The Lizard Wizard",
+      "title": "Flower In A Hurricane",
+      "file": "stations/flash-fm/audio/tracks/7159-justice-ft-tame-impala-sza-king-gizzard-and-the-lizard-wizard-flower-in-a-hurricane.m4a",
+      "duration": 179.78,
+      "intros": [],
+      "outros": [],
+      "album": "Flower In A Hurricane [From GTAVI: Original Score] - Single",
+      "appleMusicUrl": "https://music.apple.com/us/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968&uo=4"
+    },
+    {
+      "id": "track-7160",
+      "code": "7160",
+      "artist": "Justice Ft. The Weeknd",
+      "title": "My Only Vice",
+      "file": "stations/flash-fm/audio/tracks/7160-justice-ft-the-weeknd-my-only-vice.m4a",
+      "duration": 281.51,
+      "intros": [],
+      "outros": [],
+      "album": "My Only Vice - Single",
+      "appleMusicUrl": "https://music.apple.com/us/album/my-only-vice/1513564673?i=1513564675&uo=4"
+    },
+    {
+      "id": "track-7010",
+      "code": "7010",
+      "artist": "Justin Bieber & Bloodpop®",
+      "title": "Friends",
+      "file": "stations/flash-fm/audio/tracks/7010-justin-bieber-and-bloodpop-friends.m4a",
+      "duration": 184.85,
+      "intros": [
+        "dj-intro-justin-bieber-and-bloodpop-friends-01"
+      ],
+      "outros": [
+        "dj-outro-justin-bieber-and-bloodpop-friends-01"
+      ],
+      "album": "Friends - Single",
+      "appleMusicUrl": "https://music.apple.com/us/album/friends/1444849157?i=1444849161&uo=4"
+    },
+    {
+      "id": "track-7049",
+      "code": "7049",
+      "artist": "Katseye",
+      "title": "Gabriela",
+      "file": "stations/flash-fm/audio/tracks/7049-katseye-gabriela.m4a",
+      "duration": 192.73,
+      "intros": [],
+      "outros": [],
+      "album": "BEAUTIFUL CHAOS - EP",
+      "appleMusicUrl": "https://music.apple.com/us/album/gabriela/1811464270?i=1811464273&uo=4"
+    },
+    {
+      "id": "track-7102",
+      "code": "7102",
+      "artist": "Kele",
+      "title": "Tenderoni",
+      "file": "stations/flash-fm/audio/tracks/7102-kele-tenderoni.m4a",
+      "duration": 265.15,
+      "intros": [
+        "dj-intro-kele-tenderoni-01"
+      ],
+      "outros": [],
+      "album": "The Boxer",
+      "appleMusicUrl": "https://music.apple.com/us/album/tenderoni/1771711085?i=1771711095&uo=4"
+    },
+    {
+      "id": "track-7029",
+      "code": "7029",
+      "artist": "Kelly Rowland Ft. Lil Wayne",
+      "title": "Motivation",
+      "file": "stations/flash-fm/audio/tracks/7029-kelly-rowland-ft-lil-wayne-motivation.m4a",
+      "duration": 226.71,
+      "intros": [
+        "dj-intro-kelly-rowland-ft-lil-wayne-motivation-01"
+      ],
+      "outros": [
+        "dj-outro-kelly-rowland-ft-lil-wayne-motivation-01"
+      ],
+      "album": "Here I Am (Deluxe Version)",
+      "appleMusicUrl": "https://music.apple.com/us/album/motivation-feat-lil-wayne/1443125118?i=1443125346&uo=4"
+    },
+    {
+      "id": "track-7075",
+      "code": "7075",
+      "artist": "Kenya Grace",
+      "title": "Mr. Cool",
+      "file": "stations/flash-fm/audio/tracks/7075-kenya-grace-mr-cool.m4a",
+      "duration": 216.21,
+      "intros": [
+        "dj-intro-kenya-grace-mr-cool-01"
+      ],
+      "outros": [
+        "dj-outro-kenya-grace-mr-cool-01"
+      ],
+      "album": "",
+      "appleMusicUrl": "https://music.apple.com/us/search?term=Kenya+Grace+Mr.+Cool"
+    },
+    {
+      "id": "track-9022",
+      "code": "9022",
+      "artist": "Kevin Lyttle",
+      "title": "Turn Me On",
+      "file": "stations/flash-fm/audio/tracks/9022-kevin-lyttle-turn-me-on.m4a",
+      "duration": 187.18,
+      "intros": [],
+      "outros": [],
+      "album": "Turn Me On - Single",
+      "appleMusicUrl": "https://music.apple.com/us/album/turn-me-on/6337741?i=6337732&uo=4"
+    },
+    {
+      "id": "track-7129",
+      "code": "7129",
+      "artist": "Kylie Minogue",
+      "title": "Spinning Around",
+      "file": "stations/flash-fm/audio/tracks/7129-kylie-minogue-spinning-around.m4a",
+      "duration": 182.02,
+      "intros": [
+        "dj-intro-kylie-minogue-spinning-around-01"
+      ],
+      "outros": [
+        "dj-outro-kylie-minogue-spinning-around-01"
+      ],
+      "album": "Light Years (Deluxe Edition)",
+      "appleMusicUrl": "https://music.apple.com/us/album/spinning-around/697334317?i=697335612&uo=4"
+    },
+    {
+      "id": "track-7124",
+      "code": "7124",
+      "artist": "La Roux",
+      "title": "Bulletproof",
+      "file": "stations/flash-fm/audio/tracks/7124-la-roux-bulletproof.m4a",
+      "duration": 190.83,
+      "intros": [
+        "dj-intro-la-roux-bulletproof-01"
+      ],
+      "outros": [
+        "dj-outro-la-roux-bulletproof-01"
+      ],
+      "album": "La Roux (Bonus Track Version)",
+      "appleMusicUrl": "https://music.apple.com/us/album/bulletproof/1440747303?i=1440747711&uo=4"
+    },
+    {
+      "id": "track-7130",
+      "code": "7130",
+      "artist": "Lana Del Rey",
+      "title": "CRAZY FOR YOU",
+      "file": "stations/flash-fm/audio/tracks/7130-lana-del-rey-crazy-for-you.m4a",
+      "duration": 216.0,
+      "intros": [
+        "dj-intro-lana-del-rey-crazy-for-you-01"
+      ],
+      "outros": [
+        "dj-outro-lana-del-rey-crazy-for-you-01"
+      ],
+      "album": "Grand Theft Auto VI: The Album",
+      "appleMusicUrl": "https://music.apple.com/us/album/crazy-for-you/6812476961?i=6812477319&uo=4"
+    },
+    {
+      "id": "track-7147",
+      "code": "7147",
+      "artist": "Lorde",
+      "title": "Green Light",
+      "file": "stations/flash-fm/audio/tracks/7147-lorde-green-light.m4a",
+      "duration": 232.43,
+      "intros": [
+        "dj-intro-lorde-green-light-01"
+      ],
+      "outros": [
+        "dj-outro-lorde-green-light-01"
+      ],
+      "album": "Melodrama",
+      "appleMusicUrl": "https://music.apple.com/us/album/green-light/1429662346?i=1429663163&uo=4"
+    },
+    {
+      "id": "track-7031",
+      "code": "7031",
+      "artist": "Madonna Ft. Nicki Minaj & M.I.A.",
+      "title": "Give Me All Your Luvin'",
+      "file": "stations/flash-fm/audio/tracks/7031-madonna-ft-nicki-minaj-and-m-i-a-give-me-all-your-luvin.m4a",
+      "duration": 200.9,
+      "intros": [
+        "dj-intro-madonna-ft-nicki-minaj-and-m-i-a-give-me-all-your-luvin-01"
+      ],
+      "outros": [
+        "dj-outro-madonna-ft-nicki-minaj-and-m-i-a-give-me-all-your-luvin-01"
+      ],
+      "album": "Give Me All Your Luvin' (feat. Nicki Minaj & M.I.A.) [Remixes] - Single",
+      "appleMusicUrl": "https://music.apple.com/us/album/give-me-all-your-luvin-feat-nicki-minaj-m-i-a-radio-edit/1862324654?i=1862324888&uo=4"
+    },
+    {
+      "id": "track-7112",
+      "code": "7112",
+      "artist": "Major Lazer & Dj Snake Ft. Mø",
+      "title": "Lean On",
+      "file": "stations/flash-fm/audio/tracks/7112-major-lazer-and-dj-snake-ft-m-lean-on.m4a",
+      "duration": 167.89,
+      "intros": [
+        "dj-intro-major-lazer-and-dj-snake-ft-m-lean-on-01"
+      ],
+      "outros": [
+        "dj-outro-major-lazer-and-dj-snake-ft-m-lean-on-01"
+      ],
+      "album": "Lean On (feat. MØ & DJ Snake) [Remixes, Vol. 2] - Single",
+      "appleMusicUrl": "https://music.apple.com/us/album/lean-on-feat-m%C3%B8-dj-snake-j-balvin-farruko-remix/1694794753?i=1694795146&uo=4"
+    },
+    {
+      "id": "track-7104",
+      "code": "7104",
+      "artist": "Mandy Moore",
+      "title": "CANDY",
+      "file": "stations/flash-fm/audio/tracks/7104-mandy-moore-candy.m4a",
+      "duration": 209.15,
+      "intros": [
+        "dj-intro-mandy-moore-candy-01"
+      ],
+      "outros": [
+        "dj-outro-mandy-moore-candy-01"
+      ],
+      "album": "So Real",
+      "appleMusicUrl": "https://music.apple.com/us/album/candy/193018462?i=193018496&uo=4"
+    },
+    {
+      "id": "track-7032",
+      "code": "7032",
+      "artist": "Mariah Carey",
+      "title": "Someday",
+      "file": "stations/flash-fm/audio/tracks/7032-mariah-carey-someday.m4a",
+      "duration": 233.22,
+      "intros": [],
+      "outros": [],
+      "album": "Mariah Carey",
+      "appleMusicUrl": "https://music.apple.com/us/album/someday/169605890?i=169606370&uo=4"
+    },
+    {
+      "id": "track-7105",
+      "code": "7105",
+      "artist": "Mgmt",
+      "title": "Electric Feel",
+      "file": "stations/flash-fm/audio/tracks/7105-mgmt-electric-feel.m4a",
+      "duration": 217.39,
+      "intros": [
+        "dj-intro-mgmt-electric-feel-01"
+      ],
+      "outros": [
+        "dj-outro-mgmt-electric-feel-01"
+      ],
+      "album": "Electric Feel (Justice Remix) - Single",
+      "appleMusicUrl": "https://music.apple.com/us/album/electric-feel-justice-remix/284741732?i=284741737&uo=4"
+    },
+    {
+      "id": "track-7033",
+      "code": "7033",
+      "artist": "Moloko",
+      "title": "Forever More",
+      "file": "stations/flash-fm/audio/tracks/7033-moloko-forever-more.m4a",
+      "duration": 224.64,
+      "intros": [],
+      "outros": [],
+      "album": "Statues",
+      "appleMusicUrl": "https://music.apple.com/us/album/forever-more/1436335511?i=1436335521&uo=4"
+    },
+    {
+      "id": "track-7131",
+      "code": "7131",
+      "artist": "Morgan Wallen",
+      "title": "Last Thing You Need",
+      "file": "stations/flash-fm/audio/tracks/7131-morgan-wallen-last-thing-you-need.m4a",
+      "duration": 188.22,
+      "intros": [
+        "dj-intro-morgan-wallen-last-thing-you-need-01"
+      ],
+      "outros": [
+        "dj-outro-morgan-wallen-last-thing-you-need-01"
+      ],
+      "album": "Grand Theft Auto VI: The Album",
+      "appleMusicUrl": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290&uo=4"
+    },
+    {
+      "id": "track-7132",
+      "code": "7132",
+      "artist": "Natasha Bedingfield",
+      "title": "Unwritten",
+      "file": "stations/flash-fm/audio/tracks/7132-natasha-bedingfield-unwritten.m4a",
+      "duration": 236.03,
+      "intros": [],
+      "outros": [],
+      "album": "Unwritten",
+      "appleMusicUrl": "https://music.apple.com/us/album/unwritten/430514888?i=430514893&uo=4"
+    },
+    {
+      "id": "track-5063",
+      "code": "5063",
+      "artist": "Ol' Dirty Bastard Ft. Kelis",
+      "title": "Got Your Money",
+      "file": "stations/flash-fm/audio/tracks/5063-ol-dirty-bastard-ft-kelis-got-your-money.m4a",
+      "duration": 225.0,
+      "intros": [
+        "dj-intro-ol-dirty-bastard-ft-kelis-got-your-money-01"
+      ],
+      "outros": [
+        "dj-outro-ol-dirty-bastard-ft-kelis-got-your-money-01"
+      ],
+      "album": "Nigga Please (20th Anniversary Edition)",
+      "appleMusicUrl": "https://music.apple.com/us/album/got-your-money-feat-kelis-instrumental/1480244624?i=1480244698&uo=4"
+    },
+    {
+      "id": "track-7013",
+      "code": "7013",
+      "artist": "Olivia Rodrigo",
+      "title": "Good 4 U",
+      "file": "stations/flash-fm/audio/tracks/7013-olivia-rodrigo-good-4-u.m4a",
+      "duration": 169.6,
+      "intros": [
+        "dj-intro-olivia-rodrigo-good-4-u-01"
+      ],
+      "outros": [
+        "dj-outro-olivia-rodrigo-good-4-u-01"
+      ],
+      "album": "SOUR (Video Version)",
+      "appleMusicUrl": "https://music.apple.com/us/album/good-4-u/1582277315?i=1582277652&uo=4"
+    },
+    {
+      "id": "track-7091",
+      "code": "7091",
+      "artist": "Phoenix",
+      "title": "1901",
+      "file": "stations/flash-fm/audio/tracks/7091-phoenix-1901.m4a",
+      "duration": 190.51,
+      "intros": [
+        "dj-intro-phoenix-1901-01"
+      ],
+      "outros": [
+        "dj-outro-phoenix-1901-01",
+        "dj-outro-phoenix-1901-02"
+      ],
+      "album": "Wolfgang Amadeus Phoenix",
+      "appleMusicUrl": "https://music.apple.com/us/album/1901/1771710012?i=1771710539&uo=4"
+    },
+    {
+      "id": "track-7158",
+      "code": "7158",
+      "artist": "Prospa & Halsey",
+      "title": "So Hot",
+      "file": "stations/flash-fm/audio/tracks/7158-prospa-and-halsey-so-hot.m4a",
+      "duration": 158.19,
+      "intros": [
+        "dj-intro-prospa-and-halsey-so-hot-01"
+      ],
+      "outros": [
+        "dj-outro-prospa-and-halsey-so-hot-01"
+      ],
+      "album": "",
+      "appleMusicUrl": "https://music.apple.com/us/search?term=Prospa+%26+Halsey+So+Hot"
+    },
+    {
+      "id": "track-7134",
+      "code": "7134",
+      "artist": "Rina Sawayama",
+      "title": "TRDWFE",
+      "file": "stations/flash-fm/audio/tracks/7134-rina-sawayama-trdwfe.m4a",
+      "duration": 154.94,
+      "intros": [
+        "dj-intro-rina-sawayama-trdwfe-01"
+      ],
+      "outros": [
+        "dj-outro-rina-sawayama-trdwfe-01"
+      ],
+      "album": "Grand Theft Auto VI: The Album",
+      "appleMusicUrl": "https://music.apple.com/us/album/trdwfe/6812476961?i=6812477317&uo=4"
+    },
+    {
+      "id": "track-7014",
+      "code": "7014",
+      "artist": "Robyn",
+      "title": "Show Me Love",
+      "file": "stations/flash-fm/audio/tracks/7014-robyn-show-me-love.m4a",
+      "duration": 223.53,
+      "intros": [
+        "dj-intro-robyn-show-me-love-01"
+      ],
+      "outros": [],
+      "album": "Robyn Is Here",
+      "appleMusicUrl": "https://music.apple.com/us/album/show-me-love/304745139?i=304745146&uo=4"
+    },
+    {
+      "id": "track-7141",
+      "code": "7141",
+      "artist": "Robyn, Ca7Riel & Paco Amoroso",
+      "title": "Blow My Mind (CA7RIEL & Paco Amoroso Version)",
+      "file": "stations/flash-fm/audio/tracks/7141-robyn-ca7riel-and-paco-amoroso-blow-my-mind-ca7riel-and-paco-amoroso-version.m4a",
+      "duration": 167.08,
+      "intros": [
+        "dj-intro-robyn-ca7riel-and-paco-amoroso-blow-my-mind-ca7riel-and-paco-amoroso-version-01"
+      ],
+      "outros": [
+        "dj-outro-robyn-ca7riel-and-paco-amoroso-blow-my-mind-ca7riel-and-paco-amoroso-version-01"
+      ],
+      "album": "Blow My Mind (CA7RIEL & Paco Amoroso Version) - Single",
+      "appleMusicUrl": "https://music.apple.com/us/album/blow-my-mind-ca7riel-paco-amoroso-version/1894344139?i=1894344140&uo=4"
+    },
+    {
+      "id": "track-7135",
+      "code": "7135",
+      "artist": "Rose Gray",
+      "title": "All Again",
+      "file": "stations/flash-fm/audio/tracks/7135-rose-gray-all-again.m4a",
+      "duration": 215.28,
+      "intros": [
+        "dj-intro-rose-gray-all-again-01"
+      ],
+      "outros": [
+        "dj-outro-rose-gray-all-again-01"
+      ],
+      "album": "Grand Theft Auto VI: The Album",
+      "appleMusicUrl": "https://music.apple.com/us/album/all-again/6812476961?i=6812477318&uo=4"
+    },
+    {
+      "id": "track-7163",
+      "code": "7163",
+      "artist": "Sam Fender",
+      "title": "People Watching",
+      "file": "stations/flash-fm/audio/tracks/7163-sam-fender-people-watching.m4a",
+      "duration": 297.0,
+      "intros": [],
+      "outros": [],
+      "album": "People Watching",
+      "appleMusicUrl": "https://music.apple.com/us/album/people-watching/1778713616?i=1778713618&uo=4"
+    },
+    {
+      "id": "track-7122",
+      "code": "7122",
+      "artist": "Santigold",
+      "title": "Disparate Youth",
+      "file": "stations/flash-fm/audio/tracks/7122-santigold-disparate-youth.m4a",
+      "duration": 270.53,
+      "intros": [
+        "dj-intro-santigold-disparate-youth-01"
+      ],
+      "outros": [
+        "dj-outro-santigold-disparate-youth-01"
+      ],
+      "album": "Master of My Make-Believe (Deluxe Version)",
+      "appleMusicUrl": "https://music.apple.com/us/album/disparate-youth/513473335?i=513473337&uo=4"
+    },
+    {
+      "id": "track-7123",
+      "code": "7123",
+      "artist": "Sia",
+      "title": "Cheap Thrills",
+      "file": "stations/flash-fm/audio/tracks/7123-sia-cheap-thrills.m4a",
+      "duration": 183.02,
+      "intros": [
+        "dj-intro-sia-cheap-thrills-01"
+      ],
+      "outros": [
+        "dj-outro-sia-cheap-thrills-01"
+      ],
+      "album": "This Is Acting",
+      "appleMusicUrl": "https://music.apple.com/us/album/cheap-thrills/1055074478?i=1055074640&uo=4"
+    },
+    {
+      "id": "track-7016",
+      "code": "7016",
+      "artist": "Tate Mcrae",
+      "title": "Sports Car",
+      "file": "stations/flash-fm/audio/tracks/7016-tate-mcrae-sports-car.m4a",
+      "duration": 163.52,
+      "intros": [
+        "dj-intro-tate-mcrae-sports-car-01"
+      ],
+      "outros": [
+        "dj-outro-tate-mcrae-sports-car-01"
+      ],
+      "album": "So Close To What",
+      "appleMusicUrl": "https://music.apple.com/us/album/sports-car/1779319620?i=1779319634&uo=4"
+    },
+    {
+      "id": "track-7116",
+      "code": "7116",
+      "artist": "Texas",
+      "title": "Inner Smile",
+      "file": "stations/flash-fm/audio/tracks/7116-texas-inner-smile.m4a",
+      "duration": 214.85,
+      "intros": [
+        "dj-intro-texas-inner-smile-01"
+      ],
+      "outros": [
+        "dj-outro-texas-inner-smile-01"
+      ],
+      "album": "The Greatest Hits",
+      "appleMusicUrl": "https://music.apple.com/us/album/inner-smile/1663571526?i=1663571812&uo=4"
+    },
+    {
+      "id": "track-7083",
+      "code": "7083",
+      "artist": "The Black Keys",
+      "title": "No Rain, No Flowers",
+      "file": "stations/flash-fm/audio/tracks/7083-the-black-keys-no-rain-no-flowers.m4a",
+      "duration": 183.17,
+      "intros": [
+        "dj-intro-the-black-keys-no-rain-no-flowers-01"
+      ],
+      "outros": [
+        "dj-outro-the-black-keys-no-rain-no-flowers-01"
+      ],
+      "album": "",
+      "appleMusicUrl": "https://music.apple.com/us/search?term=The+Black+Keys+No+Rain%2C+No+Flowers"
+    },
+    {
+      "id": "track-7151",
+      "code": "7151",
+      "artist": "The Ting Tings",
+      "title": "That's Not My Name",
+      "file": "stations/flash-fm/audio/tracks/7151-the-ting-tings-that-s-not-my-name.m4a",
+      "duration": 278.02,
+      "intros": [
+        "dj-intro-the-ting-tings-that-s-not-my-name-01"
+      ],
+      "outros": [
+        "dj-outro-the-ting-tings-that-s-not-my-name-01"
+      ],
+      "album": "That's Not My Name - Single",
+      "appleMusicUrl": "https://music.apple.com/us/album/thats-not-my-name-short-edit/581671975?i=581671977&uo=4"
+    },
+    {
+      "id": "track-7085",
+      "code": "7085",
+      "artist": "The Weeknd",
+      "title": "Wanderlust",
+      "file": "stations/flash-fm/audio/tracks/7085-the-weeknd-wanderlust.m4a",
+      "duration": 283.37,
+      "intros": [
+        "dj-intro-the-weeknd-wanderlust-01"
+      ],
+      "outros": [
+        "dj-outro-the-weeknd-wanderlust-01"
+      ],
+      "album": "Kiss Land",
+      "appleMusicUrl": "https://music.apple.com/us/album/wanderlust/1422667786?i=1422668493&uo=4"
+    },
+    {
+      "id": "track-7117",
+      "code": "7117",
+      "artist": "Tove Lo",
+      "title": "Blood In Your Eyes",
+      "file": "stations/flash-fm/audio/tracks/7117-tove-lo-blood-in-your-eyes.m4a",
+      "duration": 143.42,
+      "intros": [
+        "dj-intro-tove-lo-blood-in-your-eyes-01"
+      ],
+      "outros": [
+        "dj-outro-tove-lo-blood-in-your-eyes-01"
+      ],
+      "album": "",
+      "appleMusicUrl": "https://music.apple.com/us/search?term=Tove+Lo+Blood+In+Your+Eyes"
+    },
+    {
+      "id": "track-7054",
+      "code": "7054",
+      "artist": "Tove Lo & Sg Lewis",
+      "title": "HEAT",
+      "file": "stations/flash-fm/audio/tracks/7054-tove-lo-and-sg-lewis-heat.m4a",
+      "duration": 194.47,
+      "intros": [
+        "dj-intro-tove-lo-and-sg-lewis-heat-01"
+      ],
+      "outros": [
+        "dj-outro-tove-lo-and-sg-lewis-heat-01"
+      ],
+      "album": "HEAT - EP",
+      "appleMusicUrl": "https://music.apple.com/us/album/heat/1749612943?i=1749613191&uo=4"
+    },
+    {
+      "id": "track-7086",
+      "code": "7086",
+      "artist": "Tsha Ft. Rose Gray",
+      "title": "Girls",
+      "file": "stations/flash-fm/audio/tracks/7086-tsha-ft-rose-gray-girls.m4a",
+      "duration": 204.1,
+      "intros": [
+        "dj-intro-tsha-ft-rose-gray-girls-01"
+      ],
+      "outros": [
+        "dj-outro-tsha-ft-rose-gray-girls-01"
+      ],
+      "album": "Sad Girl",
+      "appleMusicUrl": "https://music.apple.com/us/album/girls/1749496217?i=1749496459&uo=4"
+    },
+    {
+      "id": "track-7136",
+      "code": "7136",
+      "artist": "U2",
+      "title": "Lemon",
+      "file": "stations/flash-fm/audio/tracks/7136-u2-lemon.m4a",
+      "duration": 262.44,
+      "intros": [
+        "dj-intro-u2-lemon-01"
+      ],
+      "outros": [
+        "dj-outro-u2-lemon-01"
+      ],
+      "album": "Zooropa",
+      "appleMusicUrl": "https://music.apple.com/us/album/lemon/1442968012?i=1442968380&uo=4"
+    },
+    {
+      "id": "track-7145",
+      "code": "7145",
+      "artist": "Usher Ft. Pitbull",
+      "title": "DJ Got Us Fallin' In Love",
+      "file": "stations/flash-fm/audio/tracks/7145-usher-ft-pitbull-dj-got-us-fallin-in-love.m4a",
+      "duration": 219.01,
+      "intros": [
+        "dj-intro-usher-ft-pitbull-dj-got-us-fallin-in-love-01"
+      ],
+      "outros": [
+        "dj-outro-usher-ft-pitbull-dj-got-us-fallin-in-love-01"
+      ],
+      "album": "Raymond v Raymond (Expanded Edition)",
+      "appleMusicUrl": "https://music.apple.com/us/album/dj-got-us-fallin-in-love-feat-pitbull/923691585?i=923691611&uo=4"
+    },
+    {
+      "id": "track-7018",
+      "code": "7018",
+      "artist": "X-Press 2 Ft. David Byrne",
+      "title": "Lazy",
+      "file": "stations/flash-fm/audio/tracks/7018-x-press-2-ft-david-byrne-lazy.m4a",
+      "duration": 235.01,
+      "intros": [
+        "dj-intro-x-press-2-ft-david-byrne-lazy-01"
+      ],
+      "outros": [
+        "dj-outro-x-press-2-ft-david-byrne-lazy-01"
+      ],
+      "album": "Muzikizum",
+      "appleMusicUrl": "https://music.apple.com/us/album/lazy-extended/1438742528?i=1438742681&uo=4"
+    },
+    {
+      "id": "track-7154",
+      "code": "7154",
+      "artist": "Xpansions",
+      "title": "Move Your Body",
+      "file": "stations/flash-fm/audio/tracks/7154-xpansions-move-your-body.m4a",
+      "duration": 214.55,
+      "intros": [],
+      "outros": [],
+      "album": "Move Your Body (Elevation) - EP",
+      "appleMusicUrl": "https://music.apple.com/us/album/move-your-body/1356263201?i=1356263202&uo=4"
+    },
+    {
+      "id": "track-7137",
+      "code": "7137",
+      "artist": "Zara Larsson",
+      "title": "Fast Emotion",
+      "file": "stations/flash-fm/audio/tracks/7137-zara-larsson-fast-emotion.m4a",
+      "duration": 171.22,
+      "intros": [
+        "dj-intro-zara-larsson-fast-emotion-01",
+        "dj-intro-zara-larsson-fast-emotion-02"
+      ],
+      "outros": [
+        "dj-outro-zara-larsson-fast-emotion-01",
+        "dj-outro-zara-larsson-fast-emotion-02"
+      ],
+      "album": "Grand Theft Auto VI: The Album",
+      "appleMusicUrl": "https://music.apple.com/us/album/fast-emotion/6812476961?i=6812477313&uo=4"
+    },
+    {
+      "id": "track-7149",
+      "code": "7149",
+      "artist": "Zara Larsson & Pinkpantheress",
+      "title": "Midnight Sun (Girls Trip)",
+      "file": "stations/flash-fm/audio/tracks/7149-zara-larsson-and-pinkpantheress-midnight-sun-girls-trip.m4a",
+      "duration": 168.45,
+      "intros": [
+        "dj-intro-zara-larsson-and-pinkpantheress-midnight-sun-girls-trip-01"
+      ],
+      "outros": [
+        "dj-outro-zara-larsson-and-pinkpantheress-midnight-sun-girls-trip-01"
+      ],
+      "album": "Midnight Sun: Girls Trip",
+      "appleMusicUrl": "https://music.apple.com/us/album/midnight-sun-girls-trip/1894058251?i=1894058258&uo=4"
+    }
+  ],
+  "dj": {
+    "welcomes": [
+      {
+        "id": "dj-intro-23",
+        "file": "stations/flash-fm/audio/dj/dj-intro-23.m4a",
+        "duration": 5.23,
+        "label": "Flash FM DJ",
+        "transcript": "This is just the best you guys. I feel like Robin right now. Come on, let's dance, baby!"
+      },
+      {
+        "id": "dj-intro-24",
+        "file": "stations/flash-fm/audio/dj/dj-intro-24.m4a",
+        "duration": 5.67,
+        "label": "Flash FM DJ",
+        "transcript": "I recently tried a poi open yata for the first time and it felt like hearing this song. Enjoy!"
+      },
+      {
+        "id": "dj-intro-25",
+        "file": "stations/flash-fm/audio/dj/dj-intro-25.m4a",
+        "duration": 8.87,
+        "label": "Flash FM DJ",
+        "transcript": "Girl, I see you out there. That new haircut is everything. Yes, my gosh. Yes. Yeah, my city, you look fabulous, also."
+      },
+      {
+        "id": "dj-intro-26",
+        "file": "stations/flash-fm/audio/dj/dj-intro-26.m4a",
+        "duration": 5.57,
+        "label": "Flash FM DJ",
+        "transcript": "This next track needs no introduction so I'm not gonna do one, saving my breath. Listen and be gag, Joel."
+      },
+      {
+        "id": "dj-intro-27",
+        "file": "stations/flash-fm/audio/dj/dj-intro-27.m4a",
+        "duration": 5.67,
+        "label": "Flash FM DJ",
+        "transcript": "This next track will have you shaking that bumba. So make sure you listen at work. Get that promotion, girl."
+      },
+      {
+        "id": "dj-intro-28",
+        "file": "stations/flash-fm/audio/dj/dj-intro-28.m4a",
+        "duration": 3.11,
+        "label": "Flash FM DJ",
+        "transcript": "Put on a heel, babe. The next song will have you pumping down the street."
+      },
+      {
+        "id": "dj-intro-29",
+        "file": "stations/flash-fm/audio/dj/dj-intro-29.m4a",
+        "duration": 5.73,
+        "label": "Flash FM DJ",
+        "transcript": "Lose yourself in the music, your boss won't mind it all. Exactly, and if she's a body she'll be listening to."
+      },
+      {
+        "id": "dj-intro-30",
+        "file": "stations/flash-fm/audio/dj/dj-intro-30.m4a",
+        "duration": 6.97,
+        "label": "Flash FM DJ",
+        "transcript": "This reminds me of some good dinos. Dinos with France. Invicity. Oh, okay. Silence me, then, girl."
+      },
+      {
+        "id": "dj-intro-31",
+        "file": "stations/flash-fm/audio/dj/dj-intro-31.m4a",
+        "duration": 11.13,
+        "label": "Flash FM DJ",
+        "transcript": "Tell me, Alex. What's your daily mantra? See? You and T. Contour tanta tanta tanta tanta tanta! Yes, con. Every day. Wake up, con. Go to sleep, con. Yeah. Okay, yeah, got it."
+      },
+      {
+        "id": "dj-intro-32",
+        "file": "stations/flash-fm/audio/dj/dj-intro-32.m4a",
+        "duration": 3.33,
+        "label": "Flash FM DJ",
+        "transcript": "Today I am Gave and you are too babe. Mm."
+      },
+      {
+        "id": "dj-intro-33",
+        "file": "stations/flash-fm/audio/dj/dj-intro-33.m4a",
+        "duration": 2.17,
+        "label": "Flash FM DJ",
+        "transcript": "Ugh, y'all are about a gag for this one."
+      },
+      {
+        "id": "dj-intro-34",
+        "file": "stations/flash-fm/audio/dj/dj-intro-34.m4a",
+        "duration": 2.69,
+        "label": "Flash FM DJ",
+        "transcript": "Perfect song for whatever you love to do."
+      },
+      {
+        "id": "dj-intro-35",
+        "file": "stations/flash-fm/audio/dj/dj-intro-35.m4a",
+        "duration": 2.27,
+        "label": "Flash FM DJ",
+        "transcript": "It's a song you don't want to miss, so turn it to fuck up."
+      },
+      {
+        "id": "dj-intro-36",
+        "file": "stations/flash-fm/audio/dj/dj-intro-36.m4a",
+        "duration": 6.03,
+        "label": "Flash FM DJ",
+        "transcript": "I could keep this one over Pete, repeat, I could keep this one over Pete, repeat, repeat, repeat, I could keep this for Pete, repeat, error, hit it."
+      },
+      {
+        "id": "dj-intro-37",
+        "file": "stations/flash-fm/audio/dj/dj-intro-37.m4a",
+        "duration": 3.07,
+        "label": "Flash FM DJ",
+        "transcript": "Wherever you are, baby, this song goes out to you."
+      },
+      {
+        "id": "dj-intro-38",
+        "file": "stations/flash-fm/audio/dj/dj-intro-38.m4a",
+        "duration": 3.63,
+        "label": "Flash FM DJ",
+        "transcript": "You are going to love this one. Listen up."
+      },
+      {
+        "id": "dj-intro-39",
+        "file": "stations/flash-fm/audio/dj/dj-intro-39.m4a",
+        "duration": 3.35,
+        "label": "Flash FM DJ",
+        "transcript": "When I turn on the radio, this is what I want to hear."
+      },
+      {
+        "id": "dj-intro-40",
+        "file": "stations/flash-fm/audio/dj/dj-intro-40.m4a",
+        "duration": 3.33,
+        "label": "Flash FM DJ",
+        "transcript": "A song you don't want to miss, turn it up loud."
+      },
+      {
+        "id": "dj-intro-41",
+        "file": "stations/flash-fm/audio/dj/dj-intro-41.m4a",
+        "duration": 3.11,
+        "label": "Flash FM DJ",
+        "transcript": "We could keep this one on repeat. You're welcome."
+      },
+      {
+        "id": "dj-intro-42",
+        "file": "stations/flash-fm/audio/dj/dj-intro-42.m4a",
+        "duration": 4.03,
+        "label": "Flash FM DJ",
+        "transcript": "This goes out to you from Radio DJ's Robin and Alex."
+      },
+      {
+        "id": "dj-intro-43",
+        "file": "stations/flash-fm/audio/dj/dj-intro-43.m4a",
+        "duration": 9.13,
+        "label": "Flash FM DJ",
+        "transcript": "I'm Robin, she's Alex, and this is Flash of Fame. Go dance with that fucking trade girl, or you can dance on your own. No, babe, kind of can't. Pop kits are coming at you now, babe."
+      },
+      {
+        "id": "dj-intro-44",
+        "file": "stations/flash-fm/audio/dj/dj-intro-44.m4a",
+        "duration": 9.07,
+        "label": "Flash FM DJ",
+        "transcript": "You're dancing to flash a femme club classic with Robin and Alex slash a femme baby baby where we keep a cue where we keep a cute"
+      },
+      {
+        "id": "dj-intro-45",
+        "file": "stations/flash-fm/audio/dj/dj-intro-45.m4a",
+        "duration": 9.81,
+        "label": "Flash FM DJ",
+        "transcript": "Whether you love pop music or popers, we get your freak babe. Yes babe, love is free and you're free to express yourself any way you want to on Flash of Fame."
+      },
+      {
+        "id": "dj-intro-46",
+        "file": "stations/flash-fm/audio/dj/dj-intro-46.m4a",
+        "duration": 8.37,
+        "label": "Flash FM DJ",
+        "transcript": "Ahh! What the fuck?! This is all in what's wrong Alex. Just make sure everyone's listening. Splash FM? Here come the painters."
+      },
+      {
+        "id": "dj-intro-47",
+        "file": "stations/flash-fm/audio/dj/dj-intro-47.m4a",
+        "duration": 8.53,
+        "label": "Flash FM DJ",
+        "transcript": "Okay, you're already late. Things are happening. I know a messy bitch when I see one girl. Let Robin and Alex be the soundtrack to your struggle. You know we got you here on Flash of Fame."
+      },
+      {
+        "id": "dj-intro-48",
+        "file": "stations/flash-fm/audio/dj/dj-intro-48.m4a",
+        "duration": 9.87,
+        "label": "Flash FM DJ",
+        "transcript": "Okay, it's Flash FM. We're in your pop era now, babe. Work! It's Ravan and Alex with your favorite club music. Here we at! Now come Kiki with your girls!"
+      },
+      {
+        "id": "dj-intro-49",
+        "file": "stations/flash-fm/audio/dj/dj-intro-49.m4a",
+        "duration": 6.33,
+        "label": "Flash FM DJ",
+        "transcript": "Babe, come and listen to your fav pop girlies. Wait until you're on the dance floor? It's rather an analogy, because I'm flashin' fam."
+      },
+      {
+        "id": "dj-intro-50",
+        "file": "stations/flash-fm/audio/dj/dj-intro-50.m4a",
+        "duration": 7.07,
+        "label": "Flash FM DJ",
+        "transcript": "This is Flash of Fame with Robin and Alex. Pop music for everyone. Actually sorry Miss Red that pop music just for hot people."
+      },
+      {
+        "id": "dj-intro-51",
+        "file": "stations/flash-fm/audio/dj/dj-intro-51.m4a",
+        "duration": 8.05,
+        "label": "Flash FM DJ",
+        "transcript": "Hey girl! What's up? Welcome to Flasha fam! Honey, it's Robin and Alex with the Club Classics and the Popangers."
+      },
+      {
+        "id": "dj-intro-52",
+        "file": "stations/flash-fm/audio/dj/dj-intro-52.m4a",
+        "duration": 7.73,
+        "label": "Flash FM DJ",
+        "transcript": "When you're listening to Flash of Fame, your life is a music video. Truly, like these songs are crazy. Mean Robin are gonna take care of you, Mama."
+      },
+      {
+        "id": "dj-intro-53",
+        "file": "stations/flash-fm/audio/dj/dj-intro-53.m4a",
+        "duration": 8.01,
+        "label": "Flash FM DJ",
+        "transcript": "You're listening to Flash FM with me, Robin with Y and my co-host. Alex, with any, or if I was to not be contained babe."
+      },
+      {
+        "id": "dj-intro-54",
+        "file": "stations/flash-fm/audio/dj/dj-intro-54.m4a",
+        "duration": 7.17,
+        "label": "Flash FM DJ",
+        "transcript": "Whether you love pop music or you're just too young to know how to operate a radio, you're already in the club with Alex and Robin, sweating to flash a femme."
+      }
+    ],
+    "genericIntros": [
+      {
+        "id": "dj-banter-night-01",
+        "file": "stations/flash-fm/audio/dj/dj-banter-night-01.m4a",
+        "duration": 7.94,
+        "label": "Flash FM DJ",
+        "transcript": "Un kaya bla, the dodo stolum orka howl. Girl, we all have that one percious bag that fits everything too."
+      },
+      {
+        "id": "dj-banter-night-02",
+        "file": "stations/flash-fm/audio/dj/dj-banter-night-02.m4a",
+        "duration": 16.98,
+        "label": "Flash FM DJ",
+        "transcript": "Oh wow! We have an update from Dotto's rising. It appears our friends and fellow Echo Wars have stolen a Dotto egg from Lab. That's not real girl. It's real. It hatched. Okay, but welcome to the world, Mama. Now work! Oh, oh no. It died. Uh, flop."
+      },
+      {
+        "id": "dj-banter-night-03",
+        "file": "stations/flash-fm/audio/dj/dj-banter-night-03.m4a",
+        "duration": 6.63,
+        "label": "Flash FM DJ",
+        "transcript": "You're back with us on Flash of Fame or we have everything to put you in the mood. No more talking. Play the music!"
+      },
+      {
+        "id": "dj-banter-night-04",
+        "file": "stations/flash-fm/audio/dj/dj-banter-night-04.m4a",
+        "duration": 9.49,
+        "label": "Flash FM DJ",
+        "transcript": "Cute! Love that word from our sponsors. I listened to everything. I could totally tell you what everything was. Alright, now let's bring it back to the music."
+      },
+      {
+        "id": "dj-banter-night-05",
+        "file": "stations/flash-fm/audio/dj/dj-banter-night-05.m4a",
+        "duration": 9.52,
+        "label": "Flash FM DJ",
+        "transcript": "And we're back! I hope you were paying attention to all those commercials. I know I was. Anyways, here's something to bring you back to life."
+      },
+      {
+        "id": "dj-banter-night-06",
+        "file": "stations/flash-fm/audio/dj/dj-banter-night-06.m4a",
+        "duration": 11.12,
+        "label": "Flash FM DJ",
+        "transcript": "I don't know what everybody else thinks, but doesn't the music sound better after you've sat through all those commercials? I appreciate it more. Okay, let's move this thing along. Here's the next one."
+      },
+      {
+        "id": "dj-banter-night-07",
+        "file": "stations/flash-fm/audio/dj/dj-banter-night-07.m4a",
+        "duration": 9.84,
+        "label": "Flash FM DJ",
+        "transcript": "Love ads. Love commercials. What can I say? I love information. But you know what I love more? Music. So let's get back to it really matters."
+      },
+      {
+        "id": "dj-banter-night-08",
+        "file": "stations/flash-fm/audio/dj/dj-banter-night-08.m4a",
+        "duration": 11.97,
+        "label": "Flash FM DJ",
+        "transcript": "Wow! I feel so informed! These new sprigs really keep you updated on what's most important in Vice City, doesn't it? It's like I was right there! Alright, let's get back into it."
+      },
+      {
+        "id": "dj-banter-night-09",
+        "file": "stations/flash-fm/audio/dj/dj-banter-night-09.m4a",
+        "duration": 9.34,
+        "label": "Flash FM DJ",
+        "transcript": "You can't say Fasha Fam doesn't keep you up on what's down. We inform you of the good and the bad. Okay, enough news. Let's hear the pulp hits."
+      },
+      {
+        "id": "dj-banter-night-10",
+        "file": "stations/flash-fm/audio/dj/dj-banter-night-10.m4a",
+        "duration": 11.65,
+        "label": "Flash FM DJ",
+        "transcript": "Here on Flash of M, you get everything. News, music, babes, ads, music, babes, ads, sponsors. Music babes, like what can I say, we're multifaceted."
+      },
+      {
+        "id": "dj-banter-night-11",
+        "file": "stations/flash-fm/audio/dj/dj-banter-night-11.m4a",
+        "duration": 10.2,
+        "label": "Flash FM DJ",
+        "transcript": "Hear that sound? That's my jar reattaching itself after the news had it on the floor. Let's move on with more tunes. May your jar stay firmly in place."
+      },
+      {
+        "id": "dj-banter-night-12",
+        "file": "stations/flash-fm/audio/dj/dj-banter-night-12.m4a",
+        "duration": 9.07,
+        "label": "Flash FM DJ",
+        "transcript": "Who needs a pilot cleanser after all those new sprigs? Me! And I'm sure you do too. All right, let's get back to the party."
+      },
+      {
+        "id": "dj-intro-tom-browne-forever-more-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-tom-browne-forever-more-01.m4a",
+        "duration": 4.01,
+        "label": "Flash FM DJ",
+        "transcript": "Oh this one makes me crazy girl. This is Malako with forevermore."
+      },
+      {
+        "id": "dj-intro-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-01.m4a",
+        "duration": 3.03,
+        "label": "Flash FM DJ",
+        "transcript": "Hey, if you're listening and lesbian, say cunt!"
+      },
+      {
+        "id": "dj-intro-02",
+        "file": "stations/flash-fm/audio/dj/dj-intro-02.m4a",
+        "duration": 6.11,
+        "label": "Flash FM DJ",
+        "transcript": "Hey, hey, hey, where am I? Pop Daddy's at. Okay, they're quiet today. Swake at the fuck up. It's fine."
+      },
+      {
+        "id": "dj-intro-03",
+        "file": "stations/flash-fm/audio/dj/dj-intro-03.m4a",
+        "duration": 7.63,
+        "label": "Flash FM DJ",
+        "transcript": "The music video in your mind could be real darling. Just manifest. Period! I really manifested doing this radio station, babe. It's true."
+      },
+      {
+        "id": "dj-intro-04",
+        "file": "stations/flash-fm/audio/dj/dj-intro-04.m4a",
+        "duration": 3.97,
+        "label": "Flash FM DJ",
+        "transcript": "This chick is break the fuck up. Oops, sorry I didn't know the mic was on."
+      },
+      {
+        "id": "dj-intro-05",
+        "file": "stations/flash-fm/audio/dj/dj-intro-05.m4a",
+        "duration": 5.47,
+        "label": "Flash FM DJ",
+        "transcript": "Crapia ain't got shit on my Swedish meatballs, baby. It's true. I don't know what else to say."
+      },
+      {
+        "id": "dj-intro-06",
+        "file": "stations/flash-fm/audio/dj/dj-intro-06.m4a",
+        "duration": 7.03,
+        "label": "Flash FM DJ",
+        "transcript": "Pop music can hear. Last year, I broke my leg and I didn't even need to go to the hospital. I just played songs like this."
+      },
+      {
+        "id": "dj-intro-07",
+        "file": "stations/flash-fm/audio/dj/dj-intro-07.m4a",
+        "duration": 4.07,
+        "label": "Flash FM DJ",
+        "transcript": "Babe, make sure you're hydrating in between bops and yes, bar key counts."
+      },
+      {
+        "id": "dj-intro-08",
+        "file": "stations/flash-fm/audio/dj/dj-intro-08.m4a",
+        "duration": 15.07,
+        "label": "Flash FM DJ",
+        "transcript": "Girl, we gotta get some fancy water up in here. I'm talking cucumbers, men, chives, tomatoes, potatoes, lambs, yams. Okay, chill, there's some right here. Babe, look at that. It doesn't even have limes. We need the fucking knife. Oh my God. Where are the limes? Seriously. Can someone get some damn limes?"
+      },
+      {
+        "id": "dj-intro-09",
+        "file": "stations/flash-fm/audio/dj/dj-intro-09.m4a",
+        "duration": 4.53,
+        "label": "Flash FM DJ",
+        "transcript": "Do y'all follow out party with the bitch? Cause I don't know what you're doing if you're not a girl. No shade."
+      },
+      {
+        "id": "dj-intro-10",
+        "file": "stations/flash-fm/audio/dj/dj-intro-10.m4a",
+        "duration": 4.13,
+        "label": "Flash FM DJ",
+        "transcript": "Be sure to Blair Flash FM at your Sleeping New Bourn, that's what I do."
+      },
+      {
+        "id": "dj-intro-11",
+        "file": "stations/flash-fm/audio/dj/dj-intro-11.m4a",
+        "duration": 11.37,
+        "label": "Flash FM DJ",
+        "transcript": "Good pop can make you feel so vulnerable. When I hear a great song, I often feel like I'm a tortoise without a shell. Like exposing my virgins behind the world. Okay, work, make sense."
+      },
+      {
+        "id": "dj-intro-12",
+        "file": "stations/flash-fm/audio/dj/dj-intro-12.m4a",
+        "duration": 6.27,
+        "label": "Flash FM DJ",
+        "transcript": "Babe! Turn this next song up! It's worth going, Deafor. Yep, that's what the real bit just do, girl! Welcome to the world!"
+      },
+      {
+        "id": "dj-intro-13",
+        "file": "stations/flash-fm/audio/dj/dj-intro-13.m4a",
+        "duration": 7.23,
+        "label": "Flash FM DJ",
+        "transcript": "Interesting fact, pop. It's short for popular music. And brick is short for brick-top. Don't worry, they'll come get me some girl."
+      },
+      {
+        "id": "dj-intro-14",
+        "file": "stations/flash-fm/audio/dj/dj-intro-14.m4a",
+        "duration": 7.43,
+        "label": "Flash FM DJ",
+        "transcript": "Everyone should dance to this one, except before we spelled my name wrong at B machine. It's Robin with a Y, Poco!"
+      },
+      {
+        "id": "dj-intro-15",
+        "file": "stations/flash-fm/audio/dj/dj-intro-15.m4a",
+        "duration": 4.17,
+        "label": "Flash FM DJ",
+        "transcript": "If I ever get abducted by aliens, I'm bumping this in the spaceship 24-7."
+      },
+      {
+        "id": "dj-intro-16",
+        "file": "stations/flash-fm/audio/dj/dj-intro-16.m4a",
+        "duration": 6.47,
+        "label": "Flash FM DJ",
+        "transcript": "This next song can change you entire life if you let it. Maybe you'll even be a stripper or something. Take it there."
+      },
+      {
+        "id": "dj-intro-17",
+        "file": "stations/flash-fm/audio/dj/dj-intro-17.m4a",
+        "duration": 8.07,
+        "label": "Flash FM DJ",
+        "transcript": "Girl, yesterday I saw a body breaking it down to this one. They got their head blown off like three seconds later, but you know, it kept a cue and cut."
+      },
+      {
+        "id": "dj-intro-18",
+        "file": "stations/flash-fm/audio/dj/dj-intro-18.m4a",
+        "duration": 5.51,
+        "label": "Flash FM DJ",
+        "transcript": "This next one makes you literally levitate. Yes, babe, like one of those magicians only your hot and not ugly."
+      },
+      {
+        "id": "dj-intro-19",
+        "file": "stations/flash-fm/audio/dj/dj-intro-19.m4a",
+        "duration": 4.83,
+        "label": "Flash FM DJ",
+        "transcript": "Are the straight okay? No, I didn't think so, babe."
+      },
+      {
+        "id": "dj-intro-20",
+        "file": "stations/flash-fm/audio/dj/dj-intro-20.m4a",
+        "duration": 7.07,
+        "label": "Flash FM DJ",
+        "transcript": "I've met some of my best friends in the club. Also, some of my greatest enemies, but hey, this one is for everyone."
+      },
+      {
+        "id": "dj-intro-21",
+        "file": "stations/flash-fm/audio/dj/dj-intro-21.m4a",
+        "duration": 6.67,
+        "label": "Flash FM DJ",
+        "transcript": "Earlier I was walking around Ocean Beach and I heard someone hummed this. It just reminded me how great the song is."
+      },
+      {
+        "id": "dj-intro-22",
+        "file": "stations/flash-fm/audio/dj/dj-intro-22.m4a",
+        "duration": 12.43,
+        "label": "Flash FM DJ",
+        "transcript": "Okay, listen up y'all. I want everyone gagging at my funeral. Like right is there putting me in the ground? We need to hit the song like what to am to aye Hey Yeah You know?"
+      },
+      {
+        "id": "dj-story-01",
+        "file": "stations/flash-fm/audio/dj/dj-story-01.m4a",
+        "duration": 22.44,
+        "label": "Flash FM DJ",
+        "transcript": "Oh dear, a member of the Dottos Rising glues themselves to the oceanarium this weekend. This year, photos of the eco-groups protest went viral. Oh, here they go again, coming for my job. It's kind of giving high fashion though, no shade. Well, we on Flash FM hold heartedly agree with their ideas. Their execution of them is really well, quite stupid. Okay, then, girl, go ahead and hate! Damn."
+      },
+      {
+        "id": "dj-story-02",
+        "file": "stations/flash-fm/audio/dj/dj-story-02.m4a",
+        "duration": 7.53,
+        "label": "Flash FM DJ",
+        "transcript": "Oh Alex, they were those rising rescue den orca and released it back into the ocean. Oh I can't, I love that for them."
+      }
+    ],
+    "genericOutros": [
+      {
+        "id": "dj-outro-tom-browne-forever-more-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-tom-browne-forever-more-01.m4a",
+        "duration": 5.27,
+        "label": "Flash FM DJ",
+        "transcript": "I could listen to that on repeat for like forever. That was my local with forever more."
+      },
+      {
+        "id": "dj-outro-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-01.m4a",
+        "duration": 2.23,
+        "label": "Flash FM DJ",
+        "transcript": "I can't, y'all. I'm obsessed with that one."
+      },
+      {
+        "id": "dj-outro-02",
+        "file": "stations/flash-fm/audio/dj/dj-outro-02.m4a",
+        "duration": 3.47,
+        "label": "Flash FM DJ",
+        "transcript": "Um, the way that one eats every time. It really does."
+      },
+      {
+        "id": "dj-outro-03",
+        "file": "stations/flash-fm/audio/dj/dj-outro-03.m4a",
+        "duration": 10.33,
+        "label": "Flash FM DJ",
+        "transcript": "That one, unearced. Some dangerous flashbacks. Oh shit, okay, tell us what happens. Not only are those. Hey, Robin! Freaky-e-e-e!"
+      },
+      {
+        "id": "dj-outro-04",
+        "file": "stations/flash-fm/audio/dj/dj-outro-04.m4a",
+        "duration": 11.57,
+        "label": "Flash FM DJ",
+        "transcript": "Look me, dead in the eye and tell me that wasn't the greatest song you ever heard in your fucking life. Uh, okay. It wasn't the greatest song I've ever heard in my life. What? Girl, you keep disappointing me. You made me say that. I love that song."
+      },
+      {
+        "id": "dj-outro-05",
+        "file": "stations/flash-fm/audio/dj/dj-outro-05.m4a",
+        "duration": 7.31,
+        "label": "Flash FM DJ",
+        "transcript": "I hope you're twerking at that funeral babe. Aye, rest in peace. Dancing is a beautiful way to grieve. Let it all out."
+      },
+      {
+        "id": "dj-outro-06",
+        "file": "stations/flash-fm/audio/dj/dj-outro-06.m4a",
+        "duration": 3.87,
+        "label": "Flash FM DJ",
+        "transcript": "That song makes him want to bounce on some tape. Oh, sorry. Sorry. Can't say that."
+      },
+      {
+        "id": "dj-outro-07",
+        "file": "stations/flash-fm/audio/dj/dj-outro-07.m4a",
+        "duration": 4.91,
+        "label": "Flash FM DJ",
+        "transcript": "I would like to file a formal restraining order against anyone who didn't sing along to that."
+      },
+      {
+        "id": "dj-outro-08",
+        "file": "stations/flash-fm/audio/dj/dj-outro-08.m4a",
+        "duration": 6.17,
+        "label": "Flash FM DJ",
+        "transcript": "Okay, the way that song just gave me life, it's like my real parents. I'm literally spending Christmas at its lake house babe."
+      },
+      {
+        "id": "dj-outro-09",
+        "file": "stations/flash-fm/audio/dj/dj-outro-09.m4a",
+        "duration": 5.21,
+        "label": "Flash FM DJ",
+        "transcript": "I don't know how to describe that without using bad words. Girl, literally, my titties and Dick are hanging."
+      },
+      {
+        "id": "dj-outro-10",
+        "file": "stations/flash-fm/audio/dj/dj-outro-10.m4a",
+        "duration": 6.01,
+        "label": "Flash FM DJ",
+        "transcript": "That song is really next level. Yes, it kind of gave me a boner. And I was like, work!"
+      },
+      {
+        "id": "dj-outro-11",
+        "file": "stations/flash-fm/audio/dj/dj-outro-11.m4a",
+        "duration": 6.71,
+        "label": "Flash FM DJ",
+        "transcript": "I know the dance floor is drenched after this one. It better be given my pussy slip and slide out there y'all."
+      },
+      {
+        "id": "dj-outro-12",
+        "file": "stations/flash-fm/audio/dj/dj-outro-12.m4a",
+        "duration": 4.21,
+        "label": "Flash FM DJ",
+        "transcript": "We're gagged, everyone's gagged. And I think that's a good thing, it's the best thing, girl."
+      },
+      {
+        "id": "dj-outro-13",
+        "file": "stations/flash-fm/audio/dj/dj-outro-13.m4a",
+        "duration": 7.11,
+        "label": "Flash FM DJ",
+        "transcript": "That song could not get hotter if it tried! Ooh, hot take girl if it tried. It looks like it wouldn't be hot. Gaggett!"
+      },
+      {
+        "id": "dj-outro-14",
+        "file": "stations/flash-fm/audio/dj/dj-outro-14.m4a",
+        "duration": 4.41,
+        "label": "Flash FM DJ",
+        "transcript": "That track may love to my soul in every single position. Loki, same."
+      },
+      {
+        "id": "dj-outro-15",
+        "file": "stations/flash-fm/audio/dj/dj-outro-15.m4a",
+        "duration": 9.61,
+        "label": "Flash FM DJ",
+        "transcript": "That last song was so colourful, like one of those radioactive mutated fish in a roger lake. Oh my god, this fish was so fucking fab."
+      },
+      {
+        "id": "dj-outro-16",
+        "file": "stations/flash-fm/audio/dj/dj-outro-16.m4a",
+        "duration": 4.03,
+        "label": "Flash FM DJ",
+        "transcript": "Yeah, that song is no Western Bagger, it's a Nagasaki!"
+      },
+      {
+        "id": "dj-outro-17",
+        "file": "stations/flash-fm/audio/dj/dj-outro-17.m4a",
+        "duration": 1.57,
+        "label": "Flash FM DJ",
+        "transcript": "That one always gets me turned."
+      },
+      {
+        "id": "dj-outro-18",
+        "file": "stations/flash-fm/audio/dj/dj-outro-18.m4a",
+        "duration": 4.51,
+        "label": "Flash FM DJ",
+        "transcript": "I wish that wouldn't end after end, but like every relationship, it's fun, well it lasts then."
+      },
+      {
+        "id": "dj-outro-19",
+        "file": "stations/flash-fm/audio/dj/dj-outro-19.m4a",
+        "duration": 5.15,
+        "label": "Flash FM DJ",
+        "transcript": "That was fucking incredible. I'd hear that shit again, or the next track."
+      },
+      {
+        "id": "dj-outro-20",
+        "file": "stations/flash-fm/audio/dj/dj-outro-20.m4a",
+        "duration": 4.15,
+        "label": "Flash FM DJ",
+        "transcript": "What a song! Damn, they'd be making good stuff nowadays."
+      },
+      {
+        "id": "dj-outro-21",
+        "file": "stations/flash-fm/audio/dj/dj-outro-21.m4a",
+        "duration": 2.59,
+        "label": "Flash FM DJ",
+        "transcript": "That's one we're gonna have to come back to. Wake it up."
+      },
+      {
+        "id": "dj-outro-22",
+        "file": "stations/flash-fm/audio/dj/dj-outro-22.m4a",
+        "duration": 3.05,
+        "label": "Flash FM DJ",
+        "transcript": "I'm moving now, thanks to that song."
+      },
+      {
+        "id": "dj-outro-23",
+        "file": "stations/flash-fm/audio/dj/dj-outro-23.m4a",
+        "duration": 3.51,
+        "label": "Flash FM DJ",
+        "transcript": "I wish that didn't have to end. Onto the next."
+      },
+      {
+        "id": "dj-outro-24",
+        "file": "stations/flash-fm/audio/dj/dj-outro-24.m4a",
+        "duration": 3.51,
+        "label": "Flash FM DJ",
+        "transcript": "That was in Kiabla, coming the mood to party."
+      },
+      {
+        "id": "dj-outro-25",
+        "file": "stations/flash-fm/audio/dj/dj-outro-25.m4a",
+        "duration": 2.27,
+        "label": "Flash FM DJ",
+        "transcript": "I'm gonna have that one stuck in my head."
+      },
+      {
+        "id": "dj-outro-26",
+        "file": "stations/flash-fm/audio/dj/dj-outro-26.m4a",
+        "duration": 2.59,
+        "label": "Flash FM DJ",
+        "transcript": "That's one we'll have to hear again and again."
+      }
+    ],
+    "idents": [
+      {
+        "id": "ident-01",
+        "file": "stations/flash-fm/audio/dj/ident-01.m4a",
+        "duration": 14.53,
+        "label": "Station Ident",
+        "transcript": "Last year, Flash FM, serving you round the clock, non-stop all night pop. You're in for a long night of club hits with Robin and Alex. I don't know what to do."
+      },
+      {
+        "id": "ident-02",
+        "file": "stations/flash-fm/audio/dj/ident-02.m4a",
+        "duration": 10.92,
+        "label": "Station Ident",
+        "transcript": "I love you Flash ever! I mean anything like this! Get pop and sweaty sweat! With Allison Robin! Here on Flash FM!"
+      },
+      {
+        "id": "ident-03",
+        "file": "stations/flash-fm/audio/dj/ident-03.m4a",
+        "duration": 9.56,
+        "label": "Station Ident",
+        "transcript": "The biggest pop hits delivered to you! The 90s, Naughty, Subit in the middle! Only on Flash FM!"
+      },
+      {
+        "id": "ident-04",
+        "file": "stations/flash-fm/audio/dj/ident-04.m4a",
+        "duration": 16.55,
+        "label": "Station Ident",
+        "transcript": "We're going all night long baby All over the dance floor with your host Alex and Robin this is slash our fun flash F.M Blanche really do have more fun"
+      },
+      {
+        "id": "ident-05",
+        "file": "stations/flash-fm/audio/dj/ident-05.m4a",
+        "duration": 12.97,
+        "label": "Station Ident",
+        "transcript": "Your favorite hotties are back! Broadcasting vibes. Alex and Robin. I love you, Alex and Robin. Serving you, Bob, after Bob. Only fun. Flash FM."
+      },
+      {
+        "id": "ident-06",
+        "file": "stations/flash-fm/audio/dj/ident-06.m4a",
+        "duration": 10.3,
+        "label": "Station Ident",
+        "transcript": "Robin and Alex! You're moving and grooving your hostesses with the mostesses on Flash FM!"
+      },
+      {
+        "id": "ident-07",
+        "file": "stations/flash-fm/audio/dj/ident-07.m4a",
+        "duration": 8.66,
+        "label": "Station Ident",
+        "transcript": "The crime is in your car, bump and grind your way through Leonida traffic. Only on Flash FM."
+      },
+      {
+        "id": "ident-08",
+        "file": "stations/flash-fm/audio/dj/ident-08.m4a",
+        "duration": 10.03,
+        "label": "Station Ident",
+        "transcript": "No traffic violations, bestie. The only thing you should be speeding to is Flash FM. Get all your pop music here."
+      },
+      {
+        "id": "ident-09",
+        "file": "stations/flash-fm/audio/dj/ident-09.m4a",
+        "duration": 11.61,
+        "label": "Station Ident",
+        "transcript": "Close your eyes and dance. Must your driving? Hey, let flesh at the end be the reason you're late."
+      },
+      {
+        "id": "ident-10",
+        "file": "stations/flash-fm/audio/dj/ident-10.m4a",
+        "duration": 13.36,
+        "label": "Station Ident",
+        "transcript": "This is the pop party. Here in for a long night of club hits with Robin and Alex. Club never closes on Flash FM."
+      },
+      {
+        "id": "ident-11",
+        "file": "stations/flash-fm/audio/dj/ident-11.m4a",
+        "duration": 9.75,
+        "label": "Station Ident",
+        "transcript": "All day, all night, every day, because silence is overrated. Clash of Am with Robin and Alex."
+      },
+      {
+        "id": "ident-12",
+        "file": "stations/flash-fm/audio/dj/ident-12.m4a",
+        "duration": 14.44,
+        "label": "Station Ident",
+        "transcript": "Broadcasting from the same location for 50 years. Going viral. Turning your day all the way up. This is Flash FM, so take in a club, and you can drop in your ears."
+      },
+      {
+        "id": "ident-13",
+        "file": "stations/flash-fm/audio/dj/ident-13.m4a",
+        "duration": 13.97,
+        "label": "Station Ident",
+        "transcript": "One more hit. Let's hear you scream. We're here all night long. Alex and Robin on F-L-A-S-H-F-M"
+      },
+      {
+        "id": "ident-14",
+        "file": "stations/flash-fm/audio/dj/ident-14.m4a",
+        "duration": 13.01,
+        "label": "Station Ident",
+        "transcript": "The hottest hits, the biggest pop stars. And the chicks, who make your speakers blush. On Flash-a-tham. But don't forget love you, bitch. Please show me some love."
+      },
+      {
+        "id": "ident-15",
+        "file": "stations/flash-fm/audio/dj/ident-15.m4a",
+        "duration": 14.81,
+        "label": "Station Ident",
+        "transcript": "The hottest kids, posted by chicks who were told to behave. I know a girl should have kissed and tell that. Oh, no. They did not. This is Flash of Fame. Hosted by Robin and Alex."
+      },
+      {
+        "id": "ident-16",
+        "file": "stations/flash-fm/audio/dj/ident-16.m4a",
+        "duration": 15.62,
+        "label": "Station Ident",
+        "transcript": "I trade up, honey. You're in the hottest part of the club. I just want you to go in and get me. Get me, get me. You're in for a sweltering night here at Flash FM."
+      },
+      {
+        "id": "ident-17",
+        "file": "stations/flash-fm/audio/dj/ident-17.m4a",
+        "duration": 7.87,
+        "label": "Station Ident",
+        "transcript": "Flash at them! Expose yourself to hit music! The only reason you should expose yourself!"
+      },
+      {
+        "id": "ident-18",
+        "file": "stations/flash-fm/audio/dj/ident-18.m4a",
+        "duration": 8.88,
+        "label": "Station Ident",
+        "transcript": "Who said anything about leaving the house? This is Flash FM, honey. We bring the club to you."
+      },
+      {
+        "id": "ident-19",
+        "file": "stations/flash-fm/audio/dj/ident-19.m4a",
+        "duration": 8.26,
+        "label": "Station Ident",
+        "transcript": "Get ready to stay in all night! With your hosts, Alex and Robin! I'm Flash-a-Fam."
+      },
+      {
+        "id": "ident-20",
+        "file": "stations/flash-fm/audio/dj/ident-20.m4a",
+        "duration": 15.83,
+        "label": "Station Ident",
+        "transcript": "You hear that? That someone exposing themselves to hit music. 90s, notties, and a little bit in the middle. And today! Only on flash F. F. That's funny."
+      },
+      {
+        "id": "ident-21",
+        "file": "stations/flash-fm/audio/dj/ident-21.m4a",
+        "duration": 11.9,
+        "label": "Station Ident",
+        "transcript": "Pop Music! Pop Pity! Broadcasting from the same location for 50 years. Five decades. Flash up and... Love, Flash up and..."
+      },
+      {
+        "id": "ident-22",
+        "file": "stations/flash-fm/audio/dj/ident-22.m4a",
+        "duration": 10.71,
+        "label": "Station Ident",
+        "transcript": "Music from the 90s. Odds. That weird period in the middle? And today, you're singing along! Flash FM."
+      },
+      {
+        "id": "ident-23",
+        "file": "stations/flash-fm/audio/dj/ident-23.m4a",
+        "duration": 8.85,
+        "label": "Station Ident",
+        "transcript": "Broadcasting from the same location for the last five decades. Is this flash of thumb? Flash of thumb!"
+      },
+      {
+        "id": "ident-24",
+        "file": "stations/flash-fm/audio/dj/ident-24.m4a",
+        "duration": 7.81,
+        "label": "Station Ident",
+        "transcript": "Fresh out of the algorithm. Broadcasting live from Vice City. This is Flash Up Out."
+      },
+      {
+        "id": "ident-25",
+        "file": "stations/flash-fm/audio/dj/ident-25.m4a",
+        "duration": 6.02,
+        "label": "Station Ident",
+        "transcript": "Make out with a dance floor rando with flash of hand. Totally worth it."
+      },
+      {
+        "id": "ident-26",
+        "file": "stations/flash-fm/audio/dj/ident-26.m4a",
+        "duration": 9.07,
+        "label": "Station Ident",
+        "transcript": "Radio ain't dead yet. Vice City, we're still here. Flash of M."
+      },
+      {
+        "id": "ident-27",
+        "file": "stations/flash-fm/audio/dj/ident-27.m4a",
+        "duration": 8.85,
+        "label": "Station Ident",
+        "transcript": "Flash FM! The original Vice City influencer! For the last five decades!"
+      },
+      {
+        "id": "ident-28",
+        "file": "stations/flash-fm/audio/dj/ident-28.m4a",
+        "duration": 12.33,
+        "label": "Station Ident",
+        "transcript": "Hey this next song slaps hard! No gatekeeping here! Flash FM! Bye cities number one station for pop hits!"
+      },
+      {
+        "id": "ident-29",
+        "file": "stations/flash-fm/audio/dj/ident-29.m4a",
+        "duration": 7.59,
+        "label": "Station Ident",
+        "transcript": "Snapmatic comments are turned off. Flash FM? Isn't."
+      },
+      {
+        "id": "ident-30",
+        "file": "stations/flash-fm/audio/dj/ident-30.m4a",
+        "duration": 7.3,
+        "label": "Station Ident",
+        "transcript": "Too good to scroll past. Robin and Alex on Flash of Fame."
+      },
+      {
+        "id": "ident-31",
+        "file": "stations/flash-fm/audio/dj/ident-31.m4a",
+        "duration": 9.84,
+        "label": "Station Ident",
+        "transcript": "Infectious, hypnotic, catchy pop. Manifesting another number one. Only on Flash of M."
+      },
+      {
+        "id": "ident-32",
+        "file": "stations/flash-fm/audio/dj/ident-32.m4a",
+        "duration": 6.04,
+        "label": "Station Ident",
+        "transcript": "I'm just... expose yourself to hit music. Flash at him!"
+      },
+      {
+        "id": "ident-33",
+        "file": "stations/flash-fm/audio/dj/ident-33.m4a",
+        "duration": 9.77,
+        "label": "Station Ident",
+        "transcript": "Flash FM! Nothing can contain me! Broadcasting live from across Leonardo for the last five decades."
+      }
+    ],
+    "timeLines": [
+      {
+        "id": "dj-line-001",
+        "file": "stations/flash-fm/audio/dj/dj-line-001.m4a",
+        "duration": 5.17,
+        "label": "Flash FM DJ",
+        "transcript": "Hey, who's taking me in a yacht today? I'm trying to find a honky boyfriend that lives on Starfish Island.",
+        "timeOfDay": "day"
+      },
+      {
+        "id": "dj-line-002",
+        "file": "stations/flash-fm/audio/dj/dj-line-002.m4a",
+        "duration": 7.87,
+        "label": "Flash FM DJ",
+        "transcript": "We got Robin and on Flash FM Studio showing me some skin girl. You look fab. There's something in his heat that's just kind of derrobing.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-003",
+        "file": "stations/flash-fm/audio/dj/dj-line-003.m4a",
+        "duration": 5.31,
+        "label": "Flash FM DJ",
+        "transcript": "Ooh, and it's morning. What are your good? Get some mint and some deodorant and you'll be pumping in no time.",
+        "timeOfDay": "morning"
+      },
+      {
+        "id": "dj-line-004",
+        "file": "stations/flash-fm/audio/dj/dj-line-004.m4a",
+        "duration": 2.63,
+        "label": "Flash FM DJ",
+        "transcript": "The sky's wet, like my, let me put a song on.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-005",
+        "file": "stations/flash-fm/audio/dj/dj-line-005.m4a",
+        "duration": 5.41,
+        "label": "Flash FM DJ",
+        "transcript": "Night is here, you're trade that might or might not be gay is thinking about you, and yet they're obsessed.",
+        "timeOfDay": "evening"
+      },
+      {
+        "id": "dj-line-006",
+        "file": "stations/flash-fm/audio/dj/dj-line-006.m4a",
+        "duration": 4.81,
+        "label": "Flash FM DJ",
+        "transcript": "Night is here, the sunset. And now let your mother set the vibe, babe.",
+        "timeOfDay": "evening"
+      },
+      {
+        "id": "dj-line-007",
+        "file": "stations/flash-fm/audio/dj/dj-line-007.m4a",
+        "duration": 7.37,
+        "label": "Flash FM DJ",
+        "transcript": "It's afternoon Leonida. Some of you should really start considering going to bed. It's been days. You family scared.",
+        "timeOfDay": "afternoon"
+      },
+      {
+        "id": "dj-line-008",
+        "file": "stations/flash-fm/audio/dj/dj-line-008.m4a",
+        "duration": 4.57,
+        "label": "Flash FM DJ",
+        "transcript": "Good morning all, if you didn't take you to Davino for pasta dinner last night, dump his ass.",
+        "timeOfDay": "morning"
+      },
+      {
+        "id": "dj-line-009",
+        "file": "stations/flash-fm/audio/dj/dj-line-009.m4a",
+        "duration": 4.87,
+        "label": "Flash FM DJ",
+        "transcript": "This weather is horrific! Head to the nearest club for protection!",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-010",
+        "file": "stations/flash-fm/audio/dj/dj-line-010.m4a",
+        "duration": 4.19,
+        "label": "Flash FM DJ",
+        "transcript": "And it just feels like a rite of passage. You know what I mean? It's in the touch of betting field.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-011",
+        "file": "stations/flash-fm/audio/dj/dj-line-011.m4a",
+        "duration": 5.83,
+        "label": "Flash FM DJ",
+        "transcript": "Gorgeous day to lose yourself inside a windowless club. Okay period.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-012",
+        "file": "stations/flash-fm/audio/dj/dj-line-012.m4a",
+        "duration": 6.41,
+        "label": "Flash FM DJ",
+        "transcript": "It's a beautiful day to hang with me and Alex on Flash FM. Get some sun on those scallops, y'all.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-013",
+        "file": "stations/flash-fm/audio/dj/dj-line-013.m4a",
+        "duration": 4.81,
+        "label": "Flash FM DJ",
+        "transcript": "Good afternoon, Vice City. If you're already headed to the club, then you're gonna love us.",
+        "timeOfDay": "afternoon"
+      },
+      {
+        "id": "dj-line-014",
+        "file": "stations/flash-fm/audio/dj/dj-line-014.m4a",
+        "duration": 3.57,
+        "label": "Flash FM DJ",
+        "transcript": "The night is young and exhaustion is a state of mind.",
+        "timeOfDay": "evening"
+      },
+      {
+        "id": "dj-line-015",
+        "file": "stations/flash-fm/audio/dj/dj-line-015.m4a",
+        "duration": 7.71,
+        "label": "Flash FM DJ",
+        "transcript": "Morning Vice City, we made waffles. And by waffles we mean popper heads. Oops, sorry. Mama.",
+        "timeOfDay": "morning"
+      },
+      {
+        "id": "dj-line-016",
+        "file": "stations/flash-fm/audio/dj/dj-line-016.m4a",
+        "duration": 5.57,
+        "label": "Flash FM DJ",
+        "transcript": "Don't let a little rain get you down, Vc, fulfill your every need.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-017",
+        "file": "stations/flash-fm/audio/dj/dj-line-017.m4a",
+        "duration": 7.91,
+        "label": "Flash FM DJ",
+        "transcript": "If you haven't heard your favorites yet, don't worry, they're on the way. Trust. Detention. We get the whole afternoon girl.",
+        "timeOfDay": "afternoon"
+      },
+      {
+        "id": "dj-line-018",
+        "file": "stations/flash-fm/audio/dj/dj-line-018.m4a",
+        "duration": 3.81,
+        "label": "Flash FM DJ",
+        "transcript": "It's a gorgeous day to be a body out here in Lao Nada!",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-019",
+        "file": "stations/flash-fm/audio/dj/dj-line-019.m4a",
+        "duration": 4.27,
+        "label": "Flash FM DJ",
+        "transcript": "Who is Jurassic a slut tonight? Sorry guys. Girl, what did I say?",
+        "timeOfDay": "evening"
+      },
+      {
+        "id": "dj-line-020",
+        "file": "stations/flash-fm/audio/dj/dj-line-020.m4a",
+        "duration": 5.27,
+        "label": "Flash FM DJ",
+        "transcript": "If you're feeling murderous, just bend the afternoon with us. Well, dance all that nasty stuff out.",
+        "timeOfDay": "afternoon"
+      },
+      {
+        "id": "dj-line-021",
+        "file": "stations/flash-fm/audio/dj/dj-line-021.m4a",
+        "duration": 2.17,
+        "label": "Flash FM DJ",
+        "transcript": "We're hot babe, but it came me onto some shit.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-022",
+        "file": "stations/flash-fm/audio/dj/dj-line-022.m4a",
+        "duration": 4.09,
+        "label": "Flash FM DJ",
+        "transcript": "Whether you're currently dancing or engaging in intense violence, the rest is still unwritten.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-023",
+        "file": "stations/flash-fm/audio/dj/dj-line-023.m4a",
+        "duration": 5.03,
+        "label": "Flash FM DJ",
+        "transcript": "Good morning. Yes, we're still here. We'll never go home. I moved my baby into the studio.",
+        "timeOfDay": "morning"
+      },
+      {
+        "id": "dj-line-024",
+        "file": "stations/flash-fm/audio/dj/dj-line-024.m4a",
+        "duration": 6.67,
+        "label": "Flash FM DJ",
+        "transcript": "We're about to make your afternoon apart, ABC. So what if you're by yourself? Just dance on your own.",
+        "timeOfDay": "afternoon"
+      },
+      {
+        "id": "dj-line-025",
+        "file": "stations/flash-fm/audio/dj/dj-line-025.m4a",
+        "duration": 7.67,
+        "label": "Flash FM DJ",
+        "transcript": "You know it was a good night when you wake up at the morning looking like me right now. I got my eyes beat, beat, beat, everything is beat. Wait, girl it's too fucking early.",
+        "timeOfDay": "morning"
+      },
+      {
+        "id": "dj-line-026",
+        "file": "stations/flash-fm/audio/dj/dj-line-026.m4a",
+        "duration": 14.83,
+        "label": "Flash FM DJ",
+        "transcript": "Okay, but why is the sun looking at me like that? I'm gonna trade you, babe. You're so hot. Don't make me. Girl, this is going well. Just don't overtext. Okay. Call me, call me, babe. Yes. Last one, six, nine, six, nine, baby.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-027",
+        "file": "stations/flash-fm/audio/dj/dj-line-027.m4a",
+        "duration": 4.11,
+        "label": "Flash FM DJ",
+        "transcript": "Don't you dare let those titty sags be seen the sun ain't even set yet.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-028",
+        "file": "stations/flash-fm/audio/dj/dj-line-028.m4a",
+        "duration": 4.23,
+        "label": "Flash FM DJ",
+        "transcript": "Make a mess out there tonight we see love each other till it hurts.",
+        "timeOfDay": "evening"
+      },
+      {
+        "id": "dj-line-029",
+        "file": "stations/flash-fm/audio/dj/dj-line-029.m4a",
+        "duration": 3.97,
+        "label": "Flash FM DJ",
+        "transcript": "I know it's raining, but we WILL be slutty again y'all do not lose hope.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-030",
+        "file": "stations/flash-fm/audio/dj/dj-line-030.m4a",
+        "duration": 3.93,
+        "label": "Flash FM DJ",
+        "transcript": "Waking Waking VC, we heard you take your coffee with a little pop.",
+        "timeOfDay": "morning"
+      },
+      {
+        "id": "dj-line-031",
+        "file": "stations/flash-fm/audio/dj/dj-line-031.m4a",
+        "duration": 10.21,
+        "label": "Flash FM DJ",
+        "transcript": "Sun's out, guns out, and because it's vise city, so are grenades, beasy, eye-vatters, flame throwers, and Molotov cocktails.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-032",
+        "file": "stations/flash-fm/audio/dj/dj-line-032.m4a",
+        "duration": 5.97,
+        "label": "Flash FM DJ",
+        "transcript": "It's nighttime so if you're not already at the club, don't panic. We'll take you there with Flash a Film.",
+        "timeOfDay": "evening"
+      },
+      {
+        "id": "dj-line-033",
+        "file": "stations/flash-fm/audio/dj/dj-line-033.m4a",
+        "duration": 4.13,
+        "label": "Flash FM DJ",
+        "transcript": "Ooh, it's kind of given a pop glimpse out of your babe, but bitch, you could still pump. Still pump.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-034",
+        "file": "stations/flash-fm/audio/dj/dj-line-034.m4a",
+        "duration": 3.27,
+        "label": "Flash FM DJ",
+        "transcript": "It's like 2 p.m. girl. Just go get that drink. We're not looking.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-035",
+        "file": "stations/flash-fm/audio/dj/dj-line-035.m4a",
+        "duration": 6.71,
+        "label": "Flash FM DJ",
+        "transcript": "This weather just makes me want our yay, yay. I don't know. Can you even talk about that? That's just what I was going to say.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-036",
+        "file": "stations/flash-fm/audio/dj/dj-line-036.m4a",
+        "duration": 4.17,
+        "label": "Flash FM DJ",
+        "transcript": "Find pleasure tonight, Vice City. You don't have to go to bed alone.",
+        "timeOfDay": "evening"
+      },
+      {
+        "id": "dj-line-037",
+        "file": "stations/flash-fm/audio/dj/dj-line-037.m4a",
+        "duration": 4.51,
+        "label": "Flash FM DJ",
+        "transcript": "There's a playfulness to storms that I just find so attractive.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-038",
+        "file": "stations/flash-fm/audio/dj/dj-line-038.m4a",
+        "duration": 2.71,
+        "label": "Flash FM DJ",
+        "transcript": "We're getting it and tonight girl.",
+        "timeOfDay": "evening"
+      },
+      {
+        "id": "dj-line-039",
+        "file": "stations/flash-fm/audio/dj/dj-line-039.m4a",
+        "duration": 3.33,
+        "label": "Flash FM DJ",
+        "transcript": "Wake up and radish each other VC",
+        "timeOfDay": "morning"
+      },
+      {
+        "id": "dj-line-040",
+        "file": "stations/flash-fm/audio/dj/dj-line-040.m4a",
+        "duration": 6.63,
+        "label": "Flash FM DJ",
+        "transcript": "Good morning, Vice City! The lights may have turned on, but the music never dies on flash of thumb.",
+        "timeOfDay": "morning"
+      },
+      {
+        "id": "dj-line-041",
+        "file": "stations/flash-fm/audio/dj/dj-line-041.m4a",
+        "duration": 5.23,
+        "label": "Flash FM DJ",
+        "transcript": "Tits up VC, put that push-up bra on. It's a beautiful day to make the worst decisions ever.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-042",
+        "file": "stations/flash-fm/audio/dj/dj-line-042.m4a",
+        "duration": 3.93,
+        "label": "Flash FM DJ",
+        "transcript": "Leave that wallet at home, girls. That goes in none of your business.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-043",
+        "file": "stations/flash-fm/audio/dj/dj-line-043.m4a",
+        "duration": 6.81,
+        "label": "Flash FM DJ",
+        "transcript": "Okay y'all, I'm gonna say no to this weather. You kidding? Ring can be so sensual. Ohh, okay, I didn't know you were a fish.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-044",
+        "file": "stations/flash-fm/audio/dj/dj-line-044.m4a",
+        "duration": 4.23,
+        "label": "Flash FM DJ",
+        "transcript": "Vice City, I want to see your titties through those wet t-shirts. Come on, rain!",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-045",
+        "file": "stations/flash-fm/audio/dj/dj-line-045.m4a",
+        "duration": 4.63,
+        "label": "Flash FM DJ",
+        "transcript": "Good morning Vice City. If you're waking up next to your hunky boyfriend must be fucking nice bitch.",
+        "timeOfDay": "morning"
+      },
+      {
+        "id": "dj-line-046",
+        "file": "stations/flash-fm/audio/dj/dj-line-046.m4a",
+        "duration": 4.47,
+        "label": "Flash FM DJ",
+        "transcript": "Work that walk of shame, babes. I want to see you working down on ocean beach today.",
+        "timeOfDay": "day"
+      },
+      {
+        "id": "dj-line-047",
+        "file": "stations/flash-fm/audio/dj/dj-line-047.m4a",
+        "duration": 2.37,
+        "label": "Flash FM DJ",
+        "transcript": "Strong is quite erratic if you think about it.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-048",
+        "file": "stations/flash-fm/audio/dj/dj-line-048.m4a",
+        "duration": 5.87,
+        "label": "Flash FM DJ",
+        "transcript": "Just a reminder that dancing in the rain is an incredible form of emotional release.",
+        "timeOfDay": "any"
+      }
+    ],
+    "songIntros": {
+      "dj-intro-addison-rae-fame-is-a-gun-01": {
+        "id": "dj-intro-addison-rae-fame-is-a-gun-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-addison-rae-fame-is-a-gun-01.m4a",
+        "duration": 6.03,
+        "label": "DJ Intro — Addison Rae",
+        "transcript": "In Vice City, anything can be a weapon, even fame. This is Addison Ray with fame as a gun.",
+        "trackId": "track-7055"
+      },
+      "dj-intro-aluna-and-jayda-g-mine-o-mine-01": {
+        "id": "dj-intro-aluna-and-jayda-g-mine-o-mine-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-aluna-and-jayda-g-mine-o-mine-01.m4a",
+        "duration": 5.97,
+        "label": "DJ Intro — Aluna & Jayda G",
+        "transcript": "This song is a master class in frequency and tension, it's a Huna and Jada J with Mino Mine.",
+        "trackId": "track-7019"
+      },
+      "dj-intro-ariana-grande-ft-zedd-break-free-01": {
+        "id": "dj-intro-ariana-grande-ft-zedd-break-free-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-ariana-grande-ft-zedd-break-free-01.m4a",
+        "duration": 6.21,
+        "label": "DJ Intro — Ariana Grande Ft. Zedd",
+        "transcript": "Babes, your heart is literally not pumping enough. Let's take a proper and change that with Break Free by our Inagrande featuring Zad.",
+        "trackId": "track-7058"
+      },
+      "dj-intro-billie-eilish-lunch-01": {
+        "id": "dj-intro-billie-eilish-lunch-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-billie-eilish-lunch-01.m4a",
+        "duration": 7.27,
+        "label": "DJ Intro — Billie Eilish",
+        "transcript": "This next song can be an anthem for queer women or cannibals. It's Billy Eilish with lunch.",
+        "trackId": "track-7059"
+      },
+      "dj-intro-brittany-howard-prove-it-to-you-01": {
+        "id": "dj-intro-brittany-howard-prove-it-to-you-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-brittany-howard-prove-it-to-you-01.m4a",
+        "duration": 4.97,
+        "label": "DJ Intro — Brittany Howard",
+        "transcript": "Brittany Howard is about to unleash her range with prove it to you.",
+        "trackId": "track-7060"
+      },
+      "dj-intro-ca7riel-and-paco-amoroso-pinkpantheress-fred-again-etienne-de-crecy-sexy-magic-01": {
+        "id": "dj-intro-ca7riel-and-paco-amoroso-pinkpantheress-fred-again-etienne-de-crecy-sexy-magic-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-ca7riel-and-paco-amoroso-pinkpantheress-fred-again-etienne-de-crecy-sexy-magic-01.m4a",
+        "duration": 8.37,
+        "label": "DJ Intro — Ca7Riel & Paco Amoroso, Pinkpantheress, Fred Again.., Etienne De Crécy",
+        "transcript": "Oh yes girl this is a flash FM exclusive, we're giving you children the Fred again produced sexy magic by Pink Panther's Catriol in Paco.",
+        "trackId": "track-7109"
+      },
+      "dj-intro-calvin-harris-ft-pharrell-williams-katy-perry-and-big-sean-feels-01": {
+        "id": "dj-intro-calvin-harris-ft-pharrell-williams-katy-perry-and-big-sean-feels-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-calvin-harris-ft-pharrell-williams-katy-perry-and-big-sean-feels-01.m4a",
+        "duration": 5.03,
+        "label": "DJ Intro — Calvin Harris Ft. Pharrell Williams, Katy Perry & Big Sean",
+        "transcript": "It's Calvin Harris, Ferrell Williams, Katy Perry and Big Sean, with feels.",
+        "trackId": "track-7098"
+      },
+      "dj-intro-camelphat-and-elderbrook-cola-01": {
+        "id": "dj-intro-camelphat-and-elderbrook-cola-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-camelphat-and-elderbrook-cola-01.m4a",
+        "duration": 6.23,
+        "label": "DJ Intro — Camelphat & Elderbrook",
+        "transcript": "You can interpret a good song in a lot of ways. Take Camel Fat and Elder Brooks Kohler, for example.",
+        "trackId": "track-7089"
+      },
+      "dj-intro-camila-cabello-sweet-like-candy-01": {
+        "id": "dj-intro-camila-cabello-sweet-like-candy-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-camila-cabello-sweet-like-candy-01.m4a",
+        "duration": 8.33,
+        "label": "DJ Intro — Camila Cabello",
+        "transcript": "You know this chick is amazing. All we really had to actually do was learn how to say her name right. It's Kamiyaka Beyo with a Flash FM exclusive sweet-like candy.",
+        "trackId": "track-7125"
+      },
+      "dj-intro-carly-rae-jepsen-run-away-with-me-01": {
+        "id": "dj-intro-carly-rae-jepsen-run-away-with-me-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-carly-rae-jepsen-run-away-with-me-01.m4a",
+        "duration": 5.01,
+        "label": "DJ Intro — Carly Rae Jepsen",
+        "transcript": "Carly Rae Jepson is here. It's time to run away with me.",
+        "trackId": "track-7002"
+      },
+      "dj-intro-chappell-roan-hot-to-go-01": {
+        "id": "dj-intro-chappell-roan-hot-to-go-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-chappell-roan-hot-to-go-01.m4a",
+        "duration": 6.97,
+        "label": "DJ Intro — Chappell Roan",
+        "transcript": "Listen up into the Midwest and every single person there is exactly like Chappell-Ron. Here she is now.",
+        "trackId": "track-7061"
+      },
+      "dj-intro-chappell-roan-hot-to-go-02": {
+        "id": "dj-intro-chappell-roan-hot-to-go-02",
+        "file": "stations/flash-fm/audio/dj/dj-intro-chappell-roan-hot-to-go-02.m4a",
+        "duration": 5.85,
+        "label": "DJ Intro — Chappell Roan",
+        "transcript": "Are you hot to go VC? Then sing with me in the fabulous chapel road!",
+        "trackId": "track-7061"
+      },
+      "dj-intro-charli-xcx-good-ones-01": {
+        "id": "dj-intro-charli-xcx-good-ones-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-charli-xcx-good-ones-01.m4a",
+        "duration": 8.21,
+        "label": "DJ Intro — Charli Xcx",
+        "transcript": "If an incredibly hot and delicious cigarette was a person, it would be our next artist. My sweet friend, this is Charlie XEX.",
+        "trackId": "track-7046"
+      },
+      "dj-intro-chloe-moriondo-oyster-01": {
+        "id": "dj-intro-chloe-moriondo-oyster-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-chloe-moriondo-oyster-01.m4a",
+        "duration": 7.17,
+        "label": "DJ Intro — Chloe Moriondo",
+        "transcript": "Oyster by Chloe Mariano is my theme song, because it's Loki giving me fish vibes. Just like me. Swimming.",
+        "trackId": "track-7047"
+      },
+      "dj-intro-ciara-ft-justin-timberlake-love-sex-magic-01": {
+        "id": "dj-intro-ciara-ft-justin-timberlake-love-sex-magic-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-ciara-ft-justin-timberlake-love-sex-magic-01.m4a",
+        "duration": 4.83,
+        "label": "DJ Intro — Ciara Ft. Justin Timberlake",
+        "transcript": "The three things that keep me booked love sex and magic by CRR, featuring Justin Timberlake.",
+        "trackId": "track-7155"
+      },
+      "dj-intro-coldplay-adventure-of-a-lifetime-01": {
+        "id": "dj-intro-coldplay-adventure-of-a-lifetime-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-coldplay-adventure-of-a-lifetime-01.m4a",
+        "duration": 7.43,
+        "label": "DJ Intro — Coldplay",
+        "transcript": "I think it's time for a little disco-infused-up-eat-pop rock! How about adventure of a lifetime? I call play.",
+        "trackId": "track-7110"
+      },
+      "dj-intro-coldplay-adventure-of-a-lifetime-02": {
+        "id": "dj-intro-coldplay-adventure-of-a-lifetime-02",
+        "file": "stations/flash-fm/audio/dj/dj-intro-coldplay-adventure-of-a-lifetime-02.m4a",
+        "duration": 7.25,
+        "label": "DJ Intro — Coldplay",
+        "transcript": "Adventure of a lifetime has a guitar if so forceful, it'll take the wheel off your car. Be careful, it's co-play.",
+        "trackId": "track-7110"
+      },
+      "dj-intro-daft-punk-around-the-world-01": {
+        "id": "dj-intro-daft-punk-around-the-world-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-daft-punk-around-the-world-01.m4a",
+        "duration": 7.03,
+        "label": "DJ Intro — Daft Punk",
+        "transcript": "The first time I heard this track I knew it would be a classic. It's around the world with Daft Punk.",
+        "trackId": "track-7067"
+      },
+      "dj-intro-daft-punk-around-the-world-02": {
+        "id": "dj-intro-daft-punk-around-the-world-02",
+        "file": "stations/flash-fm/audio/dj/dj-intro-daft-punk-around-the-world-02.m4a",
+        "duration": 5.33,
+        "label": "DJ Intro — Daft Punk",
+        "transcript": "If you don't know these two icons, please let me fix that. Here's Daft Punk.",
+        "trackId": "track-7067"
+      },
+      "dj-intro-disclosure-jaded-01": {
+        "id": "dj-intro-disclosure-jaded-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-disclosure-jaded-01.m4a",
+        "duration": 4.43,
+        "label": "DJ Intro — Disclosure",
+        "transcript": "Disclosures jaded, attacks your whole body. In the best way. Here we go.",
+        "trackId": "track-7127"
+      },
+      "dj-intro-doechii-and-sza-persuasive-01": {
+        "id": "dj-intro-doechii-and-sza-persuasive-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-doechii-and-sza-persuasive-01.m4a",
+        "duration": 5.33,
+        "label": "DJ Intro — Doechii & Sza",
+        "transcript": "These two bodies are everything there is. It's doji and says that with persuasive.",
+        "trackId": "track-7069"
+      },
+      "dj-intro-drake-ft-majid-jordan-hold-on-we-re-going-home-01": {
+        "id": "dj-intro-drake-ft-majid-jordan-hold-on-we-re-going-home-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-drake-ft-majid-jordan-hold-on-we-re-going-home-01.m4a",
+        "duration": 5.57,
+        "label": "DJ Intro — Drake Ft. Majid Jordan",
+        "transcript": "Okay, this song is really hot so don't break up till it's over. It's Drake. With hold on, we're going home.",
+        "trackId": "track-7025"
+      },
+      "dj-intro-dua-lipa-go-easy-01": {
+        "id": "dj-intro-dua-lipa-go-easy-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-dua-lipa-go-easy-01.m4a",
+        "duration": 6.07,
+        "label": "DJ Intro — Dua Lipa",
+        "transcript": "Ooh, okay, babe. We got something nice. It's a flash-off MX-clusive. This is Dually but with go easy.",
+        "trackId": "track-7118"
+      },
+      "dj-intro-dua-lipa-houdini-01": {
+        "id": "dj-intro-dua-lipa-houdini-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-dua-lipa-houdini-01.m4a",
+        "duration": 5.71,
+        "label": "DJ Intro — Dua Lipa",
+        "transcript": "The next song escapes all description. It's the amazing Jua Lipa with Houdini.",
+        "trackId": "track-7119"
+      },
+      "dj-intro-echosmith-cool-kids-01": {
+        "id": "dj-intro-echosmith-cool-kids-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-echosmith-cool-kids-01.m4a",
+        "duration": 3.25,
+        "label": "DJ Intro — Echosmith",
+        "transcript": "Hello, cool kids of Vice City, it's time for Echo Smith.",
+        "trackId": "track-7143"
+      },
+      "dj-intro-ella-langley-be-her-01": {
+        "id": "dj-intro-ella-langley-be-her-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-ella-langley-be-her-01.m4a",
+        "duration": 5.31,
+        "label": "DJ Intro — Ella Langley",
+        "transcript": "This is Ella Langley with the wonderful pop country crossover. This is Be Her.",
+        "trackId": "track-7140"
+      },
+      "dj-intro-foster-the-people-pumped-up-kicks-01": {
+        "id": "dj-intro-foster-the-people-pumped-up-kicks-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-foster-the-people-pumped-up-kicks-01.m4a",
+        "duration": 3.03,
+        "label": "DJ Intro — Foster The People",
+        "transcript": "Next is faster the people with pumped up kicks.",
+        "trackId": "track-7006"
+      },
+      "dj-intro-frank-ocean-lost-01": {
+        "id": "dj-intro-frank-ocean-lost-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-frank-ocean-lost-01.m4a",
+        "duration": 5.31,
+        "label": "DJ Intro — Frank Ocean",
+        "transcript": "We all want more freight coaching, okay? All of us do. So this is Flash FM, given it to you. This is lost.",
+        "trackId": "track-7027"
+      },
+      "dj-intro-garbage-only-happy-when-it-rains-01": {
+        "id": "dj-intro-garbage-only-happy-when-it-rains-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-garbage-only-happy-when-it-rains-01.m4a",
+        "duration": 6.23,
+        "label": "DJ Intro — Garbage",
+        "transcript": "I love the Pacific garbage patch. So, let's learn from it. Here's one of garbage's songs, only happy when it rains.",
+        "trackId": "track-7101"
+      },
+      "dj-intro-george-michael-fastlove-pt-1-01": {
+        "id": "dj-intro-george-michael-fastlove-pt-1-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-george-michael-fastlove-pt-1-01.m4a",
+        "duration": 7.43,
+        "label": "DJ Intro — George Michael",
+        "transcript": "Horniness is a life force and no one understood that better than George Michael the genius. This is Fast Love.",
+        "trackId": "track-7153"
+      },
+      "dj-intro-goldfrapp-strict-machine-01": {
+        "id": "dj-intro-goldfrapp-strict-machine-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-goldfrapp-strict-machine-01.m4a",
+        "duration": 4.03,
+        "label": "DJ Intro — Goldfrapp",
+        "transcript": "The next song came out the year I was born. It's Goldfrap, with Strict Machine.",
+        "trackId": "track-7007"
+      },
+      "dj-intro-gorillaz-ft-shaun-ryder-and-roses-gabor-dare-01": {
+        "id": "dj-intro-gorillaz-ft-shaun-ryder-and-roses-gabor-dare-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-gorillaz-ft-shaun-ryder-and-roses-gabor-dare-01.m4a",
+        "duration": 6.61,
+        "label": "DJ Intro — Gorillaz Ft. Shaun Ryder & Roses Gabor",
+        "transcript": "This is the hottest song ever released by cartoons, okay? Hot tag, but I do it. Just stare at me too.",
+        "trackId": "track-7008"
+      },
+      "dj-intro-gwen-stefani-what-you-waiting-for-01": {
+        "id": "dj-intro-gwen-stefani-what-you-waiting-for-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-gwen-stefani-what-you-waiting-for-01.m4a",
+        "duration": 3.91,
+        "label": "DJ Intro — Gwen Stefani",
+        "transcript": "Okay, flash of thumb, once the fun is here with what you're waiting for.",
+        "trackId": "track-7009"
+      },
+      "dj-intro-gwen-stefani-ft-eve-rich-girl-01": {
+        "id": "dj-intro-gwen-stefani-ft-eve-rich-girl-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-gwen-stefani-ft-eve-rich-girl-01.m4a",
+        "duration": 5.41,
+        "label": "DJ Intro — Gwen Stefani Ft. Eve",
+        "transcript": "If you're rocking us to Santa Nova purse, this next one is for you. It's Gwen Stefani with Rich Girl.",
+        "trackId": "track-7072"
+      },
+      "dj-intro-jennie-power-trip-01": {
+        "id": "dj-intro-jennie-power-trip-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-jennie-power-trip-01.m4a",
+        "duration": 4.49,
+        "label": "DJ Intro — Jennie",
+        "transcript": "Geni-made power trip sold stinker by Shona Tits and pop in our proceeds.",
+        "trackId": "track-7043"
+      },
+      "dj-intro-jennifer-paige-crush-01": {
+        "id": "dj-intro-jennifer-paige-crush-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-jennifer-paige-crush-01.m4a",
+        "duration": 6.75,
+        "label": "DJ Intro — Jennifer Paige",
+        "transcript": "Next up is one of the best pop songs of the 90s by Jennifer Page. That's right, it's Crash.",
+        "trackId": "track-7144"
+      },
+      "dj-intro-jessie-murph-and-jelly-roll-wild-ones-01": {
+        "id": "dj-intro-jessie-murph-and-jelly-roll-wild-ones-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-jessie-murph-and-jelly-roll-wild-ones-01.m4a",
+        "duration": 5.67,
+        "label": "DJ Intro — Jessie Murph & Jelly Roll",
+        "transcript": "I like the wild ones, they turn me on. Apparently Jesse Murphy, Jelly Roll, feel the same way.",
+        "trackId": "track-7157"
+      },
+      "dj-intro-jisoo-earthquake-01": {
+        "id": "dj-intro-jisoo-earthquake-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-jisoo-earthquake-01.m4a",
+        "duration": 5.11,
+        "label": "DJ Intro — Jisoo",
+        "transcript": "This one should go up all the clothes when it came out. It's G-su with earthquake.",
+        "trackId": "track-7073"
+      },
+      "dj-intro-justice-dvno-01": {
+        "id": "dj-intro-justice-dvno-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-justice-dvno-01.m4a",
+        "duration": 6.37,
+        "label": "DJ Intro — Justice",
+        "transcript": "TVNO by Justice makes you feel like you're in a sweaty rave. It has everything. Let's dance.",
+        "trackId": "track-7156"
+      },
+      "dj-intro-justice-ft-djo-the-night-s-coming-01": {
+        "id": "dj-intro-justice-ft-djo-the-night-s-coming-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-justice-ft-djo-the-night-s-coming-01.m4a",
+        "duration": 5.89,
+        "label": "DJ Intro — Justice Ft. Djo",
+        "transcript": "And it's coming by city, release yourself. Start moving. Now, Justice and Joe will take it from here.",
+        "trackId": "track-7161"
+      },
+      "dj-intro-justin-bieber-and-bloodpop-friends-01": {
+        "id": "dj-intro-justin-bieber-and-bloodpop-friends-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-justin-bieber-and-bloodpop-friends-01.m4a",
+        "duration": 4.87,
+        "label": "DJ Intro — Justin Bieber & Bloodpop®",
+        "transcript": "Next we have the pop prints Justin Bieber with friends.",
+        "trackId": "track-7010"
+      },
+      "dj-intro-kele-tenderoni-01": {
+        "id": "dj-intro-kele-tenderoni-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-kele-tenderoni-01.m4a",
+        "duration": 4.81,
+        "label": "DJ Intro — Kele",
+        "transcript": "Tenderoni by Kelly is observed in the best way. Have a listen.",
+        "trackId": "track-7102"
+      },
+      "dj-intro-kelly-rowland-ft-lil-wayne-motivation-01": {
+        "id": "dj-intro-kelly-rowland-ft-lil-wayne-motivation-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-kelly-rowland-ft-lil-wayne-motivation-01.m4a",
+        "duration": 6.85,
+        "label": "DJ Intro — Kelly Rowland Ft. Lil Wayne",
+        "transcript": "Who would have guessed this combo would work so well? It's Kelly Roland and Lil Wayne with motivation.",
+        "trackId": "track-7029"
+      },
+      "dj-intro-kenya-grace-mr-cool-01": {
+        "id": "dj-intro-kenya-grace-mr-cool-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-kenya-grace-mr-cool-01.m4a",
+        "duration": 5.43,
+        "label": "DJ Intro — Kenya Grace",
+        "transcript": "This is Kenya Grace with one of the coolest bass lines I've ever heard. This is Mr Cool.",
+        "trackId": "track-7075"
+      },
+      "dj-intro-kylie-minogue-spinning-around-01": {
+        "id": "dj-intro-kylie-minogue-spinning-around-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-kylie-minogue-spinning-around-01.m4a",
+        "duration": 5.27,
+        "label": "DJ Intro — Kylie Minogue",
+        "transcript": "Listen up gays, it's your time. Spin it around by Kalimino classic staple. You need it.",
+        "trackId": "track-7129"
+      },
+      "dj-intro-la-roux-bulletproof-01": {
+        "id": "dj-intro-la-roux-bulletproof-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-la-roux-bulletproof-01.m4a",
+        "duration": 6.19,
+        "label": "DJ Intro — La Roux",
+        "transcript": "If you haven't been blocked out, ruining karaoke for everyone else with this one, you haven't fucking lived. It's LaRou with Bulletproof.",
+        "trackId": "track-7124"
+      },
+      "dj-intro-lana-del-rey-crazy-for-you-01": {
+        "id": "dj-intro-lana-del-rey-crazy-for-you-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-lana-del-rey-crazy-for-you-01.m4a",
+        "duration": 7.73,
+        "label": "DJ Intro — Lana Del Rey",
+        "transcript": "No, can we honestly be this good? I guess so. This is a Flash FM exclusive by Lana Zawre. Here's Crazy for You.",
+        "trackId": "track-7130"
+      },
+      "dj-intro-lorde-green-light-01": {
+        "id": "dj-intro-lorde-green-light-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-lorde-green-light-01.m4a",
+        "duration": 3.73,
+        "label": "DJ Intro — Lorde",
+        "transcript": "Greenlight feels like the soundtrack to everyone's movie. You'll see what I mean.",
+        "trackId": "track-7147"
+      },
+      "dj-intro-madonna-ft-nicki-minaj-and-m-i-a-give-me-all-your-luvin-01": {
+        "id": "dj-intro-madonna-ft-nicki-minaj-and-m-i-a-give-me-all-your-luvin-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-madonna-ft-nicki-minaj-and-m-i-a-give-me-all-your-luvin-01.m4a",
+        "duration": 1.99,
+        "label": "DJ Intro — Madonna Ft. Nicki Minaj & M.I.A.",
+        "transcript": "This is Give Me All Your Love In.",
+        "trackId": "track-7031"
+      },
+      "dj-intro-major-lazer-and-dj-snake-ft-m-lean-on-01": {
+        "id": "dj-intro-major-lazer-and-dj-snake-ft-m-lean-on-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-major-lazer-and-dj-snake-ft-m-lean-on-01.m4a",
+        "duration": 6.61,
+        "label": "DJ Intro — Major Lazer & Dj Snake Ft. Mø",
+        "transcript": "Lean on, make your body move every time, no exceptions, it's Major Laser on Flash FM.",
+        "trackId": "track-7112"
+      },
+      "dj-intro-mandy-moore-candy-01": {
+        "id": "dj-intro-mandy-moore-candy-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-mandy-moore-candy-01.m4a",
+        "duration": 7.91,
+        "label": "DJ Intro — Mandy Moore",
+        "transcript": "Mandy Morse Candy puts you right in the middle of your favorite early 2000s rom-com with Candy. Ready? Action!",
+        "trackId": "track-7104"
+      },
+      "dj-intro-mgmt-electric-feel-01": {
+        "id": "dj-intro-mgmt-electric-feel-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-mgmt-electric-feel-01.m4a",
+        "duration": 4.73,
+        "label": "DJ Intro — Mgmt",
+        "transcript": "Surrender to the groove with electric feel by MGMT.",
+        "trackId": "track-7105"
+      },
+      "dj-intro-morgan-wallen-last-thing-you-need-01": {
+        "id": "dj-intro-morgan-wallen-last-thing-you-need-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-morgan-wallen-last-thing-you-need-01.m4a",
+        "duration": 8.47,
+        "label": "DJ Intro — Morgan Wallen",
+        "transcript": "Okay Morgan, I guess this means God's country is Leonida. Morgan Wallen with a flash of hem exclusive. Last thing you need.",
+        "trackId": "track-7131"
+      },
+      "dj-intro-ol-dirty-bastard-ft-kelis-got-your-money-01": {
+        "id": "dj-intro-ol-dirty-bastard-ft-kelis-got-your-money-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-ol-dirty-bastard-ft-kelis-got-your-money-01.m4a",
+        "duration": 5.25,
+        "label": "DJ Intro — Ol' Dirty Bastard Ft. Kelis",
+        "transcript": "I'm sure many of y'all can relate to this next one. It's got your money by old dirty bastard and colleagues.",
+        "trackId": "track-5063"
+      },
+      "dj-intro-olivia-rodrigo-good-4-u-01": {
+        "id": "dj-intro-olivia-rodrigo-good-4-u-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-olivia-rodrigo-good-4-u-01.m4a",
+        "duration": 5.41,
+        "label": "DJ Intro — Olivia Rodrigo",
+        "transcript": "It's the modern queen of teenage angst. This is Olivia Rodrigo with Good for You.",
+        "trackId": "track-7013"
+      },
+      "dj-intro-phoenix-1901-01": {
+        "id": "dj-intro-phoenix-1901-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-phoenix-1901-01.m4a",
+        "duration": 4.17,
+        "label": "DJ Intro — Phoenix",
+        "transcript": "Okay, let's take it back to the 18th century. Here's 1901 by Phoenix.",
+        "trackId": "track-7091"
+      },
+      "dj-intro-prospa-and-halsey-so-hot-01": {
+        "id": "dj-intro-prospa-and-halsey-so-hot-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-prospa-and-halsey-so-hot-01.m4a",
+        "duration": 5.43,
+        "label": "DJ Intro — Prospa & Halsey",
+        "transcript": "So hot makes us hot, which is exactly what you'd expect from Prosper and Halsey.",
+        "trackId": "track-7158"
+      },
+      "dj-intro-rina-sawayama-trdwfe-01": {
+        "id": "dj-intro-rina-sawayama-trdwfe-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-rina-sawayama-trdwfe-01.m4a",
+        "duration": 6.73,
+        "label": "DJ Intro — Rina Sawayama",
+        "transcript": "I have begun turning my own butter for this flash of MX exclusive, Tread wife by Rina Savayama.",
+        "trackId": "track-7134"
+      },
+      "dj-intro-robyn-show-me-love-01": {
+        "id": "dj-intro-robyn-show-me-love-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-robyn-show-me-love-01.m4a",
+        "duration": 3.31,
+        "label": "DJ Intro — Robyn",
+        "transcript": "Show me love by a very young Robin.",
+        "trackId": "track-7014"
+      },
+      "dj-intro-robyn-ca7riel-and-paco-amoroso-blow-my-mind-ca7riel-and-paco-amoroso-version-01": {
+        "id": "dj-intro-robyn-ca7riel-and-paco-amoroso-blow-my-mind-ca7riel-and-paco-amoroso-version-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-robyn-ca7riel-and-paco-amoroso-blow-my-mind-ca7riel-and-paco-amoroso-version-01.m4a",
+        "duration": 5.89,
+        "label": "DJ Intro — Robyn, Ca7Riel & Paco Amoroso",
+        "transcript": "When Katriel and Pukko Omaroso joined Robin, I'll blow my mind. I'm sorry, but that shit made this whole song go into overdrive.",
+        "trackId": "track-7141"
+      },
+      "dj-intro-rose-gray-all-again-01": {
+        "id": "dj-intro-rose-gray-all-again-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-rose-gray-all-again-01.m4a",
+        "duration": 4.97,
+        "label": "DJ Intro — Rose Gray",
+        "transcript": "This is just such a beautiful pop song. Here's Rose Grey with all again.",
+        "trackId": "track-7135"
+      },
+      "dj-intro-santigold-disparate-youth-01": {
+        "id": "dj-intro-santigold-disparate-youth-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-santigold-disparate-youth-01.m4a",
+        "duration": 4.41,
+        "label": "DJ Intro — Santigold",
+        "transcript": "Okay, stop what you're doing. Go to the club and play Jasper Youth by Santa Gold.",
+        "trackId": "track-7122"
+      },
+      "dj-intro-sia-cheap-thrills-01": {
+        "id": "dj-intro-sia-cheap-thrills-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-sia-cheap-thrills-01.m4a",
+        "duration": 3.01,
+        "label": "DJ Intro — Sia",
+        "transcript": "Here babe, you need some cia. Here's cheap serals.",
+        "trackId": "track-7123"
+      },
+      "dj-intro-tate-mcrae-sports-car-01": {
+        "id": "dj-intro-tate-mcrae-sports-car-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-tate-mcrae-sports-car-01.m4a",
+        "duration": 3.43,
+        "label": "DJ Intro — Tate Mcrae",
+        "transcript": "Listen up, gays! Take my crazy taking you for a ride with sportscar!",
+        "trackId": "track-7016"
+      },
+      "dj-intro-texas-inner-smile-01": {
+        "id": "dj-intro-texas-inner-smile-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-texas-inner-smile-01.m4a",
+        "duration": 5.19,
+        "label": "DJ Intro — Texas",
+        "transcript": "Lean back, put your arm out the window. It's time for Inner Smile by Texas.",
+        "trackId": "track-7116"
+      },
+      "dj-intro-the-black-keys-no-rain-no-flowers-01": {
+        "id": "dj-intro-the-black-keys-no-rain-no-flowers-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-the-black-keys-no-rain-no-flowers-01.m4a",
+        "duration": 4.67,
+        "label": "DJ Intro — The Black Keys",
+        "transcript": "Alright y'all, we're gonna take it easy with the black keys with no rain, no flowers.",
+        "trackId": "track-7083"
+      },
+      "dj-intro-the-ting-tings-that-s-not-my-name-01": {
+        "id": "dj-intro-the-ting-tings-that-s-not-my-name-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-the-ting-tings-that-s-not-my-name-01.m4a",
+        "duration": 8.13,
+        "label": "DJ Intro — The Ting Tings",
+        "transcript": "Unique, infectious, fun, everyone knows that's not my ex-boyfriend. And everyone also knows this next track. That's not my name by the ting ting tings.",
+        "trackId": "track-7151"
+      },
+      "dj-intro-the-weeknd-wanderlust-01": {
+        "id": "dj-intro-the-weeknd-wanderlust-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-the-weeknd-wanderlust-01.m4a",
+        "duration": 4.43,
+        "label": "DJ Intro — The Weeknd",
+        "transcript": "Wonderlust, what does it mean? Well, here's the weekend to tell us.",
+        "trackId": "track-7085"
+      },
+      "dj-intro-tove-lo-and-sg-lewis-heat-01": {
+        "id": "dj-intro-tove-lo-and-sg-lewis-heat-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-tove-lo-and-sg-lewis-heat-01.m4a",
+        "duration": 5.97,
+        "label": "DJ Intro — Tove Lo & Sg Lewis",
+        "transcript": "If you're not dancing you're simply not ready for this next song. It's heat by Tovlo and SG Lewis.",
+        "trackId": "track-7054"
+      },
+      "dj-intro-tove-lo-blood-in-your-eyes-01": {
+        "id": "dj-intro-tove-lo-blood-in-your-eyes-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-tove-lo-blood-in-your-eyes-01.m4a",
+        "duration": 11.63,
+        "label": "DJ Intro — Tove Lo",
+        "transcript": "Blood in your eyes as a concept is familiar to many people in Leonida, but did you know blood in your eyes is also sung by Tovalo? Exclusively here on Flash of Fame.",
+        "trackId": "track-7117"
+      },
+      "dj-intro-tsha-ft-rose-gray-girls-01": {
+        "id": "dj-intro-tsha-ft-rose-gray-girls-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-tsha-ft-rose-gray-girls-01.m4a",
+        "duration": 6.23,
+        "label": "DJ Intro — Tsha Ft. Rose Gray",
+        "transcript": "Oh, you thought we were done? No, babe, we got even more electropop. This is Tisha with Girls.",
+        "trackId": "track-7086"
+      },
+      "dj-intro-u2-lemon-01": {
+        "id": "dj-intro-u2-lemon-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-u2-lemon-01.m4a",
+        "duration": 4.03,
+        "label": "DJ Intro — U2",
+        "transcript": "Hello you two, let's get into the groove with lemon.",
+        "trackId": "track-7136"
+      },
+      "dj-intro-usher-ft-pitbull-dj-got-us-fallin-in-love-01": {
+        "id": "dj-intro-usher-ft-pitbull-dj-got-us-fallin-in-love-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-usher-ft-pitbull-dj-got-us-fallin-in-love-01.m4a",
+        "duration": 7.95,
+        "label": "DJ Intro — Usher Ft. Pitbull",
+        "transcript": "Music from the 2010s was so joyous. DJ got his following in love by Usher and Pit Bull is a perfect example.",
+        "trackId": "track-7145"
+      },
+      "dj-intro-x-press-2-ft-david-byrne-lazy-01": {
+        "id": "dj-intro-x-press-2-ft-david-byrne-lazy-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-x-press-2-ft-david-byrne-lazy-01.m4a",
+        "duration": 5.63,
+        "label": "DJ Intro — X-Press 2 Ft. David Byrne",
+        "transcript": "Next we have Lazy by Express 2, featuring my good friend, David Byrne.",
+        "trackId": "track-7018"
+      },
+      "dj-intro-zara-larsson-and-pinkpantheress-midnight-sun-girls-trip-01": {
+        "id": "dj-intro-zara-larsson-and-pinkpantheress-midnight-sun-girls-trip-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-zara-larsson-and-pinkpantheress-midnight-sun-girls-trip-01.m4a",
+        "duration": 7.25,
+        "label": "DJ Intro — Zara Larsson & Pinkpantheress",
+        "transcript": "Midnight Sun just blasts off, doesn't it? It's Zara Larson, my favorite girly and pink pantherus.",
+        "trackId": "track-7149"
+      },
+      "dj-intro-zara-larsson-fast-emotion-01": {
+        "id": "dj-intro-zara-larsson-fast-emotion-01",
+        "file": "stations/flash-fm/audio/dj/dj-intro-zara-larsson-fast-emotion-01.m4a",
+        "duration": 7.65,
+        "label": "DJ Intro — Zara Larsson",
+        "transcript": "Nothing puts you into overdrive like Sasha fem. Maybe's our Larson, or Popper, but that's why she made a exclusive track, fast emotion.",
+        "trackId": "track-7137"
+      },
+      "dj-intro-zara-larsson-fast-emotion-02": {
+        "id": "dj-intro-zara-larsson-fast-emotion-02",
+        "file": "stations/flash-fm/audio/dj/dj-intro-zara-larsson-fast-emotion-02.m4a",
+        "duration": 4.87,
+        "label": "DJ Intro — Zara Larsson",
+        "transcript": "God, I love Zara so much. That girl popped out the creature with bops on the brain. Here we go.",
+        "trackId": "track-7137"
+      }
+    },
+    "songOutros": {
+      "dj-outro-addison-rae-fame-is-a-gun-01": {
+        "id": "dj-outro-addison-rae-fame-is-a-gun-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-addison-rae-fame-is-a-gun-01.m4a",
+        "duration": 3.63,
+        "label": "DJ Outro — Addison Rae",
+        "transcript": "Mm-mm, gosh, huh? Yeah, that was famous again by Addison Ray.",
+        "trackId": "track-7055"
+      },
+      "dj-outro-aluna-and-jayda-g-mine-o-mine-01": {
+        "id": "dj-outro-aluna-and-jayda-g-mine-o-mine-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-aluna-and-jayda-g-mine-o-mine-01.m4a",
+        "duration": 5.19,
+        "label": "DJ Outro — Aluna & Jayda G",
+        "transcript": "No, because why was that a spiritual experience y'all? Mine, all mine. You blew my mind, girl.",
+        "trackId": "track-7019"
+      },
+      "dj-outro-ariana-grande-ft-zedd-break-free-01": {
+        "id": "dj-outro-ariana-grande-ft-zedd-break-free-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-ariana-grande-ft-zedd-break-free-01.m4a",
+        "duration": 5.27,
+        "label": "DJ Outro — Ariana Grande Ft. Zedd",
+        "transcript": "We all just got granted so frickin' hard. That was our inner grande, was that on Breakfree?",
+        "trackId": "track-7058"
+      },
+      "dj-outro-billie-eilish-lunch-01": {
+        "id": "dj-outro-billie-eilish-lunch-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-billie-eilish-lunch-01.m4a",
+        "duration": 3.97,
+        "label": "DJ Outro — Billie Eilish",
+        "transcript": "That was lunch. Billy, I get it, girl. I wish I was a lesbian too.",
+        "trackId": "track-7059"
+      },
+      "dj-outro-brittany-howard-prove-it-to-you-01": {
+        "id": "dj-outro-brittany-howard-prove-it-to-you-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-brittany-howard-prove-it-to-you-01.m4a",
+        "duration": 6.41,
+        "label": "DJ Outro — Brittany Howard",
+        "transcript": "It's a chaotic yet cohesive blend of rock, soul and sin. That was Brittany Howard with Prove to You.",
+        "trackId": "track-7060"
+      },
+      "dj-outro-ca7riel-and-paco-amoroso-pinkpantheress-fred-again-etienne-de-crecy-sexy-magic-01": {
+        "id": "dj-outro-ca7riel-and-paco-amoroso-pinkpantheress-fred-again-etienne-de-crecy-sexy-magic-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-ca7riel-and-paco-amoroso-pinkpantheress-fred-again-etienne-de-crecy-sexy-magic-01.m4a",
+        "duration": 10.31,
+        "label": "DJ Outro — Ca7Riel & Paco Amoroso, Pinkpantheress, Fred Again.., Etienne De Crécy",
+        "transcript": "You're welcome, Darlings. That was a flash of MX-clusive. Pink panthers, Kachea Limpakama Rosso with 60 magic produced by Fred again.",
+        "trackId": "track-7109"
+      },
+      "dj-outro-calvin-harris-ft-pharrell-williams-katy-perry-and-big-sean-feels-01": {
+        "id": "dj-outro-calvin-harris-ft-pharrell-williams-katy-perry-and-big-sean-feels-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-calvin-harris-ft-pharrell-williams-katy-perry-and-big-sean-feels-01.m4a",
+        "duration": 6.07,
+        "label": "DJ Outro — Calvin Harris Ft. Pharrell Williams, Katy Perry & Big Sean",
+        "transcript": "Okay, I know this is weird, but don't you think that'd be a good song to do a perineum sending to? Beos, by Calvin Harris.",
+        "trackId": "track-7098"
+      },
+      "dj-outro-camelphat-and-elderbrook-cola-01": {
+        "id": "dj-outro-camelphat-and-elderbrook-cola-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-camelphat-and-elderbrook-cola-01.m4a",
+        "duration": 5.13,
+        "label": "DJ Outro — Camelphat & Elderbrook",
+        "transcript": "We gotta keep an eye out for these two. They just gave us koala and that shit hit y'all period!",
+        "trackId": "track-7089"
+      },
+      "dj-outro-camila-cabello-sweet-like-candy-01": {
+        "id": "dj-outro-camila-cabello-sweet-like-candy-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-camila-cabello-sweet-like-candy-01.m4a",
+        "duration": 6.57,
+        "label": "DJ Outro — Camila Cabello",
+        "transcript": "Ah, we're too good to you. That was Flash of Fem exclusive, Kamia Cabello with Sweet Like Candy.",
+        "trackId": "track-7125"
+      },
+      "dj-outro-carly-rae-jepsen-run-away-with-me-01": {
+        "id": "dj-outro-carly-rae-jepsen-run-away-with-me-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-carly-rae-jepsen-run-away-with-me-01.m4a",
+        "duration": 7.25,
+        "label": "DJ Outro — Carly Rae Jepsen",
+        "transcript": "Yes, run away with me and Alex and Carly Rae. We'll live happily ever after in Pope this.",
+        "trackId": "track-7002"
+      },
+      "dj-outro-chappell-roan-hot-to-go-01": {
+        "id": "dj-outro-chappell-roan-hot-to-go-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-chappell-roan-hot-to-go-01.m4a",
+        "duration": 3.91,
+        "label": "DJ Outro — Chappell Roan",
+        "transcript": "Okay, the Princess of Princess is there. Chopper Rome bitches?",
+        "trackId": "track-7061"
+      },
+      "dj-outro-chappell-roan-hot-to-go-02": {
+        "id": "dj-outro-chappell-roan-hot-to-go-02",
+        "file": "stations/flash-fm/audio/dj/dj-outro-chappell-roan-hot-to-go-02.m4a",
+        "duration": 3.81,
+        "label": "DJ Outro — Chappell Roan",
+        "transcript": "Like everyone on Ocean Beach, Chopperone is hot, too. Go!",
+        "trackId": "track-7061"
+      },
+      "dj-outro-charli-xcx-good-ones-01": {
+        "id": "dj-outro-charli-xcx-good-ones-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-charli-xcx-good-ones-01.m4a",
+        "duration": 4.57,
+        "label": "DJ Outro — Charli Xcx",
+        "transcript": "Whatever Charli XEX does, she's my medicine. That is my fucking doctor y'all.",
+        "trackId": "track-7046"
+      },
+      "dj-outro-chloe-moriondo-oyster-01": {
+        "id": "dj-outro-chloe-moriondo-oyster-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-chloe-moriondo-oyster-01.m4a",
+        "duration": 5.37,
+        "label": "DJ Outro — Chloe Moriondo",
+        "transcript": "Okay, that was Oyster by Chloe Mariano. I love the lyrics and I love the words produced.",
+        "trackId": "track-7047"
+      },
+      "dj-outro-ciara-ft-justin-timberlake-love-sex-magic-01": {
+        "id": "dj-outro-ciara-ft-justin-timberlake-love-sex-magic-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-ciara-ft-justin-timberlake-love-sex-magic-01.m4a",
+        "duration": 6.21,
+        "label": "DJ Outro — Ciara Ft. Justin Timberlake",
+        "transcript": "That was love sex magic and I agree with Sarah and JT without her three was the point.",
+        "trackId": "track-7155"
+      },
+      "dj-outro-coldplay-adventure-of-a-lifetime-01": {
+        "id": "dj-outro-coldplay-adventure-of-a-lifetime-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-coldplay-adventure-of-a-lifetime-01.m4a",
+        "duration": 5.07,
+        "label": "DJ Outro — Coldplay",
+        "transcript": "Yep, that hit the spot that was Coldplay with Adventure of a Lifetime.",
+        "trackId": "track-7110"
+      },
+      "dj-outro-coldplay-adventure-of-a-lifetime-02": {
+        "id": "dj-outro-coldplay-adventure-of-a-lifetime-02",
+        "file": "stations/flash-fm/audio/dj/dj-outro-coldplay-adventure-of-a-lifetime-02.m4a",
+        "duration": 5.39,
+        "label": "DJ Outro — Coldplay",
+        "transcript": "Welcome back honey we just went on an adventure of a lifetime with co-play.",
+        "trackId": "track-7110"
+      },
+      "dj-outro-daft-punk-around-the-world-01": {
+        "id": "dj-outro-daft-punk-around-the-world-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-daft-punk-around-the-world-01.m4a",
+        "duration": 4.25,
+        "label": "DJ Outro — Daft Punk",
+        "transcript": "Oh, welcome back! You just went around the world with Daft Punk.",
+        "trackId": "track-7067"
+      },
+      "dj-outro-daft-punk-around-the-world-02": {
+        "id": "dj-outro-daft-punk-around-the-world-02",
+        "file": "stations/flash-fm/audio/dj/dj-outro-daft-punk-around-the-world-02.m4a",
+        "duration": 5.63,
+        "label": "DJ Outro — Daft Punk",
+        "transcript": "Wow, Daft Punk introduced us to so many beautiful, inspiring things.",
+        "trackId": "track-7067"
+      },
+      "dj-outro-disclosure-jaded-01": {
+        "id": "dj-outro-disclosure-jaded-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-disclosure-jaded-01.m4a",
+        "duration": 3.91,
+        "label": "DJ Outro — Disclosure",
+        "transcript": "We're all a little jaded babe. That was our fall asleep pool disclosure.",
+        "trackId": "track-7127"
+      },
+      "dj-outro-doechii-and-sza-persuasive-01": {
+        "id": "dj-outro-doechii-and-sza-persuasive-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-doechii-and-sza-persuasive-01.m4a",
+        "duration": 5.27,
+        "label": "DJ Outro — Doechii & Sza",
+        "transcript": "Now that is chemistry. Dochi and Sizzo with Persfasive.",
+        "trackId": "track-7069"
+      },
+      "dj-outro-drake-ft-majid-jordan-hold-on-we-re-going-home-01": {
+        "id": "dj-outro-drake-ft-majid-jordan-hold-on-we-re-going-home-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-drake-ft-majid-jordan-hold-on-we-re-going-home-01.m4a",
+        "duration": 4.33,
+        "label": "DJ Outro — Drake Ft. Majid Jordan",
+        "transcript": "Drake there with something out of his ordinary. This was hold on, we're going home.",
+        "trackId": "track-7025"
+      },
+      "dj-outro-dua-lipa-go-easy-01": {
+        "id": "dj-outro-dua-lipa-go-easy-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-dua-lipa-go-easy-01.m4a",
+        "duration": 5.01,
+        "label": "DJ Outro — Dua Lipa",
+        "transcript": "How cool is due off a given-as-that-flash-exclusive? Go easy!",
+        "trackId": "track-7118"
+      },
+      "dj-outro-dua-lipa-houdini-01": {
+        "id": "dj-outro-dua-lipa-houdini-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-dua-lipa-houdini-01.m4a",
+        "duration": 3.41,
+        "label": "DJ Outro — Dua Lipa",
+        "transcript": "I love pumping to Houdini, do us always helping the girls out.",
+        "trackId": "track-7119"
+      },
+      "dj-outro-echosmith-cool-kids-01": {
+        "id": "dj-outro-echosmith-cool-kids-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-echosmith-cool-kids-01.m4a",
+        "duration": 4.65,
+        "label": "DJ Outro — Echosmith",
+        "transcript": "Honest and catchy, that's the way all good pop songs should be. That was Cool Kids by Echo Smith.",
+        "trackId": "track-7143"
+      },
+      "dj-outro-ella-langley-be-her-01": {
+        "id": "dj-outro-ella-langley-be-her-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-ella-langley-be-her-01.m4a",
+        "duration": 3.99,
+        "label": "DJ Outro — Ella Langley",
+        "transcript": "Be heard just pulses with femininity, I love it.",
+        "trackId": "track-7140"
+      },
+      "dj-outro-foster-the-people-pumped-up-kicks-01": {
+        "id": "dj-outro-foster-the-people-pumped-up-kicks-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-foster-the-people-pumped-up-kicks-01.m4a",
+        "duration": 5.67,
+        "label": "DJ Outro — Foster The People",
+        "transcript": "In V-C we're all running from bullets. That was faster than people with pumped up kicks.",
+        "trackId": "track-7006"
+      },
+      "dj-outro-frank-ocean-lost-01": {
+        "id": "dj-outro-frank-ocean-lost-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-frank-ocean-lost-01.m4a",
+        "duration": 7.03,
+        "label": "DJ Outro — Frank Ocean",
+        "transcript": "Mmm, society could use more frank ocean. That is a classic. Lost.",
+        "trackId": "track-7027"
+      },
+      "dj-outro-garbage-only-happy-when-it-rains-01": {
+        "id": "dj-outro-garbage-only-happy-when-it-rains-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-garbage-only-happy-when-it-rains-01.m4a",
+        "duration": 10.33,
+        "label": "DJ Outro — Garbage",
+        "transcript": "That was garbage with only happy when it rains. They would have loved the carnal, pluvial episode. A prehistoric event were it rained for 2 million years straight.",
+        "trackId": "track-7101"
+      },
+      "dj-outro-george-michael-fastlove-pt-1-01": {
+        "id": "dj-outro-george-michael-fastlove-pt-1-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-george-michael-fastlove-pt-1-01.m4a",
+        "duration": 6.27,
+        "label": "DJ Outro — George Michael",
+        "transcript": "Groovy and sexy just the way we like it. That was the one and only George Michael with Fast Love.",
+        "trackId": "track-7153"
+      },
+      "dj-outro-goldfrapp-strict-machine-01": {
+        "id": "dj-outro-goldfrapp-strict-machine-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-goldfrapp-strict-machine-01.m4a",
+        "duration": 5.07,
+        "label": "DJ Outro — Goldfrapp",
+        "transcript": "That was Goldrap with Strict Machine. It's so cool, and she's so cool.",
+        "trackId": "track-7007"
+      },
+      "dj-outro-gorillaz-ft-shaun-ryder-and-roses-gabor-dare-01": {
+        "id": "dj-outro-gorillaz-ft-shaun-ryder-and-roses-gabor-dare-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-gorillaz-ft-shaun-ryder-and-roses-gabor-dare-01.m4a",
+        "duration": 3.77,
+        "label": "DJ Outro — Gorillaz Ft. Shaun Ryder & Roses Gabor",
+        "transcript": "That was the gorillas with the ever sexy dare.",
+        "trackId": "track-7008"
+      },
+      "dj-outro-gwen-stefani-what-you-waiting-for-01": {
+        "id": "dj-outro-gwen-stefani-what-you-waiting-for-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-gwen-stefani-what-you-waiting-for-01.m4a",
+        "duration": 3.23,
+        "label": "DJ Outro — Gwen Stefani",
+        "transcript": "She ate that. She was like, what you waiting for? Bye, Gwen, so funny.",
+        "trackId": "track-7009"
+      },
+      "dj-outro-gwen-stefani-ft-eve-rich-girl-01": {
+        "id": "dj-outro-gwen-stefani-ft-eve-rich-girl-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-gwen-stefani-ft-eve-rich-girl-01.m4a",
+        "duration": 4.23,
+        "label": "DJ Outro — Gwen Stefani Ft. Eve",
+        "transcript": "Who doesn't remember that classic, rich girl by Gwen Stefani?",
+        "trackId": "track-7072"
+      },
+      "dj-outro-jennie-power-trip-01": {
+        "id": "dj-outro-jennie-power-trip-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-jennie-power-trip-01.m4a",
+        "duration": 4.25,
+        "label": "DJ Outro — Jennie",
+        "transcript": "Cool! That was Jenny with her banger power trip only on Flash FM.",
+        "trackId": "track-7043"
+      },
+      "dj-outro-jennifer-paige-crush-01": {
+        "id": "dj-outro-jennifer-paige-crush-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-jennifer-paige-crush-01.m4a",
+        "duration": 5.21,
+        "label": "DJ Outro — Jennifer Paige",
+        "transcript": "Even after all these years, crushed by Jennifer Page, takes every box.",
+        "trackId": "track-7144"
+      },
+      "dj-outro-jessie-murph-and-jelly-roll-wild-ones-01": {
+        "id": "dj-outro-jessie-murph-and-jelly-roll-wild-ones-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-jessie-murph-and-jelly-roll-wild-ones-01.m4a",
+        "duration": 5.93,
+        "label": "DJ Outro — Jessie Murph & Jelly Roll",
+        "transcript": "I think deep down, we all have a thing for the wild ones. That was Jesse Murf and Jellywall.",
+        "trackId": "track-7157"
+      },
+      "dj-outro-jisoo-earthquake-01": {
+        "id": "dj-outro-jisoo-earthquake-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-jisoo-earthquake-01.m4a",
+        "duration": 3.13,
+        "label": "DJ Outro — Jisoo",
+        "transcript": "SHUT THE FUCK OUT TO ALL THE BODY'S MAKING A SHAKED EARTH QUAKE.",
+        "trackId": "track-7073"
+      },
+      "dj-outro-justice-dvno-01": {
+        "id": "dj-outro-justice-dvno-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-justice-dvno-01.m4a",
+        "duration": 4.99,
+        "label": "DJ Outro — Justice",
+        "transcript": "Oh yeah, we're moving now, Vice City. All it took was a little justice and deviano.",
+        "trackId": "track-7156"
+      },
+      "dj-outro-justice-ft-djo-the-night-s-coming-01": {
+        "id": "dj-outro-justice-ft-djo-the-night-s-coming-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-justice-ft-djo-the-night-s-coming-01.m4a",
+        "duration": 4.51,
+        "label": "DJ Outro — Justice Ft. Djo",
+        "transcript": "Just as in jail with the ultimate truth, the night's coming and it's gonna be amazing.",
+        "trackId": "track-7161"
+      },
+      "dj-outro-justin-bieber-and-bloodpop-friends-01": {
+        "id": "dj-outro-justin-bieber-and-bloodpop-friends-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-justin-bieber-and-bloodpop-friends-01.m4a",
+        "duration": 4.41,
+        "label": "DJ Outro — Justin Bieber & Bloodpop®",
+        "transcript": "Okay, but who wouldn't be friends with someone after that? That was Bieber with friends!",
+        "trackId": "track-7010"
+      },
+      "dj-outro-kelly-rowland-ft-lil-wayne-motivation-01": {
+        "id": "dj-outro-kelly-rowland-ft-lil-wayne-motivation-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-kelly-rowland-ft-lil-wayne-motivation-01.m4a",
+        "duration": 4.77,
+        "label": "DJ Outro — Kelly Rowland Ft. Lil Wayne",
+        "transcript": "Okay, so hot. That was Kelly Rowland and low-wain with motivation.",
+        "trackId": "track-7029"
+      },
+      "dj-outro-kenya-grace-mr-cool-01": {
+        "id": "dj-outro-kenya-grace-mr-cool-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-kenya-grace-mr-cool-01.m4a",
+        "duration": 6.63,
+        "label": "DJ Outro — Kenya Grace",
+        "transcript": "We all know a Mr. Coo with his head up his own ass in it. Can you, darling? You simply never miss.",
+        "trackId": "track-7075"
+      },
+      "dj-outro-kylie-minogue-spinning-around-01": {
+        "id": "dj-outro-kylie-minogue-spinning-around-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-kylie-minogue-spinning-around-01.m4a",
+        "duration": 5.13,
+        "label": "DJ Outro — Kylie Minogue",
+        "transcript": "One of the original pop stars Kylie Minogue with spinning around.",
+        "trackId": "track-7129"
+      },
+      "dj-outro-la-roux-bulletproof-01": {
+        "id": "dj-outro-la-roux-bulletproof-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-la-roux-bulletproof-01.m4a",
+        "duration": 7.71,
+        "label": "DJ Outro — La Roux",
+        "transcript": "Her sound is so special, no one sounds like her. It's so strong and so queer, that was bulletproof by LaRou.",
+        "trackId": "track-7124"
+      },
+      "dj-outro-lana-del-rey-crazy-for-you-01": {
+        "id": "dj-outro-lana-del-rey-crazy-for-you-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-lana-del-rey-crazy-for-you-01.m4a",
+        "duration": 4.61,
+        "label": "DJ Outro — Lana Del Rey",
+        "transcript": "That was some lawn that you only get on Flash FM. You just heard? Crazy for you.",
+        "trackId": "track-7130"
+      },
+      "dj-outro-lorde-green-light-01": {
+        "id": "dj-outro-lorde-green-light-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-lorde-green-light-01.m4a",
+        "duration": 4.13,
+        "label": "DJ Outro — Lorde",
+        "transcript": "Yes! Go! Oh, you just got the green light from Lord.",
+        "trackId": "track-7147"
+      },
+      "dj-outro-madonna-ft-nicki-minaj-and-m-i-a-give-me-all-your-luvin-01": {
+        "id": "dj-outro-madonna-ft-nicki-minaj-and-m-i-a-give-me-all-your-luvin-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-madonna-ft-nicki-minaj-and-m-i-a-give-me-all-your-luvin-01.m4a",
+        "duration": 4.31,
+        "label": "DJ Outro — Madonna Ft. Nicki Minaj & M.I.A.",
+        "transcript": "That was the literal mother of mother, Smadana. With give me, are your love in.",
+        "trackId": "track-7031"
+      },
+      "dj-outro-major-lazer-and-dj-snake-ft-m-lean-on-01": {
+        "id": "dj-outro-major-lazer-and-dj-snake-ft-m-lean-on-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-major-lazer-and-dj-snake-ft-m-lean-on-01.m4a",
+        "duration": 3.81,
+        "label": "DJ Outro — Major Lazer & Dj Snake Ft. Mø",
+        "transcript": "You can lead on me, baby! That was Major Laser, DJ Snake.",
+        "trackId": "track-7112"
+      },
+      "dj-outro-mandy-moore-candy-01": {
+        "id": "dj-outro-mandy-moore-candy-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-mandy-moore-candy-01.m4a",
+        "duration": 5.03,
+        "label": "DJ Outro — Mandy Moore",
+        "transcript": "Mmm, love is in the air we see, because we just heard candy by Mandy Moore.",
+        "trackId": "track-7104"
+      },
+      "dj-outro-mgmt-electric-feel-01": {
+        "id": "dj-outro-mgmt-electric-feel-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-mgmt-electric-feel-01.m4a",
+        "duration": 3.91,
+        "label": "DJ Outro — Mgmt",
+        "transcript": "Ooh, okay, MGMT with the funky electric field girl.",
+        "trackId": "track-7105"
+      },
+      "dj-outro-morgan-wallen-last-thing-you-need-01": {
+        "id": "dj-outro-morgan-wallen-last-thing-you-need-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-morgan-wallen-last-thing-you-need-01.m4a",
+        "duration": 5.11,
+        "label": "DJ Outro — Morgan Wallen",
+        "transcript": "Flash FM just dropped another exclusive on you, Holes! That was Morgan Wallen with the last thing you need!",
+        "trackId": "track-7131"
+      },
+      "dj-outro-ol-dirty-bastard-ft-kelis-got-your-money-01": {
+        "id": "dj-outro-ol-dirty-bastard-ft-kelis-got-your-money-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-ol-dirty-bastard-ft-kelis-got-your-money-01.m4a",
+        "duration": 4.49,
+        "label": "DJ Outro — Ol' Dirty Bastard Ft. Kelis",
+        "transcript": "That's right, VC, we got your money with old dirty bastard and police.",
+        "trackId": "track-5063"
+      },
+      "dj-outro-olivia-rodrigo-good-4-u-01": {
+        "id": "dj-outro-olivia-rodrigo-good-4-u-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-olivia-rodrigo-good-4-u-01.m4a",
+        "duration": 4.81,
+        "label": "DJ Outro — Olivia Rodrigo",
+        "transcript": "How do we even fumble about I like Olivia? Anyway, that was good for you.",
+        "trackId": "track-7013"
+      },
+      "dj-outro-phoenix-1901-01": {
+        "id": "dj-outro-phoenix-1901-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-phoenix-1901-01.m4a",
+        "duration": 3.17,
+        "label": "DJ Outro — Phoenix",
+        "transcript": "That was 1901 by Phoenix. Love it.",
+        "trackId": "track-7091"
+      },
+      "dj-outro-phoenix-1901-02": {
+        "id": "dj-outro-phoenix-1901-02",
+        "file": "stations/flash-fm/audio/dj/dj-outro-phoenix-1901-02.m4a",
+        "duration": 4.71,
+        "label": "DJ Outro — Phoenix",
+        "transcript": "Okay, it feels like I just won the Great Depression. That was 1901. Bye, Phoenix.",
+        "trackId": "track-7091"
+      },
+      "dj-outro-prospa-and-halsey-so-hot-01": {
+        "id": "dj-outro-prospa-and-halsey-so-hot-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-prospa-and-halsey-so-hot-01.m4a",
+        "duration": 4.83,
+        "label": "DJ Outro — Prospa & Halsey",
+        "transcript": "Absolutely electric that was so hot by Prosper and Halsey.",
+        "trackId": "track-7158"
+      },
+      "dj-outro-rina-sawayama-trdwfe-01": {
+        "id": "dj-outro-rina-sawayama-trdwfe-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-rina-sawayama-trdwfe-01.m4a",
+        "duration": 4.97,
+        "label": "DJ Outro — Rina Sawayama",
+        "transcript": "Okay, yes, bitch. That was Flash of Fem exclusive, Trad Wife by Rita Sowiyama.",
+        "trackId": "track-7134"
+      },
+      "dj-outro-robyn-ca7riel-and-paco-amoroso-blow-my-mind-ca7riel-and-paco-amoroso-version-01": {
+        "id": "dj-outro-robyn-ca7riel-and-paco-amoroso-blow-my-mind-ca7riel-and-paco-amoroso-version-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-robyn-ca7riel-and-paco-amoroso-blow-my-mind-ca7riel-and-paco-amoroso-version-01.m4a",
+        "duration": 5.03,
+        "label": "DJ Outro — Robyn, Ca7Riel & Paco Amoroso",
+        "transcript": "Made something magical here, didn't they? Cut your own poco, just blow my mind.",
+        "trackId": "track-7141"
+      },
+      "dj-outro-rose-gray-all-again-01": {
+        "id": "dj-outro-rose-gray-all-again-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-rose-gray-all-again-01.m4a",
+        "duration": 7.05,
+        "label": "DJ Outro — Rose Gray",
+        "transcript": "Rose Grey made that track just for you. You can listen to that all again, but only on Flash FM.",
+        "trackId": "track-7135"
+      },
+      "dj-outro-santigold-disparate-youth-01": {
+        "id": "dj-outro-santigold-disparate-youth-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-santigold-disparate-youth-01.m4a",
+        "duration": 4.61,
+        "label": "DJ Outro — Santigold",
+        "transcript": "Are you sweating? Good! That was disparate use by Santigault.",
+        "trackId": "track-7122"
+      },
+      "dj-outro-sia-cheap-thrills-01": {
+        "id": "dj-outro-sia-cheap-thrills-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-sia-cheap-thrills-01.m4a",
+        "duration": 3.31,
+        "label": "DJ Outro — Sia",
+        "transcript": "Couldn't have put it better. That was the cheap thrills.",
+        "trackId": "track-7123"
+      },
+      "dj-outro-tate-mcrae-sports-car-01": {
+        "id": "dj-outro-tate-mcrae-sports-car-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-tate-mcrae-sports-car-01.m4a",
+        "duration": 3.57,
+        "label": "DJ Outro — Tate Mcrae",
+        "transcript": "Wow, Ben! You didn't even need to steal that sports car.",
+        "trackId": "track-7016"
+      },
+      "dj-outro-texas-inner-smile-01": {
+        "id": "dj-outro-texas-inner-smile-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-texas-inner-smile-01.m4a",
+        "duration": 5.07,
+        "label": "DJ Outro — Texas",
+        "transcript": "We're smiling inside and out after that one. That was Texas with inner smile.",
+        "trackId": "track-7116"
+      },
+      "dj-outro-the-black-keys-no-rain-no-flowers-01": {
+        "id": "dj-outro-the-black-keys-no-rain-no-flowers-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-the-black-keys-no-rain-no-flowers-01.m4a",
+        "duration": 4.73,
+        "label": "DJ Outro — The Black Keys",
+        "transcript": "Lovely, you just heard the black keys with no rain, no flowers.",
+        "trackId": "track-7083"
+      },
+      "dj-outro-the-ting-tings-that-s-not-my-name-01": {
+        "id": "dj-outro-the-ting-tings-that-s-not-my-name-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-the-ting-tings-that-s-not-my-name-01.m4a",
+        "duration": 5.47,
+        "label": "DJ Outro — The Ting Tings",
+        "transcript": "That's not my name. My name is Robin. Oh, my name is Alex. So that was the ting ting.",
+        "trackId": "track-7151"
+      },
+      "dj-outro-the-weeknd-wanderlust-01": {
+        "id": "dj-outro-the-weeknd-wanderlust-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-the-weeknd-wanderlust-01.m4a",
+        "duration": 5.03,
+        "label": "DJ Outro — The Weeknd",
+        "transcript": "Yes, that was the weekend with Wonderlust. So crazy, we'll have the same voice. Here, right?",
+        "trackId": "track-7085"
+      },
+      "dj-outro-tove-lo-and-sg-lewis-heat-01": {
+        "id": "dj-outro-tove-lo-and-sg-lewis-heat-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-tove-lo-and-sg-lewis-heat-01.m4a",
+        "duration": 3.97,
+        "label": "DJ Outro — Tove Lo & Sg Lewis",
+        "transcript": "Period! Toevella and Estee Lewis stay bringin' the heat.",
+        "trackId": "track-7054"
+      },
+      "dj-outro-tove-lo-blood-in-your-eyes-01": {
+        "id": "dj-outro-tove-lo-blood-in-your-eyes-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-tove-lo-blood-in-your-eyes-01.m4a",
+        "duration": 5.33,
+        "label": "DJ Outro — Tove Lo",
+        "transcript": "We only bring you the best. Tell us a flash of an exclusive, blood in your eyes. Bye. Tovello!",
+        "trackId": "track-7117"
+      },
+      "dj-outro-tsha-ft-rose-gray-girls-01": {
+        "id": "dj-outro-tsha-ft-rose-gray-girls-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-tsha-ft-rose-gray-girls-01.m4a",
+        "duration": 6.43,
+        "label": "DJ Outro — Tsha Ft. Rose Gray",
+        "transcript": "That was girls by Tisha. It's a very intentional song, but it doesn't take itself too seriously, which I love.",
+        "trackId": "track-7086"
+      },
+      "dj-outro-u2-lemon-01": {
+        "id": "dj-outro-u2-lemon-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-u2-lemon-01.m4a",
+        "duration": 4.33,
+        "label": "DJ Outro — U2",
+        "transcript": "Bono named it lemon, but there's nothing sour about that nasty beat.",
+        "trackId": "track-7136"
+      },
+      "dj-outro-usher-ft-pitbull-dj-got-us-fallin-in-love-01": {
+        "id": "dj-outro-usher-ft-pitbull-dj-got-us-fallin-in-love-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-usher-ft-pitbull-dj-got-us-fallin-in-love-01.m4a",
+        "duration": 6.43,
+        "label": "DJ Outro — Usher Ft. Pitbull",
+        "transcript": "Mmm, I think we all have memories with that one. That was DJ Gotta's Falling in Love by Usher and Pitbull.",
+        "trackId": "track-7145"
+      },
+      "dj-outro-x-press-2-ft-david-byrne-lazy-01": {
+        "id": "dj-outro-x-press-2-ft-david-byrne-lazy-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-x-press-2-ft-david-byrne-lazy-01.m4a",
+        "duration": 6.03,
+        "label": "DJ Outro — X-Press 2 Ft. David Byrne",
+        "transcript": "I might go straight to 919 after that one. That was lazy by Express 2 and the great David Byrne.",
+        "trackId": "track-7018"
+      },
+      "dj-outro-zara-larsson-and-pinkpantheress-midnight-sun-girls-trip-01": {
+        "id": "dj-outro-zara-larsson-and-pinkpantheress-midnight-sun-girls-trip-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-zara-larsson-and-pinkpantheress-midnight-sun-girls-trip-01.m4a",
+        "duration": 7.05,
+        "label": "DJ Outro — Zara Larsson & Pinkpantheress",
+        "transcript": "That track is pure adrenaline, you just danced to midnight sun by Zara Larson and Pink Pantherus.",
+        "trackId": "track-7149"
+      },
+      "dj-outro-zara-larsson-fast-emotion-01": {
+        "id": "dj-outro-zara-larsson-fast-emotion-01",
+        "file": "stations/flash-fm/audio/dj/dj-outro-zara-larsson-fast-emotion-01.m4a",
+        "duration": 4.51,
+        "label": "DJ Outro — Zara Larsson",
+        "transcript": "You just heard fast emotion. Ah, love that bitch. That was our lesson.",
+        "trackId": "track-7137"
+      },
+      "dj-outro-zara-larsson-fast-emotion-02": {
+        "id": "dj-outro-zara-larsson-fast-emotion-02",
+        "file": "stations/flash-fm/audio/dj/dj-outro-zara-larsson-fast-emotion-02.m4a",
+        "duration": 6.33,
+        "label": "DJ Outro — Zara Larsson",
+        "transcript": "Once there was ever another Zara, Gratis asking, you're just so amazing.",
+        "trackId": "track-7137"
+      }
+    }
+  }
+}
