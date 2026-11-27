@@ -1,5 +1,5 @@
-import { RadioEngine } from './engine.js?v=3';
-import { LastFmClient } from './lastfm.js?v=3';
+import { RadioEngine } from './engine.js?v=4';
+import { LastFmClient } from './lastfm.js?v=4';
 
 const PREFS_KEY = 'harbofm_prefs_v1';
 
@@ -15,6 +15,7 @@ const els = {
   stationTagline: document.getElementById('station-tagline'),
   nowTitle: document.getElementById('now-title'),
   nowArtist: document.getElementById('now-artist'),
+  btnAppleMusic: document.getElementById('btn-apple-music'),
   lfmPill: document.getElementById('lfm-pill'),
   reqPill: document.getElementById('req-pill'),
 
@@ -414,6 +415,7 @@ function renderNowPlaying() {
     els.nowTitle.textContent = 'Ready to Tune In';
     els.nowArtist.textContent = `Tap Tune In to start ${currentStation?.name || 'broadcast'}`;
     els.segmentBadge.hidden = true;
+    els.btnAppleMusic.hidden = true;
     els.reqPill.hidden = true;
     els.lfmPill.hidden = true;
     els.transcriptPanel.hidden = true;
@@ -429,8 +431,14 @@ function renderNowPlaying() {
   if (currentSegment.type === 'dj') {
     els.segmentBadge.hidden = false;
     els.segmentBadge.textContent = currentSegment.kind === 'ident' ? 'IDENT' : 'ON MIC';
+    els.btnAppleMusic.hidden = true;
   } else {
     els.segmentBadge.hidden = true;
+    const amUrl =
+      currentSegment.track?.appleMusicUrl ||
+      `https://music.apple.com/us/search?term=${encodeURIComponent(`${currentSegment.artist} ${currentSegment.title}`)}`;
+    els.btnAppleMusic.href = amUrl;
+    els.btnAppleMusic.hidden = false;
   }
 
   els.reqPill.hidden = !currentSegment.isRequested;

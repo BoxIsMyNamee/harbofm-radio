@@ -106,6 +106,7 @@ export class RadioEngine {
     this.history = []; // played music tracks
     this.hasWelcomed = false;
     this.lastTrack = null;
+    this.lastWasRequested = false;
     this.tracksSinceIdent = 0;
     this.tracksSinceTimeLine = 0;
   }
@@ -226,48 +227,50 @@ export class RadioEngine {
     // 2. Between-track transition based on DJ Frequency
     const prevTrack = this.lastTrack;
     const prevOutroBag = prevTrack ? this.songOutroBags.get(prevTrack.id) : null;
+    const mustOutro = this.lastWasRequested && Boolean(prevOutroBag);
 
     const cfg = {
       light: {
-        breakChance: 0.38,
-        outroChance: 0.30,
+        breakChance: 0.40,
+        outroChance: 0.35,
         midChance: 0.25,
         introChance: 0.45,
         maxClips: 1,
       },
       radio: {
-        breakChance: 0.80,
-        outroChance: 0.50,
-        midChance: 0.45,
-        introChance: 0.72,
+        breakChance: 0.85,
+        outroChance: 0.78,
+        midChance: 0.42,
+        introChance: 0.78,
         maxClips: 3,
       },
       heavy: {
         breakChance: 0.96,
-        outroChance: 0.75,
+        outroChance: 0.92,
         midChance: 0.72,
-        introChance: 0.90,
+        introChance: 0.92,
         maxClips: 3,
       },
     }[this.djFrequency] || {
-      breakChance: 0.80,
-      outroChance: 0.50,
-      midChance: 0.45,
-      introChance: 0.72,
+      breakChance: 0.85,
+      outroChance: 0.78,
+      midChance: 0.42,
+      introChance: 0.78,
       maxClips: 3,
     };
 
-    const doBreak = isRequested ? Boolean(nextIntroBag) || Math.random() < cfg.breakChance : Math.random() < cfg.breakChance;
+    const mustIntro = isRequested && Boolean(nextIntroBag);
+    const doBreak = mustOutro || mustIntro || Math.random() < cfg.breakChance;
 
     if (doBreak) {
       const djClips = [];
 
-      // (a) Outro for previous track
-      if (prevTrack && Math.random() < cfg.outroChance) {
-        if (prevOutroBag && Math.random() < 0.78) {
+      // (a) Outro for previous track (always play song-specific outro after a Requested track)
+      if (mustOutro || (prevTrack && Math.random() < cfg.outroChance)) {
+        if (prevOutroBag && (mustOutro || Math.random() < 0.90)) {
           const clip = prevOutroBag.next();
           if (clip) djClips.push(this.makeDjSegment(clip, 'songOutro'));
-        } else {
+        } else if (!mustOutro) {
           const clip = this.genericOutroBag.next();
           if (clip) djClips.push(this.makeDjSegment(clip, 'genericOutro'));
         }
@@ -296,13 +299,11 @@ export class RadioEngine {
       }
 
       // (c) Intro for next track (always include song-specific intro for Requested tracks!)
-      const mustIntro = isRequested && Boolean(nextIntroBag);
       if (mustIntro || (djClips.length < cfg.maxClips && Math.random() < cfg.introChance)) {
-        if (nextIntroBag && (mustIntro || Math.random() < 0.84)) {
+        if (nextIntroBag && (mustIntro || Math.random() < 0.88)) {
           const clip = nextIntroBag.next();
           if (clip) {
-            // If we already hit maxClips on a requested track, trim the earliest clip so the song intro stays
-            if (djClips.length >= cfg.maxClips) djClips.shift();
+            if (djClips.length >= cfg.maxClips && !mustOutro) djClips.shift();
             djClips.push(this.makeDjSegment(clip, 'songIntro'));
           }
         } else if (djClips.length === 0) {
@@ -334,6 +335,7 @@ export class RadioEngine {
     const seg = this.pendingSegments.shift() || null;
     if (seg && seg.type === 'track') {
       this.lastTrack = seg.track;
+      this.lastWasRequested = Boolean(seg.isRequested);
       this.recentTrackIds.push(seg.track.id);
       if (this.recentTrackIds.length > 20) this.recentTrackIds.shift();
       this.tracksSinceIdent += 1;

@@ -256,6 +256,25 @@ html, body {
   color: var(--accent-bright);
 }
 
+.apple-music-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: 5px;
+  border: 1px solid var(--accent-border);
+  background: var(--accent-dim);
+  color: var(--accent-bright);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+
+.apple-music-btn:hover {
+  background: rgba(196, 165, 255, 0.24);
+}
+
 /* --- Live DJ Transcripts Panel --- */
 .transcript-panel {
   margin-top: 18px;

@@ -150,6 +150,9 @@ export class LastFmClient {
         artist: track.artist,
         track: track.title,
       };
+      if (track.album) {
+        params.album = track.album;
+      }
       if (track.duration && track.duration > 0) {
         params.duration = Math.round(track.duration);
       }
@@ -173,6 +176,9 @@ export class LastFmClient {
         'track[0]': track.title,
         'timestamp[0]': Math.floor(startedAtSec),
       };
+      if (track.album) {
+        params['album[0]'] = track.album;
+      }
       if (track.duration && track.duration > 0) {
         params['duration[0]'] = Math.round(track.duration);
       }

@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=4" />
 </head>
 <body>
   <!-- Single persistent audio element for iPhone Safari Lock Screen & background reliability -->
@@ -54,6 +54,7 @@
           <div class="now-artist" id="now-artist">Tap Tune In to start broadcast</div>
 
           <div class="status-row" id="status-row">
+            <a class="apple-music-btn" id="btn-apple-music" href="#" target="_blank" rel="noopener noreferrer" hidden>Apple Music ↗</a>
             <span class="lfm-pill" id="lfm-pill" hidden>Last.fm</span>
             <span class="req-pill" id="req-pill" hidden>Requested</span>
           </div>
@@ -227,6 +228,6 @@
     <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
   </div>
 
-  <script type="module" src="js/app.js?v=3"></script>
+  <script type="module" src="js/app.js?v=4"></script>
 </body>
 </html>
