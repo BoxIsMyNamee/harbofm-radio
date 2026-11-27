@@ -1,4 +1,4 @@
-import { RadioEngine, getLocalTimeLabel } from './engine.js';
+import { RadioEngine } from './engine.js';
 import { LastFmClient } from './lastfm.js';
 
 const PREFS_KEY = 'harbofm_prefs_v1';
@@ -8,9 +8,6 @@ const els = {
   onAirLamp: document.getElementById('on-air-lamp'),
   lampText: document.getElementById('lamp-text'),
   freqReadout: document.getElementById('freq-readout'),
-  clockSlot: document.getElementById('clock-slot'),
-  fmScale: document.getElementById('fm-scale'),
-  fmNeedle: document.getElementById('fm-needle'),
   stationSwitcher: document.getElementById('station-switcher'),
 
   segmentBadge: document.getElementById('segment-badge'),
@@ -49,9 +46,7 @@ const els = {
   },
   requestCountBadge: document.getElementById('request-count-badge'),
 
-  quickDjFreq: document.getElementById('quick-dj-freq'),
-  quickLibrary: document.getElementById('quick-library'),
-  quickQueued: document.getElementById('quick-queued'),
+  upNextRow: document.getElementById('up-next-row'),
   upNextHint: document.getElementById('up-next-hint'),
   historyList: document.getElementById('history-list'),
 
@@ -141,30 +136,6 @@ function formatClock(date) {
   return date.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
 }
 
-function buildFmScale() {
-  const freqs = [88, 90, 92, 94, 96, 98, 100, 102, 104, 106, 108];
-  els.fmScale.innerHTML = freqs
-    .map(
-      (f, i) => `
-      <div class="fm-tick ${i % 2 === 0 ? 'major' : ''}">
-        <span class="fm-tick-label">${f}</span>
-        <span class="fm-tick-bar"></span>
-      </div>`
-    )
-    .join('');
-}
-
-function setNeedleForFrequency(freqStr) {
-  const m = String(freqStr || '').match(/(\d+(?:\.\d+)?)/);
-  const val = m ? parseFloat(m[1]) : 94.7;
-  const clamped = Math.max(88, Math.min(108, val));
-  const pct = ((clamped - 88) / 20) * 100;
-  els.fmNeedle.style.left = `${pct.toFixed(1)}%`;
-}
-
-function updateClockSlot() {
-  els.clockSlot.textContent = getLocalTimeLabel();
-}
 
 // --- Sync Link (#hash) ---
 function toBase64Url(str) {
@@ -485,13 +456,15 @@ function renderHistory() {
   if (!engine) return;
   const nextTrack = engine.peekNextTrack();
   if (engine.requestQueue.length > 0 && nextTrack) {
+    els.upNextRow.hidden = false;
     els.upNextHint.textContent = `Up next: ${nextTrack.artist} — ${nextTrack.title}`;
   } else {
+    els.upNextRow.hidden = true;
     els.upNextHint.textContent = '';
   }
 
   if (engine.history.length === 0) {
-    els.historyList.innerHTML = '<li class="empty-note">Broadcast log appears here once you tune in.</li>';
+    els.historyList.innerHTML = '<li class="empty-note">Played tracks will show up here.</li>';
     return;
   }
 
@@ -516,7 +489,6 @@ function renderRequests() {
 
   els.requestCountBadge.hidden = count === 0;
   els.requestCountBadge.textContent = String(count);
-  els.quickQueued.textContent = String(count);
 
   if (count === 0) {
     els.queuedBox.hidden = true;
@@ -582,9 +554,6 @@ function escapeHtml(str) {
 
 // --- Settings UI ---
 function renderPrefsUI() {
-  const freqLabel = prefs.djFrequency.charAt(0).toUpperCase() + prefs.djFrequency.slice(1);
-  els.quickDjFreq.textContent = freqLabel;
-
   els.segBtns.forEach((btn) => {
     const active = btn.dataset.freq === prefs.djFrequency;
     btn.classList.toggle('active', active);
@@ -648,7 +617,6 @@ async function loadStation(stationId, autoPlay = false) {
   els.stationName.textContent = station.name;
   els.stationTagline.textContent = station.tagline || '';
   els.freqReadout.textContent = station.frequency || 'FM';
-  setNeedleForFrequency(station.frequency);
   renderStationSwitcher();
 
   els.audioStatus.textContent = 'Tuning...';
@@ -662,7 +630,6 @@ async function loadStation(stationId, autoPlay = false) {
   els.audio.removeAttribute('src');
   els.audioStatus.textContent = '';
 
-  els.quickLibrary.textContent = `${currentManifest.tracks.length} tracks`;
   renderNowPlaying();
   renderHistory();
   renderRequests();
@@ -892,10 +859,6 @@ els.btnCopySync.addEventListener('click', copySyncLink);
 
 // --- Boot ---
 async function init() {
-  buildFmScale();
-  updateClockSlot();
-  setInterval(updateClockSlot, 60_000);
-
   checkImportSyncHash();
   setupMediaSessionHandlers();
   renderPrefsUI();

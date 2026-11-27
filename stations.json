@@ -6,7 +6,7 @@
       "name": "Stockyard FM",
       "tagline": "With Harrison & Victoria",
       "frequency": "94.7 FM",
-      "accent": "#E04F26",
+      "accent": "#C4A5FF",
       "artwork": "stations/stockyard-fm/artwork-512.png",
       "manifest": "stations/stockyard-fm/manifest.json"
     }
