@@ -216,7 +216,7 @@ export class RadioEngine {
       if (welcome) {
         segments.push(this.makeDjSegment(welcome, 'welcome'));
       }
-      if (nextIntroBag && (isRequested || this.djFrequency !== 'light' || Math.random() < 0.45)) {
+      if (nextIntroBag) {
         const intro = nextIntroBag.next();
         if (intro) segments.push(this.makeDjSegment(intro, 'songIntro'));
       }
@@ -259,7 +259,7 @@ export class RadioEngine {
       maxClips: 3,
     };
 
-    const mustIntro = isRequested && Boolean(nextIntroBag);
+    const mustIntro = Boolean(nextIntroBag);
     const doBreak = mustOutro || mustIntro || Math.random() < cfg.breakChance;
 
     if (doBreak) {
@@ -298,18 +298,16 @@ export class RadioEngine {
         }
       }
 
-      // (c) Intro for next track (always include song-specific intro for Requested tracks!)
-      if (mustIntro || (djClips.length < cfg.maxClips && Math.random() < cfg.introChance)) {
-        if (nextIntroBag && (mustIntro || Math.random() < 0.88)) {
-          const clip = nextIntroBag.next();
-          if (clip) {
-            if (djClips.length >= cfg.maxClips && !mustOutro) djClips.shift();
-            djClips.push(this.makeDjSegment(clip, 'songIntro'));
-          }
-        } else if (djClips.length === 0) {
-          const clip = this.genericIntroBag.next();
-          if (clip) djClips.push(this.makeDjSegment(clip, 'genericIntro'));
+      // (c) Intro for next track (always include song-specific intro if the song has one)
+      if (mustIntro) {
+        const clip = nextIntroBag.next();
+        if (clip) {
+          if (djClips.length >= cfg.maxClips && !mustOutro) djClips.shift();
+          djClips.push(this.makeDjSegment(clip, 'songIntro'));
         }
+      } else if (djClips.length < cfg.maxClips && Math.random() < cfg.introChance && djClips.length === 0) {
+        const clip = this.genericIntroBag.next();
+        if (clip) djClips.push(this.makeDjSegment(clip, 'genericIntro'));
       }
 
       // Guarantee at least one clip if break triggered and none selected yet
