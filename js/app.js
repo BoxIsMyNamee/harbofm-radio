@@ -1,5 +1,5 @@
-import { RadioEngine } from './engine.js';
-import { LastFmClient } from './lastfm.js';
+import { RadioEngine } from './engine.js?v=3';
+import { LastFmClient } from './lastfm.js?v=3';
 
 const PREFS_KEY = 'harbofm_prefs_v1';
 
@@ -512,14 +512,26 @@ function renderRequests() {
   renderCrate();
 }
 
+function normalizeSearch(str) {
+  return String(str || '')
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/\$/g, 's')
+    .toLowerCase();
+}
+
 function renderCrate() {
-  if (!currentManifest || !engine) return;
-  const q = (els.requestSearch.value || '').trim().toLowerCase();
+  if (!currentManifest || !engine) {
+    els.crateList.innerHTML = '<li class="empty-note">Loading songs...</li>';
+    return;
+  }
+  const q = normalizeSearch(els.requestSearch.value).trim();
   const queuedIds = new Set(engine.requestQueue);
 
   const filtered = currentManifest.tracks.filter((t) => {
     if (!q) return true;
-    return t.title.toLowerCase().includes(q) || t.artist.toLowerCase().includes(q);
+    const hay = normalizeSearch(`${t.title} ${t.artist}`);
+    return hay.includes(q);
   });
 
   if (filtered.length === 0) {
@@ -620,7 +632,7 @@ async function loadStation(stationId, autoPlay = false) {
   renderStationSwitcher();
 
   els.audioStatus.textContent = 'Tuning...';
-  const resp = await fetch(station.manifest);
+  const resp = await fetch(station.manifest, { cache: 'no-cache' });
   currentManifest = await resp.json();
 
   engine = new RadioEngine(currentManifest, { djFrequency: prefs.djFrequency });
@@ -770,6 +782,9 @@ els.tabBtns.forEach((btn) => {
       panel.hidden = !active;
       panel.classList.toggle('active', active);
     });
+    if (target === 'request') {
+      renderCrate();
+    }
   });
 });
 
@@ -785,6 +800,8 @@ els.stationSwitcher.addEventListener('click', (e) => {
 
 // Request Early
 els.requestSearch.addEventListener('input', renderCrate);
+els.requestSearch.addEventListener('search', renderCrate);
+els.requestSearch.addEventListener('keyup', renderCrate);
 
 els.crateList.addEventListener('click', (e) => {
   const btn = e.target.closest('[data-track-id]');
@@ -875,7 +892,7 @@ async function init() {
   }
 
   try {
-    const res = await fetch('stations.json');
+    const res = await fetch('stations.json', { cache: 'no-cache' });
     registry = await res.json();
     const initialId =
       registry.stations.find((s) => s.id === prefs.stationId)?.id ||
