@@ -78,6 +78,9 @@ let currentStation = null;
 let currentManifest = null;
 let engine = null;
 let currentSegment = null;
+let playedSegments = [];
+let forwardSegments = [];
+let pendingSeekOffset = null;
 let isTunedIn = false;
 let isSeeking = false;
 let toastTimer = null;
@@ -283,9 +286,10 @@ function resetScrobbleState(seg) {
   renderLfmPill();
 }
 
-function playSegment(seg) {
+function playSegment(seg, seekOffset = null) {
   if (!seg) return;
   currentSegment = seg;
+  pendingSeekOffset = seekOffset;
   resetScrobbleState(seg);
 
   els.audio.src = seg.file;
@@ -315,20 +319,33 @@ function playSegment(seg) {
   }
 }
 
+function getNextBroadcastSegment() {
+  if (forwardSegments.length > 0) {
+    return forwardSegments.pop();
+  }
+  return engine ? engine.nextSegment() : null;
+}
+
 function startBroadcast() {
   if (!engine) return;
   isTunedIn = true;
-  const seg = engine.nextSegment();
+  playedSegments = [];
+  forwardSegments = [];
+  const seg = getNextBroadcastSegment();
   if (seg) {
     playSegment(seg);
   }
 }
 
-function advanceToNextSegment() {
+function advanceToNextSegment(seekOffset = null) {
   if (!engine) return;
-  const seg = engine.nextSegment();
+  if (currentSegment) {
+    playedSegments.push(currentSegment);
+    if (playedSegments.length > 30) playedSegments.shift();
+  }
+  const seg = getNextBroadcastSegment();
   if (seg) {
-    playSegment(seg);
+    playSegment(seg, seekOffset);
   }
 }
 
@@ -342,10 +359,35 @@ function skipSegment() {
 }
 
 function seekRelative(deltaSec) {
-  if (!isTunedIn || !Number.isFinite(els.audio.duration)) return;
-  const target = Math.max(0, Math.min(els.audio.duration - 0.25, els.audio.currentTime + deltaSec));
-  els.audio.currentTime = target;
-  scrobbleState.lastTimeUpdate = target;
+  if (!isTunedIn || !currentSegment) return;
+  const dur = Number.isFinite(els.audio.duration) ? els.audio.duration : currentSegment.duration || 0;
+  const cur = els.audio.currentTime || 0;
+  const target = cur + deltaSec;
+
+  if (target < 0) {
+    if (playedSegments.length > 0) {
+      const prevSeg = playedSegments.pop();
+      forwardSegments.push(currentSegment);
+      const prevDur = prevSeg.duration || 0;
+      const prevTarget = Math.max(0, prevDur + target);
+      playSegment(prevSeg, prevTarget);
+    } else {
+      els.audio.currentTime = 0;
+      scrobbleState.lastTimeUpdate = 0;
+      updateProgressUI();
+      updateMediaSessionPosition();
+    }
+    return;
+  }
+
+  if (dur > 0 && target >= dur) {
+    const overflow = target - dur;
+    advanceToNextSegment(overflow);
+    return;
+  }
+
+  els.audio.currentTime = Math.max(0, Math.min(dur - 0.25, target));
+  scrobbleState.lastTimeUpdate = els.audio.currentTime;
   updateProgressUI();
   updateMediaSessionPosition();
 }
@@ -676,6 +718,12 @@ els.audio.addEventListener('waiting', () => {
 });
 
 els.audio.addEventListener('loadedmetadata', () => {
+  if (pendingSeekOffset !== null && Number.isFinite(els.audio.duration) && els.audio.duration > 0) {
+    const clamped = Math.max(0, Math.min(els.audio.duration - 0.25, pendingSeekOffset));
+    els.audio.currentTime = clamped;
+    scrobbleState.lastTimeUpdate = clamped;
+    pendingSeekOffset = null;
+  }
   updateProgressUI();
   updateMediaSessionPosition();
 });
