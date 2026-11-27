@@ -1,0 +1,14 @@
+{
+  "defaultStation": "stockyard-fm",
+  "stations": [
+    {
+      "id": "stockyard-fm",
+      "name": "Stockyard FM",
+      "tagline": "With Harrison & Victoria",
+      "frequency": "94.7 FM",
+      "accent": "#E04F26",
+      "artwork": "stations/stockyard-fm/artwork-512.png",
+      "manifest": "stations/stockyard-fm/manifest.json"
+    }
+  ]
+}

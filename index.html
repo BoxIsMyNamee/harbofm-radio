@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Stockyard FM — HarboFM Radio</title>
+  <meta name="description" content="HarboFM Radio — Multi-station analog FM web radio player featuring Stockyard FM with Harrison & Victoria." />
+  <meta name="theme-color" content="#141311" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="HarboFM" />
+
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Single persistent audio element for iPhone Safari Lock Screen & background reliability -->
+  <audio id="radio-audio" playsinline preload="auto"></audio>
+
+  <div class="chassis-shell">
+    <main class="receiver" aria-label="HarboFM Radio Receiver">
+      <!-- Top Analog FM Dial Strip -->
+      <header class="tuner-strip">
+        <div class="tuner-meta">
+          <div class="on-air-lamp" id="on-air-lamp" data-state="standby">
+            <span class="lamp-dot" aria-hidden="true"></span>
+            <span class="lamp-text" id="lamp-text">STANDBY</span>
+          </div>
+          <div class="freq-readout" id="freq-readout">94.7 FM</div>
+          <div class="clock-slot" id="clock-slot" title="Local broadcast time slot">DAY</div>
+        </div>
+
+        <div class="fm-dial" aria-hidden="true">
+          <div class="fm-scale" id="fm-scale"></div>
+          <div class="fm-needle" id="fm-needle" style="left: 33.5%"></div>
+        </div>
+      </header>
+
+      <!-- Multi-Station Switcher (auto-shown when 2+ stations exist) -->
+      <nav class="station-switcher" id="station-switcher" aria-label="Stations" hidden></nav>
+
+      <!-- Main Receiver Display -->
+      <section class="deck-main" aria-label="Now Playing">
+        <div class="now-playing-row">
+          <div class="artwork-well">
+            <img id="station-artwork" src="stations/stockyard-fm/artwork-512.png" alt="Stockyard FM artwork" width="512" height="512" />
+            <span class="segment-badge" id="segment-badge" hidden>DJ</span>
+          </div>
+
+          <div class="track-info">
+            <div class="station-kicker">
+              <h1 id="station-name">Stockyard FM</h1>
+              <span class="station-tagline" id="station-tagline">With Harrison &amp; Victoria</span>
+            </div>
+
+            <div class="now-title" id="now-title">Ready to Tune In</div>
+            <div class="now-artist" id="now-artist">Tap Tune In to start live broadcast</div>
+
+            <div class="status-row">
+              <span class="lfm-pill" id="lfm-pill" hidden>Last.fm</span>
+              <span class="req-pill" id="req-pill" hidden>Requested</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live DJ Transcripts Box (visible when enabled & DJ speaking) -->
+        <div class="transcript-panel" id="transcript-panel" hidden>
+          <div class="transcript-header">
+            <span class="transcript-label" id="transcript-speaker">ON MIC</span>
+            <span class="transcript-tag" id="transcript-tag">LIVE TRANSCRIPT</span>
+          </div>
+          <p class="transcript-body" id="transcript-body"></p>
+        </div>
+
+        <!-- Tap-to-seek Progress Bar -->
+        <div class="progress-section">
+          <div class="progress-track" id="progress-track" role="slider" tabindex="0" aria-label="Seek audio position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div class="progress-fill" id="progress-fill"></div>
+            <div class="progress-thumb" id="progress-thumb"></div>
+          </div>
+          <div class="time-row">
+            <span id="time-current">0:00</span>
+            <span id="audio-status" class="audio-status"></span>
+            <span id="time-duration">0:00</span>
+          </div>
+        </div>
+
+        <!-- Hardware Transport Controls -->
+        <div class="transport-bar">
+          <button type="button" class="hw-btn hw-btn-secondary" id="btn-back10" aria-label="Seek back 10 seconds" title="Back 10s">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+              <path d="M3 3v5h5" />
+            </svg>
+            <span class="btn-sub">-10s</span>
+          </button>
+
+          <button type="button" class="hw-btn hw-btn-primary" id="btn-play" aria-label="Tune in or pause">
+            <svg class="icon-play" id="icon-play" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+              <path d="M6 4.5v15l13-7.5-13-7.5z" />
+            </svg>
+            <svg class="icon-pause" id="icon-pause" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true" hidden>
+              <rect x="6" y="4" width="4.5" height="16" rx="1" />
+              <rect x="13.5" y="4" width="4.5" height="16" rx="1" />
+            </svg>
+            <span id="btn-play-label">Tune In</span>
+          </button>
+
+          <button type="button" class="hw-btn hw-btn-secondary" id="btn-fwd10" aria-label="Seek forward 10 seconds" title="Forward 10s">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12a9 9 0 1 1-3-6.7L21 8" />
+              <path d="M21 3v5h-5" />
+            </svg>
+            <span class="btn-sub">+10s</span>
+          </button>
+
+          <button type="button" class="hw-btn hw-btn-secondary" id="btn-skip" aria-label="Skip current segment" title="Skip">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <path d="M5 5.5v13l9.5-6.5L5 5.5zm11.5 0h2.5v13h-2.5v-13z" />
+            </svg>
+            <span class="btn-sub">Skip</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Lower Tab Navigation -->
+      <nav class="tab-bar" role="tablist" aria-label="Receiver Panels">
+        <button type="button" class="tab-btn active" role="tab" id="tab-tuner" aria-selected="true" aria-controls="panel-tuner" data-tab="tuner">
+          Tuner
+        </button>
+        <button type="button" class="tab-btn" role="tab" id="tab-request" aria-selected="false" aria-controls="panel-request" data-tab="request">
+          Request Early
+          <span class="tab-badge" id="request-count-badge" hidden>0</span>
+        </button>
+        <button type="button" class="tab-btn" role="tab" id="tab-settings" aria-selected="false" aria-controls="panel-settings" data-tab="settings">
+          Settings
+        </button>
+      </nav>
+
+      <!-- Panel 1: Tuner / Broadcast Log -->
+      <section class="tab-panel active" id="panel-tuner" role="tabpanel" aria-labelledby="tab-tuner">
+        <div class="tuner-quick-row">
+          <div class="quick-stat">
+            <span class="stat-label">DJ Cadence</span>
+            <span class="stat-value" id="quick-dj-freq">Radio</span>
+          </div>
+          <div class="quick-stat">
+            <span class="stat-label">Library</span>
+            <span class="stat-value" id="quick-library">37 tracks</span>
+          </div>
+          <div class="quick-stat">
+            <span class="stat-label">Queued</span>
+            <span class="stat-value" id="quick-queued">0</span>
+          </div>
+        </div>
+
+        <div class="panel-heading-row">
+          <h2>Recently Played</h2>
+          <span class="panel-hint" id="up-next-hint"></span>
+        </div>
+        <ul class="history-list" id="history-list">
+          <li class="empty-note">Broadcast log appears here once you tune in.</li>
+        </ul>
+      </section>
+
+      <!-- Panel 2: Request Early -->
+      <section class="tab-panel" id="panel-request" role="tabpanel" aria-labelledby="tab-request" hidden>
+        <div class="request-intro">
+          Pick 1+ songs before tuning in or while listening to bring them to the front of the broadcast with their matching DJ intro.
+        </div>
+
+        <div class="queued-box" id="queued-box" hidden>
+          <div class="queued-header">
+            <span class="queued-title">Up Next Queue</span>
+            <button type="button" class="text-btn" id="btn-clear-requests">Clear all</button>
+          </div>
+          <ol class="queued-list" id="queued-list"></ol>
+        </div>
+
+        <div class="search-wrap">
+          <input type="search" id="request-search" class="text-input" placeholder="Search artist or song title..." autocomplete="off" spellcheck="false" />
+        </div>
+
+        <ul class="crate-list" id="crate-list"></ul>
+      </section>
+
+      <!-- Panel 3: Settings -->
+      <section class="tab-panel" id="panel-settings" role="tabpanel" aria-labelledby="tab-settings" hidden>
+        <!-- DJ Frequency -->
+        <div class="setting-block">
+          <div class="setting-header">
+            <label class="setting-title">DJ Frequency</label>
+            <span class="setting-desc">How often Harrison &amp; Victoria jump on the mic between tracks</span>
+          </div>
+          <div class="segmented" role="radiogroup" aria-label="DJ Frequency">
+            <button type="button" class="seg-btn" data-freq="light" role="radio" aria-checked="false">Light</button>
+            <button type="button" class="seg-btn active" data-freq="radio" role="radio" aria-checked="true">Radio</button>
+            <button type="button" class="seg-btn" data-freq="heavy" role="radio" aria-checked="false">Heavy</button>
+          </div>
+        </div>
+
+        <!-- Live DJ Transcripts Toggle -->
+        <div class="setting-block setting-row">
+          <div>
+            <div class="setting-title">Live DJ Transcripts</div>
+            <div class="setting-desc">Show spoken DJ lines &amp; idents while on mic</div>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="toggle-transcripts" />
+            <span class="switch-track"></span>
+          </label>
+        </div>
+
+        <!-- Last.fm Scrobbling -->
+        <div class="setting-block">
+          <div class="setting-header">
+            <div class="setting-title-row">
+              <span class="setting-title">Last.fm Scrobbling</span>
+              <span class="lfm-status-badge" id="lfm-status-badge">Not configured</span>
+            </div>
+            <span class="setting-desc">
+              Live Now Playing &amp; scrobbling at 50% or 4 min (music tracks only — never DJ breaks). Stored privately in your browser's localStorage.
+            </span>
+          </div>
+
+          <div class="field-group">
+            <label for="lfm-api-key">API Key</label>
+            <input type="text" id="lfm-api-key" class="text-input mono" placeholder="Your Last.fm API Key" autocomplete="off" spellcheck="false" />
+          </div>
+
+          <div class="field-group">
+            <label for="lfm-api-secret">Shared Secret</label>
+            <input type="password" id="lfm-api-secret" class="text-input mono" placeholder="Your Last.fm Shared Secret" autocomplete="off" spellcheck="false" />
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="action-btn action-btn-primary" id="btn-lfm-connect">Save &amp; Connect Last.fm</button>
+            <button type="button" class="action-btn" id="btn-lfm-disconnect" hidden>Disconnect</button>
+            <button type="button" class="action-btn action-btn-danger" id="btn-lfm-clear" hidden>Clear Keys</button>
+          </div>
+
+          <div class="setting-row sub-toggle" id="lfm-enabled-row" hidden>
+            <span class="setting-desc">Scrobbling active</span>
+            <label class="switch">
+              <input type="checkbox" id="toggle-lfm-enabled" checked />
+              <span class="switch-track"></span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Device Sync Link -->
+        <div class="setting-block">
+          <div class="setting-header">
+            <span class="setting-title">Sync iPhone ↔ Mac</span>
+            <span class="setting-desc">
+              Copies a private <code>#hash</code> link with your settings &amp; Last.fm session. Hash fragments stay on-device and are never sent to GitHub Pages.
+            </span>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="action-btn" id="btn-copy-sync">Copy Sync Link</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

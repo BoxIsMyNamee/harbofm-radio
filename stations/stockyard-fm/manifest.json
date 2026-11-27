@@ -1,0 +1,1828 @@
+{
+  "id": "stockyard-fm",
+  "name": "Stockyard FM",
+  "tagline": "With Harrison & Victoria",
+  "frequency": "94.7 FM",
+  "accent": "#E04F26",
+  "artwork": "stations/stockyard-fm/artwork-512.png",
+  "tracks": [
+    {
+      "id": "track-2501",
+      "code": "2501",
+      "artist": "!!!",
+      "title": "All U Writers",
+      "file": "stations/stockyard-fm/audio/tracks/2501-chk-chk-chk-all-u-writers.m4a",
+      "duration": 291.24,
+      "intros": [
+        "dj-intro-chk-chk-chk-all-u-writers-01"
+      ],
+      "outros": [
+        "dj-outro-chk-chk-chk-all-u-writers-01"
+      ]
+    },
+    {
+      "id": "track-2502",
+      "code": "2502",
+      "artist": "!!! ft. Meah Pace",
+      "title": "Off The Grid",
+      "file": "stations/stockyard-fm/audio/tracks/2502-chk-chk-chk-ft-meah-pace-off-the-grid.m4a",
+      "duration": 218.01,
+      "intros": [
+        "dj-intro-chk-chk-chk-ft-meah-pace-off-the-grid-01"
+      ],
+      "outros": [
+        "dj-outro-chk-chk-chk-ft-meah-pace-off-the-grid-01"
+      ]
+    },
+    {
+      "id": "track-2531",
+      "code": "2531",
+      "artist": "Alex Frankel",
+      "title": "Playa Rosa",
+      "file": "stations/stockyard-fm/audio/tracks/2531-alex-frankel-playa-rosa.m4a",
+      "duration": 229.82,
+      "intros": [
+        "dj-intro-alex-frankel-playa-rosa-01"
+      ],
+      "outros": [
+        "dj-outro-alex-frankel-playa-rosa-01"
+      ]
+    },
+    {
+      "id": "track-1902",
+      "code": "1902",
+      "artist": "ANOTR",
+      "title": "Paradise",
+      "file": "stations/stockyard-fm/audio/tracks/1902-anotr-paradise.m4a",
+      "duration": 234.75,
+      "intros": [
+        "dj-intro-anotr-paradise-01"
+      ],
+      "outros": [
+        "dj-outro-anotr-paradise-01"
+      ]
+    },
+    {
+      "id": "track-2506",
+      "code": "2506",
+      "artist": "Caribou",
+      "title": "Never Come Back",
+      "file": "stations/stockyard-fm/audio/tracks/2506-caribou-never-come-back.m4a",
+      "duration": 264.51,
+      "intros": [
+        "dj-intro-caribou-never-come-back-01"
+      ],
+      "outros": [
+        "dj-outro-caribou-never-come-back-01"
+      ]
+    },
+    {
+      "id": "track-2507",
+      "code": "2507",
+      "artist": "CMD/CTRL",
+      "title": "No Stress",
+      "file": "stations/stockyard-fm/audio/tracks/2507-cmd-ctrl-no-stress.m4a",
+      "duration": 207.08,
+      "intros": [
+        "dj-intro-cmd-ctrl-no-stress-01"
+      ],
+      "outros": [
+        "dj-outro-cmd-ctrl-no-stress-01"
+      ]
+    },
+    {
+      "id": "track-7096",
+      "code": "7096",
+      "artist": "Digitalism",
+      "title": "Space Invaders",
+      "file": "stations/stockyard-fm/audio/tracks/7096-digitalism-space-invaders.m4a",
+      "duration": 173.29,
+      "intros": [
+        "dj-intro-digitalism-space-invaders-01"
+      ],
+      "outros": [
+        "dj-outro-digitalism-space-invaders-01"
+      ]
+    },
+    {
+      "id": "track-2504",
+      "code": "2504",
+      "artist": "Elderbrook & Bob Moses",
+      "title": "Don't Make Me Call the Cops",
+      "file": "stations/stockyard-fm/audio/tracks/2504-elderbrook-and-bob-moses-don-t-make-me-call-the-cops.m4a",
+      "duration": 255.87,
+      "intros": [
+        "dj-intro-elderbrook-and-bob-moses-don-t-make-me-call-the-cops-01"
+      ],
+      "outros": [
+        "dj-outro-elderbrook-and-bob-moses-don-t-make-me-call-the-cops-01"
+      ]
+    },
+    {
+      "id": "track-2541",
+      "code": "2541",
+      "artist": "Favored Nations",
+      "title": "There is Only Us",
+      "file": "stations/stockyard-fm/audio/tracks/2541-favored-nations-there-is-only-us.m4a",
+      "duration": 264.79,
+      "intros": [
+        "dj-intro-favored-nations-there-is-only-us-01"
+      ],
+      "outros": [
+        "dj-outro-favored-nations-there-is-only-us-01"
+      ]
+    },
+    {
+      "id": "track-2543",
+      "code": "2543",
+      "artist": "Fcukers",
+      "title": "Only One",
+      "file": "stations/stockyard-fm/audio/tracks/2543-fcukers-only-one.m4a",
+      "duration": 144.49,
+      "intros": [
+        "dj-intro-fcukers-only-one-01",
+        "dj-intro-fcukers-only-one-02"
+      ],
+      "outros": [
+        "dj-outro-fcukers-only-one-01",
+        "dj-outro-fcukers-only-one-02"
+      ]
+    },
+    {
+      "id": "track-7026",
+      "code": "7026",
+      "artist": "Fischerspooner",
+      "title": "Emerge",
+      "file": "stations/stockyard-fm/audio/tracks/7026-fischerspooner-emerge.m4a",
+      "duration": 229.1,
+      "intros": [
+        "dj-intro-fischerspooner-emerge-01"
+      ],
+      "outros": [
+        "dj-outro-fischerspooner-emerge-01"
+      ]
+    },
+    {
+      "id": "track-2533",
+      "code": "2533",
+      "artist": "Fred Jesse",
+      "title": "Bring Me Down",
+      "file": "stations/stockyard-fm/audio/tracks/2533-fred-jesse-bring-me-down.m4a",
+      "duration": 198.74,
+      "intros": [
+        "dj-intro-fred-jesse-bring-me-down-01"
+      ],
+      "outros": [
+        "dj-outro-fred-jesse-bring-me-down-01"
+      ]
+    },
+    {
+      "id": "track-2550",
+      "code": "2550",
+      "artist": "GENER8ION & Yung Lean",
+      "title": "STORM I",
+      "file": "stations/stockyard-fm/audio/tracks/2550-gener8ion-and-yung-lean-storm-i.m4a",
+      "duration": 204.59,
+      "intros": [
+        "dj-intro-gener8ion-and-yung-lean-storm-i-01"
+      ],
+      "outros": [
+        "dj-outro-gener8ion-and-yung-lean-storm-i-01"
+      ]
+    },
+    {
+      "id": "track-2534",
+      "code": "2534",
+      "artist": "HEALTH",
+      "title": "Nightmare",
+      "file": "stations/stockyard-fm/audio/tracks/2534-health-nightmare.m4a",
+      "duration": 202.88,
+      "intros": [
+        "dj-intro-health-nightmare-01"
+      ],
+      "outros": [
+        "dj-outro-health-nightmare-01"
+      ]
+    },
+    {
+      "id": "track-2516",
+      "code": "2516",
+      "artist": "Holy Ghost!",
+      "title": "Soon",
+      "file": "stations/stockyard-fm/audio/tracks/2516-holy-ghost-soon.m4a",
+      "duration": 252.5,
+      "intros": [
+        "dj-intro-holy-ghost-soon-01"
+      ],
+      "outros": [
+        "dj-outro-holy-ghost-soon-01"
+      ]
+    },
+    {
+      "id": "track-2517",
+      "code": "2517",
+      "artist": "Hot Chip",
+      "title": "Hungry Child",
+      "file": "stations/stockyard-fm/audio/tracks/2517-hot-chip-hungry-child.m4a",
+      "duration": 205.01,
+      "intros": [
+        "dj-intro-hot-chip-hungry-child-01"
+      ],
+      "outros": [
+        "dj-outro-hot-chip-hungry-child-01"
+      ]
+    },
+    {
+      "id": "track-2555",
+      "code": "2555",
+      "artist": "Justice & Tame Impala",
+      "title": "One Night/All Night",
+      "file": "stations/stockyard-fm/audio/tracks/2555-justice-and-tame-impala-one-night-all-night.m4a",
+      "duration": 259.8,
+      "intros": [],
+      "outros": []
+    },
+    {
+      "id": "track-2554",
+      "code": "2554",
+      "artist": "Justice ft. RIMON",
+      "title": "Afterimage",
+      "file": "stations/stockyard-fm/audio/tracks/2554-justice-ft-rimon-afterimage.m4a",
+      "duration": 245.72,
+      "intros": [],
+      "outros": []
+    },
+    {
+      "id": "track-2520",
+      "code": "2520",
+      "artist": "Kitty Ca$h, Thundercat & James Fauntleroy",
+      "title": "Time Machine",
+      "file": "stations/stockyard-fm/audio/tracks/2520-kitty-cash-thundercat-and-james-fauntleroy-time-machine.m4a",
+      "duration": 246.06,
+      "intros": [
+        "dj-intro-kitty-cash-thundercat-and-james-fauntleroy-time-machine-01"
+      ],
+      "outros": [
+        "dj-outro-kitty-cash-thundercat-and-james-fauntleroy-time-machine-01"
+      ]
+    },
+    {
+      "id": "track-7030",
+      "code": "7030",
+      "artist": "LCD Soundsystem",
+      "title": "North American Scum",
+      "file": "stations/stockyard-fm/audio/tracks/7030-lcd-soundsystem-north-american-scum.m4a",
+      "duration": 308.12,
+      "intros": [
+        "dj-intro-lcd-soundsystem-north-american-scum-01"
+      ],
+      "outros": [
+        "dj-outro-lcd-soundsystem-north-american-scum-01"
+      ]
+    },
+    {
+      "id": "track-2542",
+      "code": "2542",
+      "artist": "Mount Kimbie",
+      "title": "Monroe",
+      "file": "stations/stockyard-fm/audio/tracks/2542-mount-kimbie-monroe.m4a",
+      "duration": 250.65,
+      "intros": [
+        "dj-intro-mount-kimbie-monroe-01"
+      ],
+      "outros": [
+        "dj-outro-mount-kimbie-monroe-01"
+      ]
+    },
+    {
+      "id": "track-2557",
+      "code": "2557",
+      "artist": "Måneskin",
+      "title": "I Wanna Be Your Slave",
+      "file": "stations/stockyard-fm/audio/tracks/2557-maneskin-i-wanna-be-your-slave.m4a",
+      "duration": 167.85,
+      "intros": [],
+      "outros": []
+    },
+    {
+      "id": "track-7095",
+      "code": "7095",
+      "artist": "Nation of Language",
+      "title": "Across That Fine Line",
+      "file": "stations/stockyard-fm/audio/tracks/7095-nation-of-language-across-that-fine-line.m4a",
+      "duration": 298.18,
+      "intros": [
+        "dj-intro-nation-of-language-across-that-fine-line-01"
+      ],
+      "outros": [
+        "dj-outro-nation-of-language-across-that-fine-line-01"
+      ]
+    },
+    {
+      "id": "track-2539",
+      "code": "2539",
+      "artist": "NEIL FRANCES",
+      "title": "You Move Me",
+      "file": "stations/stockyard-fm/audio/tracks/2539-neil-frances-you-move-me.m4a",
+      "duration": 242.05,
+      "intros": [
+        "dj-intro-neil-frances-you-move-me-01",
+        "dj-intro-neil-frances-you-move-me-02"
+      ],
+      "outros": [
+        "dj-outro-neil-frances-you-move-me-01",
+        "dj-outro-neil-frances-you-move-me-02"
+      ]
+    },
+    {
+      "id": "track-2556",
+      "code": "2556",
+      "artist": "Overmono",
+      "title": "Good Lies",
+      "file": "stations/stockyard-fm/audio/tracks/2556-overmono-good-lies.m4a",
+      "duration": 161.51,
+      "intros": [],
+      "outros": []
+    },
+    {
+      "id": "track-7146",
+      "code": "7146",
+      "artist": "Overmono & Kindora",
+      "title": "Even Angels Ghost",
+      "file": "stations/stockyard-fm/audio/tracks/7146-overmono-and-kindora-even-angels-ghost.m4a",
+      "duration": 260.99,
+      "intros": [],
+      "outros": []
+    },
+    {
+      "id": "track-7048",
+      "code": "7048",
+      "artist": "PinkPantheress",
+      "title": "Illegal",
+      "file": "stations/stockyard-fm/audio/tracks/7048-pinkpantheress-illegal.m4a",
+      "duration": 150.08,
+      "intros": [
+        "dj-intro-pinkpantheress-illegal-01"
+      ],
+      "outros": [
+        "dj-outro-pinkpantheress-illegal-01"
+      ]
+    },
+    {
+      "id": "track-2552",
+      "code": "2552",
+      "artist": "Psychic Mirrors",
+      "title": "French Dip",
+      "file": "stations/stockyard-fm/audio/tracks/2552-psychic-mirrors-french-dip.m4a",
+      "duration": 228.89,
+      "intros": [],
+      "outros": []
+    },
+    {
+      "id": "track-7092",
+      "code": "7092",
+      "artist": "Róisín Murphy",
+      "title": "Overpowered",
+      "file": "stations/stockyard-fm/audio/tracks/7092-roisin-murphy-overpowered.m4a",
+      "duration": 281.51,
+      "intros": [
+        "dj-intro-roisin-murphy-overpowered-01"
+      ],
+      "outros": [
+        "dj-outro-roisin-murphy-overpowered-01"
+      ]
+    },
+    {
+      "id": "track-2540",
+      "code": "2540",
+      "artist": "Shygirl, Empress Of & Kingdom",
+      "title": "4EVA",
+      "file": "stations/stockyard-fm/audio/tracks/2540-shygirl-empress-of-and-kingdom-4eva.m4a",
+      "duration": 137.58,
+      "intros": [
+        "dj-intro-shygirl-empress-of-and-kingdom-4eva-01",
+        "dj-intro-shygirl-empress-of-and-kingdom-4eva-02"
+      ],
+      "outros": [
+        "dj-outro-shygirl-empress-of-and-kingdom-4eva-01",
+        "dj-outro-shygirl-empress-of-and-kingdom-4eva-02"
+      ]
+    },
+    {
+      "id": "track-2526",
+      "code": "2526",
+      "artist": "Slayyyter",
+      "title": "INTERNET $TAR",
+      "file": "stations/stockyard-fm/audio/tracks/2526-slayyyter-internet-star.m4a",
+      "duration": 200.0,
+      "intros": [
+        "dj-intro-slayyyter-internet-star-01"
+      ],
+      "outros": [
+        "dj-outro-slayyyter-internet-star-01"
+      ]
+    },
+    {
+      "id": "track-2537",
+      "code": "2537",
+      "artist": "The Dare",
+      "title": "Interesting",
+      "file": "stations/stockyard-fm/audio/tracks/2537-the-dare-interesting.m4a",
+      "duration": 201.28,
+      "intros": [
+        "dj-intro-the-dare-interesting-01",
+        "dj-intro-the-dare-interesting-02",
+        "dj-intro-the-dare-interesting-03"
+      ],
+      "outros": [
+        "dj-outro-the-dare-interesting-01",
+        "dj-outro-the-dare-interesting-02",
+        "dj-outro-the-dare-interesting-03"
+      ]
+    },
+    {
+      "id": "track-2527",
+      "code": "2527",
+      "artist": "Tommy Richman",
+      "title": "Million Dollar Baby",
+      "file": "stations/stockyard-fm/audio/tracks/2527-tommy-richman-million-dollar-baby.m4a",
+      "duration": 154.97,
+      "intros": [
+        "dj-intro-tommy-richman-million-dollar-baby-01"
+      ],
+      "outros": [
+        "dj-outro-tommy-richman-million-dollar-baby-01"
+      ]
+    },
+    {
+      "id": "track-2551",
+      "code": "2551",
+      "artist": "underscores",
+      "title": "Do It",
+      "file": "stations/stockyard-fm/audio/tracks/2551-underscores-do-it.m4a",
+      "duration": 205.7,
+      "intros": [
+        "dj-intro-underscores-do-it-01"
+      ],
+      "outros": [
+        "dj-outro-underscores-do-it-01"
+      ]
+    },
+    {
+      "id": "track-7097",
+      "code": "7097",
+      "artist": "Wet Leg",
+      "title": "Mangetout (The Dare Remix)",
+      "file": "stations/stockyard-fm/audio/tracks/7097-wet-leg-mangetout-the-dare-remix.m4a",
+      "duration": 185.77,
+      "intros": [
+        "dj-intro-wet-leg-mangetout-the-dare-remix-01"
+      ],
+      "outros": [
+        "dj-outro-wet-leg-mangetout-the-dare-remix-01"
+      ]
+    },
+    {
+      "id": "track-2528",
+      "code": "2528",
+      "artist": "WhoMadeWho & Rampa",
+      "title": "Abu Simbel",
+      "file": "stations/stockyard-fm/audio/tracks/2528-whomadewho-and-rampa-abu-simbel.m4a",
+      "duration": 262.34,
+      "intros": [
+        "dj-intro-whomadewho-and-rampa-abu-simbel-01"
+      ],
+      "outros": [
+        "dj-outro-whomadewho-and-rampa-abu-simbel-01"
+      ]
+    },
+    {
+      "id": "track-2530",
+      "code": "2530",
+      "artist": "Zimmer90",
+      "title": "What Love Is",
+      "file": "stations/stockyard-fm/audio/tracks/2530-zimmer90-what-love-is.m4a",
+      "duration": 218.03,
+      "intros": [],
+      "outros": [
+        "dj-outro-zimmer90-what-love-is-01"
+      ]
+    }
+  ],
+  "dj": {
+    "welcomes": [
+      {
+        "id": "dj-intro-23",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-23.m4a",
+        "duration": 8.71,
+        "label": "Harrison & Victoria",
+        "transcript": "I'm Victoria, here with Harrison, and you're listening to Stockyard FM. The only station where the party's non-stop. And I get to play whatever the fuck I want. 24-7."
+      },
+      {
+        "id": "dj-intro-24",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-24.m4a",
+        "duration": 7.29,
+        "label": "Harrison & Victoria",
+        "transcript": "It's time to dance, sweat, fuck, and forget. Pop something and let's get the energy correct, boys and girls. This is DotGarda Fam."
+      },
+      {
+        "id": "dj-intro-25",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-25.m4a",
+        "duration": 7.33,
+        "label": "Harrison & Victoria",
+        "transcript": "Hey, girls, it's me, DJ Victoria. And I'm DJ Harrison. Built up a sweat and closed down those ocean beach clubs, this is Tocquatapham."
+      },
+      {
+        "id": "dj-intro-26",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-26.m4a",
+        "duration": 7.19,
+        "label": "Harrison & Victoria",
+        "transcript": "What's good party animals? This is Harrison. And I'm Victoria, playing you the best party music in Vice City. You're listening to Stockyard FM."
+      },
+      {
+        "id": "dj-intro-27",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-27.m4a",
+        "duration": 8.87,
+        "label": "Harrison & Victoria",
+        "transcript": "What's Up Vice City? It's Victoria playing you the best alternative pop from across the world and state side. It's your American boy Harrison and you're vibing to Stockyard FM."
+      },
+      {
+        "id": "dj-intro-28",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-28.m4a",
+        "duration": 9.91,
+        "label": "Harrison & Victoria",
+        "transcript": "Sex, drugs and electric lash. This is Stockyard FM. All of my favourite things in one place. I'm Victoria and that was Harrison. Keep it locked right here on Stockyard FM."
+      },
+      {
+        "id": "dj-intro-29",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-29.m4a",
+        "duration": 7.69,
+        "label": "Harrison & Victoria",
+        "transcript": "If you're starting to come down from the night before... Then Stockyard FM is here to give you a dose. I'm Harrison. And I'm Victoria. Let's keep the party going!"
+      },
+      {
+        "id": "dj-intro-30",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-30.m4a",
+        "duration": 9.49,
+        "label": "Harrison & Victoria",
+        "transcript": "My name is Victoria and I'm really glad to meet you. She comes highly recommended. And I'm Harrison. Are you ready to party? Oh, I am. Let's turn up the tunes and take it there. This is Stockada fan."
+      },
+      {
+        "id": "dj-intro-31",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-31.m4a",
+        "duration": 7.27,
+        "label": "Harrison & Victoria",
+        "transcript": "Welcome to Stockyard FM, the only station worth being awake for. I'm Harrison, that's Victoria, and you're entering the Fab Zone."
+      },
+      {
+        "id": "dj-intro-32",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-32.m4a",
+        "duration": 9.93,
+        "label": "Harrison & Victoria",
+        "transcript": "Welcome to Stockyard FM, the only place where you can dance your tits off. Let's get the drinks flowing, the lights glowing, and the music blowing, because it's about to get mental up in this bitch."
+      }
+    ],
+    "genericIntros": [
+      {
+        "id": "dj-intro-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-01.m4a",
+        "duration": 1.21,
+        "label": "Stockyard FM DJ",
+        "transcript": "Let's see what this one does."
+      },
+      {
+        "id": "dj-intro-02",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-02.m4a",
+        "duration": 1.93,
+        "label": "Stockyard FM DJ",
+        "transcript": "Yeah, go ahead and turn this one up a bit."
+      },
+      {
+        "id": "dj-intro-03",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-03.m4a",
+        "duration": 1.75,
+        "label": "Stockyard FM DJ",
+        "transcript": "Take a second with this next one."
+      },
+      {
+        "id": "dj-intro-04",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-04.m4a",
+        "duration": 1.85,
+        "label": "Stockyard FM DJ",
+        "transcript": "Don't overthink this one. Just listen."
+      },
+      {
+        "id": "dj-intro-05",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-05.m4a",
+        "duration": 3.63,
+        "label": "Stockyard FM DJ",
+        "transcript": "This next one, impossible to act normal too. Go ahead and try."
+      },
+      {
+        "id": "dj-intro-06",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-06.m4a",
+        "duration": 3.87,
+        "label": "Stockyard FM DJ",
+        "transcript": "If your volume's already maxed out, just go ahead and break the knob for this next one."
+      },
+      {
+        "id": "dj-intro-07",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-07.m4a",
+        "duration": 2.69,
+        "label": "Stockyard FM DJ",
+        "transcript": "Don't blame me for what happens after this next song plays."
+      },
+      {
+        "id": "dj-intro-08",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-08.m4a",
+        "duration": 4.39,
+        "label": "Stockyard FM DJ",
+        "transcript": "Whew, this song just makes me want to rip my shirt off. You want... Is that a dare?"
+      },
+      {
+        "id": "dj-intro-09",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-09.m4a",
+        "duration": 8.01,
+        "label": "Stockyard FM DJ",
+        "transcript": "I love the electronic genre. It evokes so many feelings. Love, hate, party, rage. Stockyard FM is where you go to feel it all."
+      },
+      {
+        "id": "dj-intro-10",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-10.m4a",
+        "duration": 10.59,
+        "label": "Stockyard FM DJ",
+        "transcript": "If you're feeling some kind of hurt, now's the time to shake it off. And dare I say, shake that ass, because we're about to bring the energy. This is Tokyo Artham playing the best in electronic and indie music."
+      },
+      {
+        "id": "dj-intro-11",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-11.m4a",
+        "duration": 6.71,
+        "label": "Stockyard FM DJ",
+        "transcript": "Turn it on and let it turn you on, because this next song fucks. I love how real you are. Now let's fuck the club up."
+      },
+      {
+        "id": "dj-intro-12",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-12.m4a",
+        "duration": 9.15,
+        "label": "Stockyard FM DJ",
+        "transcript": "I'm not the most religious, but this has to be what heaven feels like. I mean, if you're going to get baptised, may as well be with hot bodies and people drenched in sweat, right? Hey, man."
+      },
+      {
+        "id": "dj-intro-13",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-13.m4a",
+        "duration": 8.47,
+        "label": "Stockyard FM DJ",
+        "transcript": "Every time I listen to this type of music, I feel like I'm getting bludgeoned to death by dopamine. I not fucking love it. Nobody to drug, right? Well, I don't know about that."
+      },
+      {
+        "id": "dj-intro-14",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-14.m4a",
+        "duration": 7.01,
+        "label": "Stockyard FM DJ",
+        "transcript": "Ladies and gentlemen boys and girls are you ready to get your soon to be hangover on chase your pal Pron downward vodka and this next banger"
+      },
+      {
+        "id": "dj-intro-15",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-15.m4a",
+        "duration": 13.05,
+        "label": "Stockyard FM DJ",
+        "transcript": "Oh my god, I'm obsessed with this one. Literally stalking it. Like behind corners and stuff. Like I'm in the car, a block over wearing sunglasses and peeping it with binoculars type shit. Okay, detective. You're always wearing the sunglasses though. Truth."
+      },
+      {
+        "id": "dj-intro-16",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-16.m4a",
+        "duration": 12.57,
+        "label": "Stockyard FM DJ",
+        "transcript": "Do you ever do edibles and just stare at the art walls in the Stockyard District for a few hours? Mmm, no. All those tourists taking photos makes me paranoid. That's a good point. Hey, if you're out there tripping right now, here's something to take the edge off."
+      },
+      {
+        "id": "dj-intro-17",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-17.m4a",
+        "duration": 5.79,
+        "label": "Stockyard FM DJ",
+        "transcript": "Break out the blow Vice City and get ready for the show. Heavy hitting Electropunk and indie is coming your way right now."
+      },
+      {
+        "id": "dj-intro-18",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-18.m4a",
+        "duration": 6.53,
+        "label": "Stockyard FM DJ",
+        "transcript": "Welcome welcome posi people, get that energy up, get that volume up, and get your dicks up, because this next song can get it."
+      },
+      {
+        "id": "dj-intro-19",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-19.m4a",
+        "duration": 8.53,
+        "label": "Stockyard FM DJ",
+        "transcript": "Fuck the club, we're bringing the club to you. From Vaseia Ticapri to Vice City and Ocean Beach, we're playing the world's best dance punk and electronic music."
+      },
+      {
+        "id": "dj-intro-20",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-20.m4a",
+        "duration": 6.93,
+        "label": "Stockyard FM DJ",
+        "transcript": "You've gotta make your ears, please, you know what I'm saying? That's how you know the music's working. Totally. We're bringing more energy than any other station in Vice City."
+      },
+      {
+        "id": "dj-intro-21",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-21.m4a",
+        "duration": 8.67,
+        "label": "Stockyard FM DJ",
+        "transcript": "This is the type of shit I'm listening to even when I'm asleep. Same babes, but that's not what we're doing here. So everybody get the fuck up for this one. Let's look in. What she said."
+      },
+      {
+        "id": "dj-intro-22",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-22.m4a",
+        "duration": 8.49,
+        "label": "Stockyard FM DJ",
+        "transcript": "Hey, do you know what time it is? Dunno. It's whatever time you want it to be babes. Sick. Cause it's about to be lose your shit a clock here. At Stockyard FM with this next song."
+      }
+    ],
+    "genericOutros": [
+      {
+        "id": "dj-outro-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-01.m4a",
+        "duration": 1.83,
+        "label": "Stockyard FM DJ",
+        "transcript": "Whoo, that would change the room a little."
+      },
+      {
+        "id": "dj-outro-02",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-02.m4a",
+        "duration": 1.89,
+        "label": "Stockyard FM DJ",
+        "transcript": "Someone's definitely gonna run that one back."
+      },
+      {
+        "id": "dj-outro-03",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-03.m4a",
+        "duration": 2.65,
+        "label": "Stockyard FM DJ",
+        "transcript": "Alright, let's keep it moving after that last one."
+      },
+      {
+        "id": "dj-outro-04",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-04.m4a",
+        "duration": 1.59,
+        "label": "Stockyard FM DJ",
+        "transcript": "Just can't skip a song like that."
+      },
+      {
+        "id": "dj-outro-05",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-05.m4a",
+        "duration": 2.75,
+        "label": "Stockyard FM DJ",
+        "transcript": "If you weren't in the mood five minutes ago, you sure are now."
+      },
+      {
+        "id": "dj-outro-06",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-06.m4a",
+        "duration": 17.21,
+        "label": "Stockyard FM DJ",
+        "transcript": "That was a banger of a track. You're here listening to the best in electronic and dance music on Stockyard FM. Harrison, I don't think I can dance anymore. My feet hurt. No, no, you can do it. I believe in you. We've got us at a good example for the people. Okay. Let me grab my heels. Alright, let me put my pants back on."
+      },
+      {
+        "id": "dj-outro-07",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-07.m4a",
+        "duration": 12.23,
+        "label": "Stockyard FM DJ",
+        "transcript": "Another block of electronic hits here on Stockyard FM, the only place where I get to do whatever I want and no one cares. Because I'll probably be right there with you doing something even more insane. This is Stockyard FM where the party never ends."
+      },
+      {
+        "id": "dj-outro-08",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-08.m4a",
+        "duration": 9.01,
+        "label": "Stockyard FM DJ",
+        "transcript": "Another song I live for. I know we say we love all these songs but we really fucking do. Seriously, find one you don't like, for each one I'll give you a dollar. I'm gonna be broke forever."
+      },
+      {
+        "id": "dj-outro-09",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-09.m4a",
+        "duration": 6.53,
+        "label": "Stockyard FM DJ",
+        "transcript": "Alright, pause. I need a drink after that one. That one rocked my world. Party Anthem after Party Anthem on Stockyard FM."
+      },
+      {
+        "id": "dj-outro-10",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-10.m4a",
+        "duration": 10.59,
+        "label": "Stockyard FM DJ",
+        "transcript": "This is Harrison here with your girl Victoria. I haven't slept in days. I woke up in Port Gellhorn for some reason, and I think I'm starting to lose my shit. Fight through it bitch. Sleep is for the dead."
+      },
+      {
+        "id": "dj-outro-11",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-11.m4a",
+        "duration": 11.29,
+        "label": "Stockyard FM DJ",
+        "transcript": "The records are spinning until the room starts spinning. We're going off the rails here on Stockyard FM, the only place where the party never ends. That track was another of my faves. Can't wait to say the same about whatever Harrison plays next."
+      },
+      {
+        "id": "dj-outro-12",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-12.m4a",
+        "duration": 11.95,
+        "label": "Stockyard FM DJ",
+        "transcript": "Your girl Victoria here and I've got control of the tunes today. Harrison is recovering from the Carrie last night so he is indisposed. Let's keep the momentum here on Stockyard FM, playing you the best that the electronic world has to offer."
+      },
+      {
+        "id": "dj-outro-13",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-13.m4a",
+        "duration": 9.83,
+        "label": "Stockyard FM DJ",
+        "transcript": "The electronic is chronic here at Stock Art FM. We're giving you the best in Electropunk and Electropop. For real, the energy is electric and I need more! Give me more!"
+      },
+      {
+        "id": "dj-outro-14",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-14.m4a",
+        "duration": 7.81,
+        "label": "Stockyard FM DJ",
+        "transcript": "I fucking love that song."
+      },
+      {
+        "id": "dj-outro-15",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-15.m4a",
+        "duration": 6.79,
+        "label": "Stockyard FM DJ",
+        "transcript": "Did you know that somewhere out there right now, there are people like us partying to this song? Uh, yeah, the party's worldwide on Stockada fam."
+      },
+      {
+        "id": "dj-outro-16",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-16.m4a",
+        "duration": 8.23,
+        "label": "Stockyard FM DJ",
+        "transcript": "Another song that begs the question, where's the motherfucking party tonight? Seriously everyone, where is it? Someone drop the Addy so Harrison and I can pull up."
+      },
+      {
+        "id": "dj-outro-17",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-17.m4a",
+        "duration": 8.65,
+        "label": "Stockyard FM DJ",
+        "transcript": "I don't care where I'm at or what I'm doing, I always feel like I'm the most alive anytime that song comes on. I was literally about to say the exact same thing, like, for Batum."
+      }
+    ],
+    "idents": [
+      {
+        "id": "ident-01",
+        "file": "stations/stockyard-fm/audio/dj/ident-01.m4a",
+        "duration": 10.86,
+        "label": "Station Ident",
+        "transcript": "Okay, Stockyard FM. Stockyard FM. Until the sun comes out."
+      },
+      {
+        "id": "ident-02",
+        "file": "stations/stockyard-fm/audio/dj/ident-02.m4a",
+        "duration": 14.85,
+        "label": "Station Ident",
+        "transcript": "Sex, Jags, Electronic Funk They just get in love This is Stockyard FM With Victoria and Harrison Cool"
+      },
+      {
+        "id": "ident-03",
+        "file": "stations/stockyard-fm/audio/dj/ident-03.m4a",
+        "duration": 15.02,
+        "label": "Station Ident",
+        "transcript": "Party never ends The party never ends This is my lifestyle On Stockyard of Em"
+      },
+      {
+        "id": "ident-04",
+        "file": "stations/stockyard-fm/audio/dj/ident-04.m4a",
+        "duration": 12.07,
+        "label": "Station Ident",
+        "transcript": "Messy, loud, sexy, sweaty This is Stockyard FM With Harrison in Victoria"
+      },
+      {
+        "id": "ident-05",
+        "file": "stations/stockyard-fm/audio/dj/ident-05.m4a",
+        "duration": 14.02,
+        "label": "Station Ident",
+        "transcript": "One, Two, Three Nikes you forgot Never regret Start on stock, care enough, um"
+      },
+      {
+        "id": "ident-06",
+        "file": "stations/stockyard-fm/audio/dj/ident-06.m4a",
+        "duration": 12.12,
+        "label": "Station Ident",
+        "transcript": "Dachshunds Darkyard of fun Rise up for special pluck Music That facts"
+      },
+      {
+        "id": "ident-07",
+        "file": "stations/stockyard-fm/audio/dj/ident-07.m4a",
+        "duration": 9.37,
+        "label": "Station Ident",
+        "transcript": "Electronic and dance music at its finest This is Stockyard of M"
+      },
+      {
+        "id": "ident-08",
+        "file": "stations/stockyard-fm/audio/dj/ident-08.m4a",
+        "duration": 12.76,
+        "label": "Station Ident",
+        "transcript": "Home for electronic dance and fizzingers And endless nights Stocker FM"
+      },
+      {
+        "id": "ident-09",
+        "file": "stations/stockyard-fm/audio/dj/ident-09.m4a",
+        "duration": 9.41,
+        "label": "Station Ident",
+        "transcript": "If you like to party, your love's got to come with Harrison and Victoria"
+      },
+      {
+        "id": "ident-10",
+        "file": "stations/stockyard-fm/audio/dj/ident-10.m4a",
+        "duration": 11.5,
+        "label": "Station Ident",
+        "transcript": "Believe it all out on the dance floor This is Stockyard FM"
+      },
+      {
+        "id": "ident-11",
+        "file": "stations/stockyard-fm/audio/dj/ident-11.m4a",
+        "duration": 13.57,
+        "label": "Station Ident",
+        "transcript": "This is Victoria, this is Harrison, Victoria and Harrison, bringing you the bangers on Stockyard off end."
+      },
+      {
+        "id": "ident-12",
+        "file": "stations/stockyard-fm/audio/dj/ident-12.m4a",
+        "duration": 12.52,
+        "label": "Station Ident",
+        "transcript": "Keep it locked. You're listening to Stockyard FM. The best fucking party in they city."
+      },
+      {
+        "id": "ident-13",
+        "file": "stations/stockyard-fm/audio/dj/ident-13.m4a",
+        "duration": 14.49,
+        "label": "Station Ident",
+        "transcript": "Dance till you drop And some haughty house to resuscitate you Clear This is Stockyard FM"
+      },
+      {
+        "id": "ident-14",
+        "file": "stations/stockyard-fm/audio/dj/ident-14.m4a",
+        "duration": 8.81,
+        "label": "Station Ident",
+        "transcript": "This is Stockyard FM. Where the club rats go to get the chutter."
+      },
+      {
+        "id": "ident-15",
+        "file": "stations/stockyard-fm/audio/dj/ident-15.m4a",
+        "duration": 16.7,
+        "label": "Station Ident",
+        "transcript": "Hit the club, hit the afters, but never hit a wall. Stock out of fans day's life."
+      },
+      {
+        "id": "ident-16",
+        "file": "stations/stockyard-fm/audio/dj/ident-16.m4a",
+        "duration": 10.15,
+        "label": "Station Ident",
+        "transcript": "The sound of a city's underground It's dark yet, have fun"
+      },
+      {
+        "id": "ident-17",
+        "file": "stations/stockyard-fm/audio/dj/ident-17.m4a",
+        "duration": 10.92,
+        "label": "Station Ident",
+        "transcript": "We don't fuck around and go all in This is Darkyard Assan"
+      },
+      {
+        "id": "ident-18",
+        "file": "stations/stockyard-fm/audio/dj/ident-18.m4a",
+        "duration": 19.5,
+        "label": "Station Ident",
+        "transcript": "Do your drugs in the bathroom? Like sweat off a stranger? Watch the sunrise. Repeat. This is your endless party on Stockyard FM."
+      },
+      {
+        "id": "ident-19",
+        "file": "stations/stockyard-fm/audio/dj/ident-19.m4a",
+        "duration": 10.75,
+        "label": "Station Ident",
+        "transcript": "The only station that keeps you moving is Stockyard FM."
+      },
+      {
+        "id": "ident-20",
+        "file": "stations/stockyard-fm/audio/dj/ident-20.m4a",
+        "duration": 10.13,
+        "label": "Station Ident",
+        "transcript": "Stalkyard of fun Your home for club hits And bad decisions"
+      },
+      {
+        "id": "ident-21",
+        "file": "stations/stockyard-fm/audio/dj/ident-21.m4a",
+        "duration": 13.91,
+        "label": "Station Ident",
+        "transcript": "Stockyard up fun. Leonidas number one station for electric pop and dance punk. Where's the molly?"
+      },
+      {
+        "id": "ident-22",
+        "file": "stations/stockyard-fm/audio/dj/ident-22.m4a",
+        "duration": 15.66,
+        "label": "Station Ident",
+        "transcript": "Last year was the hottest recorded ear in human history. Thanks to Saka Dafan, we unite as number one station for the hottest dance music."
+      },
+      {
+        "id": "ident-23",
+        "file": "stations/stockyard-fm/audio/dj/ident-23.m4a",
+        "duration": 14.36,
+        "label": "Station Ident",
+        "transcript": "This is Stockyard FM. Make the dance for your bitch. Vase City is number one party."
+      },
+      {
+        "id": "ident-24",
+        "file": "stations/stockyard-fm/audio/dj/ident-24.m4a",
+        "duration": 14.44,
+        "label": "Station Ident",
+        "transcript": "Where your night starts and everyone's Stockyard are fun"
+      },
+      {
+        "id": "ident-25",
+        "file": "stations/stockyard-fm/audio/dj/ident-25.m4a",
+        "duration": 13.06,
+        "label": "Station Ident",
+        "transcript": "Get your fat ass off the couch and dance until you're hot again. This is Stockyard FM."
+      },
+      {
+        "id": "ident-26",
+        "file": "stations/stockyard-fm/audio/dj/ident-26.m4a",
+        "duration": 9.98,
+        "label": "Station Ident",
+        "transcript": "Come party with Harrison in Victoria Only on Stockyard of fun"
+      },
+      {
+        "id": "ident-27",
+        "file": "stations/stockyard-fm/audio/dj/ident-27.m4a",
+        "duration": 10.99,
+        "label": "Station Ident",
+        "transcript": "Stock out our fun For the daddies and the baddies"
+      }
+    ],
+    "timeLines": [
+      {
+        "id": "dj-line-001",
+        "file": "stations/stockyard-fm/audio/dj/dj-line-001.m4a",
+        "duration": 5.41,
+        "label": "Stockyard FM DJ",
+        "transcript": "When the weather is this good, the only thing you can do is rage. We're keeping the party turn on Stockyard FM.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-002",
+        "file": "stations/stockyard-fm/audio/dj/dj-line-002.m4a",
+        "duration": 4.91,
+        "label": "Stockyard FM DJ",
+        "transcript": "It's raining outside and it's sweaty here on the dance floor. It's all the same at Stockyard FM.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-003",
+        "file": "stations/stockyard-fm/audio/dj/dj-line-003.m4a",
+        "duration": 9.27,
+        "label": "Stockyard FM DJ",
+        "transcript": "Good evening Vice City, this is a City of Sin. So it's time to pour up the shots, the drugs, and the dance moves. The party is just getting started tonight here on Stockyard FM.",
+        "timeOfDay": "evening"
+      },
+      {
+        "id": "dj-line-004",
+        "file": "stations/stockyard-fm/audio/dj/dj-line-004.m4a",
+        "duration": 8.19,
+        "label": "Stockyard FM DJ",
+        "transcript": "Good afternoon people, I'm sure it's morning for many of you. Wake your ass up, let's fucking boogie. You're here with Stockyard FM, the best place for electronic and dance music.",
+        "timeOfDay": "afternoon"
+      },
+      {
+        "id": "dj-line-005",
+        "file": "stations/stockyard-fm/audio/dj/dj-line-005.m4a",
+        "duration": 5.73,
+        "label": "Stockyard FM DJ",
+        "transcript": "Did you guys sleep? Neither did I. Let's keep this thing going. You're listening to Stockyard FM.",
+        "timeOfDay": "morning"
+      },
+      {
+        "id": "dj-line-006",
+        "file": "stations/stockyard-fm/audio/dj/dj-line-006.m4a",
+        "duration": 4.69,
+        "label": "Stockyard FM DJ",
+        "transcript": "When the weather is this ugly, I just look for where the hot people are and they're usually here listening to Stockyard FM.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-007",
+        "file": "stations/stockyard-fm/audio/dj/dj-line-007.m4a",
+        "duration": 5.19,
+        "label": "Stockyard FM DJ",
+        "transcript": "Holy hell, Leonida! It's absolutely gorgeous out right now. Get to partying, lovelies!",
+        "timeOfDay": "day"
+      },
+      {
+        "id": "dj-line-008",
+        "file": "stations/stockyard-fm/audio/dj/dj-line-008.m4a",
+        "duration": 4.47,
+        "label": "Stockyard FM DJ",
+        "transcript": "Whip out the berserker baby. It's time for an afternoon Joel. A bump could look you up too.",
+        "timeOfDay": "afternoon"
+      },
+      {
+        "id": "dj-line-009",
+        "file": "stations/stockyard-fm/audio/dj/dj-line-009.m4a",
+        "duration": 11.43,
+        "label": "Stockyard FM DJ",
+        "transcript": "Good evening all you bitches out there, girls, the night is upon us. That's right, and we're spending all night long. So stop caring about what your ex is doing tonight, and let's get lit on stock motherfucking yard FM.",
+        "timeOfDay": "evening"
+      },
+      {
+        "id": "dj-line-010",
+        "file": "stations/stockyard-fm/audio/dj/dj-line-010.m4a",
+        "duration": 4.43,
+        "label": "Stockyard FM DJ",
+        "transcript": "shitty weather calls for great tunes, so let's keep the party going on Stockyard FM.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-011",
+        "file": "stations/stockyard-fm/audio/dj/dj-line-011.m4a",
+        "duration": 6.35,
+        "label": "Stockyard FM DJ",
+        "transcript": "Alright, happy afternoon. I know you're tired, probably hung over, but pick your heads up because we've got a whole lot more music coming.",
+        "timeOfDay": "afternoon"
+      },
+      {
+        "id": "dj-line-012",
+        "file": "stations/stockyard-fm/audio/dj/dj-line-012.m4a",
+        "duration": 6.89,
+        "label": "Stockyard FM DJ",
+        "transcript": "Hot weather, hot tunes. We're dancing hard and feeling alright here on Stockyard FM, the place for your favourite electronic and dance hits.",
+        "timeOfDay": "day"
+      },
+      {
+        "id": "dj-line-013",
+        "file": "stations/stockyard-fm/audio/dj/dj-line-013.m4a",
+        "duration": 7.35,
+        "label": "Stockyard FM DJ",
+        "transcript": "Good evening Vice City, the sun's going down, but the club is going up. Grab a cigarette, grab a drink, let's move here on Stockyard FM.",
+        "timeOfDay": "evening"
+      },
+      {
+        "id": "dj-line-014",
+        "file": "stations/stockyard-fm/audio/dj/dj-line-014.m4a",
+        "duration": 7.07,
+        "label": "Stockyard FM DJ",
+        "transcript": "You don't wear a shirt in the club, so why wear one in the sun? It's a beautiful day out there, show some skin, and keep partying here on Stockyard FM.",
+        "timeOfDay": "day"
+      },
+      {
+        "id": "dj-line-015",
+        "file": "stations/stockyard-fm/audio/dj/dj-line-015.m4a",
+        "duration": 7.45,
+        "label": "Stockyard FM DJ",
+        "transcript": "Whether you're just waking up or haven't gone to sleep, this is the place to be. You're listening to the home for dance punk and indie sleaze. Stockyard FM.",
+        "timeOfDay": "morning"
+      },
+      {
+        "id": "dj-line-016",
+        "file": "stations/stockyard-fm/audio/dj/dj-line-016.m4a",
+        "duration": 6.97,
+        "label": "Stockyard FM DJ",
+        "transcript": "Wake your ass up, it's time for the next party. You're starting your day with a bang on Stockyard FM, the best place for indie pop and dance punk.",
+        "timeOfDay": "morning"
+      },
+      {
+        "id": "dj-line-017",
+        "file": "stations/stockyard-fm/audio/dj/dj-line-017.m4a",
+        "duration": 7.57,
+        "label": "Stockyard FM DJ",
+        "transcript": "The sun is dropping soon, but the beat is dropping now. This is Stockyard FM running you another block of electronic and dance music. Let's go.",
+        "timeOfDay": "evening"
+      },
+      {
+        "id": "dj-line-018",
+        "file": "stations/stockyard-fm/audio/dj/dj-line-018.m4a",
+        "duration": 4.79,
+        "label": "Stockyard FM DJ",
+        "transcript": "The weather is shit and that can only mean one thing. Time to get inside and turn the fuck up.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-019",
+        "file": "stations/stockyard-fm/audio/dj/dj-line-019.m4a",
+        "duration": 12.25,
+        "label": "Stockyard FM DJ",
+        "transcript": "Sleep all day and party all night. The afternoon is here. Whether you're waking up or going to sleep, we actually don't go to sleep. Just stay looked right here on Stockyard FM because we're running the party back one more time.",
+        "timeOfDay": "afternoon"
+      },
+      {
+        "id": "dj-line-020",
+        "file": "stations/stockyard-fm/audio/dj/dj-line-020.m4a",
+        "duration": 7.11,
+        "label": "Stockyard FM DJ",
+        "transcript": "Put on your favourite sonny's love, it's a beautiful day. You know I always have mine on. We've got the vibes high all day long here on Stockyard FM.",
+        "timeOfDay": "day"
+      },
+      {
+        "id": "dj-line-021",
+        "file": "stations/stockyard-fm/audio/dj/dj-line-021.m4a",
+        "duration": 16.27,
+        "label": "Stockyard FM DJ",
+        "transcript": "Good evening, good evening Vice City, how are we feeling? The witching hour is upon us baby. Mmm, I like to call it litter clock. Alright then, petition to change it from witching hour to litter clock has just been launched. Enjoy this next block of music we have for you maniacs to get your night started here on Stockyard FM.",
+        "timeOfDay": "evening"
+      },
+      {
+        "id": "dj-line-022",
+        "file": "stations/stockyard-fm/audio/dj/dj-line-022.m4a",
+        "duration": 9.53,
+        "label": "Stockyard FM DJ",
+        "transcript": "There's going to be a full moon tonight so you know everyone is about to get live. And we'll be live all night too. You know where the party is. It's right here on Stockyard FM. So stay locked in and let's go.",
+        "timeOfDay": "evening"
+      },
+      {
+        "id": "dj-line-023",
+        "file": "stations/stockyard-fm/audio/dj/dj-line-023.m4a",
+        "duration": 6.89,
+        "label": "Stockyard FM DJ",
+        "transcript": "Good morning to you, Lames, that slept. Time to open those bloodshot eyes, get you a little bump and crack on, because today's gonna be a peak.",
+        "timeOfDay": "morning"
+      },
+      {
+        "id": "dj-line-024",
+        "file": "stations/stockyard-fm/audio/dj/dj-line-024.m4a",
+        "duration": 5.09,
+        "label": "Stockyard FM DJ",
+        "transcript": "The vise may be paired with the weather outside, but it's always a party inside at the Stockyard FM Studio.",
+        "timeOfDay": "any"
+      },
+      {
+        "id": "dj-line-025",
+        "file": "stations/stockyard-fm/audio/dj/dj-line-025.m4a",
+        "duration": 7.13,
+        "label": "Stockyard FM DJ",
+        "transcript": "Hey Vice City, let's take a poll. Would you consider this morning or night? Either way, we've still got the hits rolling right here on Stockyard FM.",
+        "timeOfDay": "morning"
+      }
+    ],
+    "songIntros": {
+      "dj-intro-chk-chk-chk-all-u-writers-01": {
+        "id": "dj-intro-chk-chk-chk-all-u-writers-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-chk-chk-chk-all-u-writers-01.m4a",
+        "duration": 3.53,
+        "label": "DJ Intro — !!!",
+        "transcript": "Take notes, bitches. Here's Chick Chick Chick with all you riders.",
+        "trackId": "track-2501"
+      },
+      "dj-intro-chk-chk-chk-ft-meah-pace-off-the-grid-01": {
+        "id": "dj-intro-chk-chk-chk-ft-meah-pace-off-the-grid-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-chk-chk-chk-ft-meah-pace-off-the-grid-01.m4a",
+        "duration": 5.49,
+        "label": "DJ Intro — !!! ft. Meah Pace",
+        "transcript": "Oh my god, I lose myself to this beat. His chick chick chick featuring Mia Pace with Off the Grid.",
+        "trackId": "track-2502"
+      },
+      "dj-intro-alex-frankel-playa-rosa-01": {
+        "id": "dj-intro-alex-frankel-playa-rosa-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-alex-frankel-playa-rosa-01.m4a",
+        "duration": 4.73,
+        "label": "DJ Intro — Alex Frankel",
+        "transcript": "This next one has my name on it. Enjoy the chill party vibes of Playa Rosa by Alex Frankal.",
+        "trackId": "track-2531"
+      },
+      "dj-intro-anotr-paradise-01": {
+        "id": "dj-intro-anotr-paradise-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-anotr-paradise-01.m4a",
+        "duration": 5.21,
+        "label": "DJ Intro — ANOTR",
+        "transcript": "Paradise is partying all night and watching the sun rise to this song. It's Paradise by another.",
+        "trackId": "track-1902"
+      },
+      "dj-intro-caribou-never-come-back-01": {
+        "id": "dj-intro-caribou-never-come-back-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-caribou-never-come-back-01.m4a",
+        "duration": 2.87,
+        "label": "DJ Intro — Caribou",
+        "transcript": "Here's Karaboo with his satisfied banger never come back.",
+        "trackId": "track-2506"
+      },
+      "dj-intro-cmd-ctrl-no-stress-01": {
+        "id": "dj-intro-cmd-ctrl-no-stress-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-cmd-ctrl-no-stress-01.m4a",
+        "duration": 5.37,
+        "label": "DJ Intro — CMD/CTRL",
+        "transcript": "I need you to let yourself go completely when this next one drops. This is command control with no stress.",
+        "trackId": "track-2507"
+      },
+      "dj-intro-digitalism-space-invaders-01": {
+        "id": "dj-intro-digitalism-space-invaders-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-digitalism-space-invaders-01.m4a",
+        "duration": 7.25,
+        "label": "DJ Intro — Digitalism",
+        "transcript": "Alright party people, up next we're overthrowing capitalism and replacing it with digitalism. This is Space Invaders.",
+        "trackId": "track-7096"
+      },
+      "dj-intro-elderbrook-and-bob-moses-don-t-make-me-call-the-cops-01": {
+        "id": "dj-intro-elderbrook-and-bob-moses-don-t-make-me-call-the-cops-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-elderbrook-and-bob-moses-don-t-make-me-call-the-cops-01.m4a",
+        "duration": 6.75,
+        "label": "DJ Intro — Elderbrook & Bob Moses",
+        "transcript": "There's a disco ball inside all of us, and this next one makes it go off. This is Bob Moses, an elder book, helping you find your inner light.",
+        "trackId": "track-2504"
+      },
+      "dj-intro-favored-nations-there-is-only-us-01": {
+        "id": "dj-intro-favored-nations-there-is-only-us-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-favored-nations-there-is-only-us-01.m4a",
+        "duration": 5.15,
+        "label": "DJ Intro — Favored Nations",
+        "transcript": "Here's favorite nations with the only song in the world. For the next three minutes, there is only us.",
+        "trackId": "track-2541"
+      },
+      "dj-intro-fcukers-only-one-01": {
+        "id": "dj-intro-fcukers-only-one-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-fcukers-only-one-01.m4a",
+        "duration": 7.67,
+        "label": "DJ Intro — Fcukers",
+        "transcript": "I don't like only one beer or only one cigarette or only one after party, but I definitely fuck with only one by fuckers.",
+        "trackId": "track-2543"
+      },
+      "dj-intro-fcukers-only-one-02": {
+        "id": "dj-intro-fcukers-only-one-02",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-fcukers-only-one-02.m4a",
+        "duration": 1.63,
+        "label": "DJ Intro — Fcukers",
+        "transcript": "This next one, Fox.",
+        "trackId": "track-2543"
+      },
+      "dj-intro-fischerspooner-emerge-01": {
+        "id": "dj-intro-fischerspooner-emerge-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-fischerspooner-emerge-01.m4a",
+        "duration": 4.23,
+        "label": "DJ Intro — Fischerspooner",
+        "transcript": "This next one's a classic, get ready, it's Fisher Spooner with a merge.",
+        "trackId": "track-7026"
+      },
+      "dj-intro-fred-jesse-bring-me-down-01": {
+        "id": "dj-intro-fred-jesse-bring-me-down-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-fred-jesse-bring-me-down-01.m4a",
+        "duration": 1.87,
+        "label": "DJ Intro — Fred Jesse",
+        "transcript": "Here's the new one, this is Bring Me Down.",
+        "trackId": "track-2533"
+      },
+      "dj-intro-gener8ion-and-yung-lean-storm-i-01": {
+        "id": "dj-intro-gener8ion-and-yung-lean-storm-i-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-gener8ion-and-yung-lean-storm-i-01.m4a",
+        "duration": 5.61,
+        "label": "DJ Intro — GENER8ION & Yung Lean",
+        "transcript": "If this isn't on the DJ's playlist, then they're on my hit list. This is Storm 1 by Generation and Young Lean.",
+        "trackId": "track-2550"
+      },
+      "dj-intro-health-nightmare-01": {
+        "id": "dj-intro-health-nightmare-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-health-nightmare-01.m4a",
+        "duration": 3.53,
+        "label": "DJ Intro — HEALTH",
+        "transcript": "Health is wealth loves and we love this band. It's health.",
+        "trackId": "track-2534"
+      },
+      "dj-intro-holy-ghost-soon-01": {
+        "id": "dj-intro-holy-ghost-soon-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-holy-ghost-soon-01.m4a",
+        "duration": 4.23,
+        "label": "DJ Intro — Holy Ghost!",
+        "transcript": "There's no time like the present to get down, baby. This is Soon by Holy Ghost.",
+        "trackId": "track-2516"
+      },
+      "dj-intro-hot-chip-hungry-child-01": {
+        "id": "dj-intro-hot-chip-hungry-child-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-hot-chip-hungry-child-01.m4a",
+        "duration": 4.35,
+        "label": "DJ Intro — Hot Chip",
+        "transcript": "Next up we got hot chip feeding the masses with this scorcher. It's hungry child.",
+        "trackId": "track-2517"
+      },
+      "dj-intro-kitty-cash-thundercat-and-james-fauntleroy-time-machine-01": {
+        "id": "dj-intro-kitty-cash-thundercat-and-james-fauntleroy-time-machine-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-kitty-cash-thundercat-and-james-fauntleroy-time-machine-01.m4a",
+        "duration": 6.57,
+        "label": "DJ Intro — Kitty Ca$h, Thundercat & James Fauntleroy",
+        "transcript": "The bass line in this next one is so choice. I love these cats. This is Time Machine by Kitty Cash, Thundercat and James Von Leroy.",
+        "trackId": "track-2520"
+      },
+      "dj-intro-lcd-soundsystem-north-american-scum-01": {
+        "id": "dj-intro-lcd-soundsystem-north-american-scum-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-lcd-soundsystem-north-american-scum-01.m4a",
+        "duration": 4.79,
+        "label": "DJ Intro — LCD Soundsystem",
+        "transcript": "I'm Victoria, a UK princess and this is LCD Soundsystem with North American Scum.",
+        "trackId": "track-7030"
+      },
+      "dj-intro-mount-kimbie-monroe-01": {
+        "id": "dj-intro-mount-kimbie-monroe-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-mount-kimbie-monroe-01.m4a",
+        "duration": 7.21,
+        "label": "DJ Intro — Mount Kimbie",
+        "transcript": "I judge how my night's going by whether I can feel my face, and I judge a playlist on if it has this next tune. Here's Mount Kimby with Monroe.",
+        "trackId": "track-2542"
+      },
+      "dj-intro-nation-of-language-across-that-fine-line-01": {
+        "id": "dj-intro-nation-of-language-across-that-fine-line-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-nation-of-language-across-that-fine-line-01.m4a",
+        "duration": 8.09,
+        "label": "DJ Intro — Nation of Language",
+        "transcript": "What does it feel like when New Wave and Synth Pop make sweet love inside your eardrums? You're about to find out. Here's across that fine line by Nation of Language.",
+        "trackId": "track-7095"
+      },
+      "dj-intro-neil-frances-you-move-me-01": {
+        "id": "dj-intro-neil-frances-you-move-me-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-neil-frances-you-move-me-01.m4a",
+        "duration": 7.79,
+        "label": "DJ Intro — NEIL FRANCES",
+        "transcript": "Get the fuck up, get moving, it's time to drop this banger right on your pretty little heads. This is You Move Me by the Ever Funky Neal Francis.",
+        "trackId": "track-2539"
+      },
+      "dj-intro-neil-frances-you-move-me-02": {
+        "id": "dj-intro-neil-frances-you-move-me-02",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-neil-frances-you-move-me-02.m4a",
+        "duration": 1.95,
+        "label": "DJ Intro — NEIL FRANCES",
+        "transcript": "Here's a Fresh One by Neil Francis.",
+        "trackId": "track-2539"
+      },
+      "dj-intro-pinkpantheress-illegal-01": {
+        "id": "dj-intro-pinkpantheress-illegal-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-pinkpantheress-illegal-01.m4a",
+        "duration": 5.23,
+        "label": "DJ Intro — PinkPantheress",
+        "transcript": "My name is Victoria and I'm really glad to spin this special tune for you. It's illegal by Pink Panther Us.",
+        "trackId": "track-7048"
+      },
+      "dj-intro-roisin-murphy-overpowered-01": {
+        "id": "dj-intro-roisin-murphy-overpowered-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-roisin-murphy-overpowered-01.m4a",
+        "duration": 8.27,
+        "label": "DJ Intro — Róisín Murphy",
+        "transcript": "This next track is what sticking a fork into an electrical socket sounds like, except the fork as your tongue. Here's Roshine Murphy charging things up with overpowered.",
+        "trackId": "track-7092"
+      },
+      "dj-intro-shygirl-empress-of-and-kingdom-4eva-01": {
+        "id": "dj-intro-shygirl-empress-of-and-kingdom-4eva-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-shygirl-empress-of-and-kingdom-4eva-01.m4a",
+        "duration": 8.73,
+        "label": "DJ Intro — Shygirl, Empress Of & Kingdom",
+        "transcript": "This next one stays playing in my mind. This is Shy Girl, Empressove, and Kingdom, joining forces to create the best vibe ever with forever.",
+        "trackId": "track-2540"
+      },
+      "dj-intro-shygirl-empress-of-and-kingdom-4eva-02": {
+        "id": "dj-intro-shygirl-empress-of-and-kingdom-4eva-02",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-shygirl-empress-of-and-kingdom-4eva-02.m4a",
+        "duration": 2.35,
+        "label": "DJ Intro — Shygirl, Empress Of & Kingdom",
+        "transcript": "Here's a fun one by the one and only shy girl.",
+        "trackId": "track-2540"
+      },
+      "dj-intro-slayyyter-internet-star-01": {
+        "id": "dj-intro-slayyyter-internet-star-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-slayyyter-internet-star-01.m4a",
+        "duration": 5.45,
+        "label": "DJ Intro — Slayyyter",
+        "transcript": "This next one is Internet Star by Slater. I love that name by the way. Let's vibe here on Stockyard FM.",
+        "trackId": "track-2526"
+      },
+      "dj-intro-the-dare-interesting-01": {
+        "id": "dj-intro-the-dare-interesting-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-the-dare-interesting-01.m4a",
+        "duration": 6.63,
+        "label": "DJ Intro — The Dare",
+        "transcript": "I could say something interesting here, but I'd rather just let this next song do the talking. This is Interesting by the Dare.",
+        "trackId": "track-2537"
+      },
+      "dj-intro-the-dare-interesting-02": {
+        "id": "dj-intro-the-dare-interesting-02",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-the-dare-interesting-02.m4a",
+        "duration": 2.43,
+        "label": "DJ Intro — The Dare",
+        "transcript": "Up next, my best friend, the DARE.",
+        "trackId": "track-2537"
+      },
+      "dj-intro-the-dare-interesting-03": {
+        "id": "dj-intro-the-dare-interesting-03",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-the-dare-interesting-03.m4a",
+        "duration": 2.63,
+        "label": "DJ Intro — The Dare",
+        "transcript": "Here comes the dad with one of my personal favorites.",
+        "trackId": "track-2537"
+      },
+      "dj-intro-tommy-richman-million-dollar-baby-01": {
+        "id": "dj-intro-tommy-richman-million-dollar-baby-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-tommy-richman-million-dollar-baby-01.m4a",
+        "duration": 8.17,
+        "label": "DJ Intro — Tommy Richman",
+        "transcript": "You couldn't go anywhere without hearing this next one when it dropped. Time to remind you why it's such a party hit. This is Million Dollar Baby by Tommy Richmond.",
+        "trackId": "track-2527"
+      },
+      "dj-intro-underscores-do-it-01": {
+        "id": "dj-intro-underscores-do-it-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-underscores-do-it-01.m4a",
+        "duration": 5.53,
+        "label": "DJ Intro — underscores",
+        "transcript": "The drug, the hookup, the random party crash, underscores things you should just go ahead and do it.",
+        "trackId": "track-2551"
+      },
+      "dj-intro-wet-leg-mangetout-the-dare-remix-01": {
+        "id": "dj-intro-wet-leg-mangetout-the-dare-remix-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-wet-leg-mangetout-the-dare-remix-01.m4a",
+        "duration": 8.25,
+        "label": "DJ Intro — Wet Leg",
+        "transcript": "This next song is what happens when I get my hands on an already great song. Let's take it to the fucking stratosphere with the Dares remix of Man Get Out by Wetleg.",
+        "trackId": "track-7097"
+      },
+      "dj-intro-whomadewho-and-rampa-abu-simbel-01": {
+        "id": "dj-intro-whomadewho-and-rampa-abu-simbel-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-intro-whomadewho-and-rampa-abu-simbel-01.m4a",
+        "duration": 4.79,
+        "label": "DJ Intro — WhoMadeWho & Rampa",
+        "transcript": "I don't know who made who, but I know who made this hit. It's Abu Simbal by Who Made Who.",
+        "trackId": "track-2528"
+      }
+    },
+    "songOutros": {
+      "dj-outro-chk-chk-chk-all-u-writers-01": {
+        "id": "dj-outro-chk-chk-chk-all-u-writers-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-chk-chk-chk-all-u-writers-01.m4a",
+        "duration": 4.01,
+        "label": "DJ Outro — !!!",
+        "transcript": "That was Chick Chick Chick, inviting you to the dance floor with all your writers.",
+        "trackId": "track-2501"
+      },
+      "dj-outro-chk-chk-chk-ft-meah-pace-off-the-grid-01": {
+        "id": "dj-outro-chk-chk-chk-ft-meah-pace-off-the-grid-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-chk-chk-chk-ft-meah-pace-off-the-grid-01.m4a",
+        "duration": 5.13,
+        "label": "DJ Outro — !!! ft. Meah Pace",
+        "transcript": "Shit just got way out of control there for real. That was chick chick chick and Mia Pace with off the grid.",
+        "trackId": "track-2502"
+      },
+      "dj-outro-alex-frankel-playa-rosa-01": {
+        "id": "dj-outro-alex-frankel-playa-rosa-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-alex-frankel-playa-rosa-01.m4a",
+        "duration": 4.37,
+        "label": "DJ Outro — Alex Frankel",
+        "transcript": "Plieroza baby, The Beach is exactly where that song makes sure Girl Victoria want to be.",
+        "trackId": "track-2531"
+      },
+      "dj-outro-anotr-paradise-01": {
+        "id": "dj-outro-anotr-paradise-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-anotr-paradise-01.m4a",
+        "duration": 4.53,
+        "label": "DJ Outro — ANOTR",
+        "transcript": "Another Bob there because the party is nonstop. That was another with Paradise.",
+        "trackId": "track-1902"
+      },
+      "dj-outro-caribou-never-come-back-01": {
+        "id": "dj-outro-caribou-never-come-back-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-caribou-never-come-back-01.m4a",
+        "duration": 4.49,
+        "label": "DJ Outro — Caribou",
+        "transcript": "That was Never Come Back by Caribou. Words I've definitely said to more than a few liars in my time.",
+        "trackId": "track-2506"
+      },
+      "dj-outro-cmd-ctrl-no-stress-01": {
+        "id": "dj-outro-cmd-ctrl-no-stress-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-cmd-ctrl-no-stress-01.m4a",
+        "duration": 6.23,
+        "label": "DJ Outro — CMD/CTRL",
+        "transcript": "And I cannot stress enough just how much that shit makes me want to dance. You've just heard no stress by command control.",
+        "trackId": "track-2507"
+      },
+      "dj-outro-digitalism-space-invaders-01": {
+        "id": "dj-outro-digitalism-space-invaders-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-digitalism-space-invaders-01.m4a",
+        "duration": 6.29,
+        "label": "DJ Outro — Digitalism",
+        "transcript": "Epic-tune from analogs worst nightmare that was digitalism, keeping the party sexy with space invaders.",
+        "trackId": "track-7096"
+      },
+      "dj-outro-elderbrook-and-bob-moses-don-t-make-me-call-the-cops-01": {
+        "id": "dj-outro-elderbrook-and-bob-moses-don-t-make-me-call-the-cops-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-elderbrook-and-bob-moses-don-t-make-me-call-the-cops-01.m4a",
+        "duration": 3.23,
+        "label": "DJ Outro — Elderbrook & Bob Moses",
+        "transcript": "You just heard Bob Moses and Elder Brook turn it on with Ina Light.",
+        "trackId": "track-2504"
+      },
+      "dj-outro-favored-nations-there-is-only-us-01": {
+        "id": "dj-outro-favored-nations-there-is-only-us-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-favored-nations-there-is-only-us-01.m4a",
+        "duration": 5.31,
+        "label": "DJ Outro — Favored Nations",
+        "transcript": "Man, no one's about to hit so many playlists. That was favorite nations, but there is only us.",
+        "trackId": "track-2541"
+      },
+      "dj-outro-fcukers-only-one-01": {
+        "id": "dj-outro-fcukers-only-one-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-fcukers-only-one-01.m4a",
+        "duration": 2.81,
+        "label": "DJ Outro — Fcukers",
+        "transcript": "That was only one by the one and only fuckers.",
+        "trackId": "track-2543"
+      },
+      "dj-outro-fcukers-only-one-02": {
+        "id": "dj-outro-fcukers-only-one-02",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-fcukers-only-one-02.m4a",
+        "duration": 2.25,
+        "label": "DJ Outro — Fcukers",
+        "transcript": "That was fuckers here on Stock",
+        "trackId": "track-2543"
+      },
+      "dj-outro-fischerspooner-emerge-01": {
+        "id": "dj-outro-fischerspooner-emerge-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-fischerspooner-emerge-01.m4a",
+        "duration": 2.29,
+        "label": "DJ Outro — Fischerspooner",
+        "transcript": "That was Emerge by Fisher-Spooner.",
+        "trackId": "track-7026"
+      },
+      "dj-outro-fred-jesse-bring-me-down-01": {
+        "id": "dj-outro-fred-jesse-bring-me-down-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-fred-jesse-bring-me-down-01.m4a",
+        "duration": 1.45,
+        "label": "DJ Outro — Fred Jesse",
+        "transcript": "That was Bring Me Down.",
+        "trackId": "track-2533"
+      },
+      "dj-outro-gener8ion-and-yung-lean-storm-i-01": {
+        "id": "dj-outro-gener8ion-and-yung-lean-storm-i-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-gener8ion-and-yung-lean-storm-i-01.m4a",
+        "duration": 4.51,
+        "label": "DJ Outro — GENER8ION & Yung Lean",
+        "transcript": "Generation and Young Lean are the shit and that song was a hit. That was Storm 1.",
+        "trackId": "track-2550"
+      },
+      "dj-outro-health-nightmare-01": {
+        "id": "dj-outro-health-nightmare-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-health-nightmare-01.m4a",
+        "duration": 2.95,
+        "label": "DJ Outro — HEALTH",
+        "transcript": "My hangover is healed. I'd like to thank you, health.",
+        "trackId": "track-2534"
+      },
+      "dj-outro-holy-ghost-soon-01": {
+        "id": "dj-outro-holy-ghost-soon-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-holy-ghost-soon-01.m4a",
+        "duration": 6.35,
+        "label": "DJ Outro — Holy Ghost!",
+        "transcript": "80s baseline futuristic synth. That song is bending space and time. That was soon by Holy Ghost.",
+        "trackId": "track-2516"
+      },
+      "dj-outro-hot-chip-hungry-child-01": {
+        "id": "dj-outro-hot-chip-hungry-child-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-hot-chip-hungry-child-01.m4a",
+        "duration": 3.07,
+        "label": "DJ Outro — Hot Chip",
+        "transcript": "Face snapped on that one. That was Hungry Child by Hot Chip.",
+        "trackId": "track-2517"
+      },
+      "dj-outro-kitty-cash-thundercat-and-james-fauntleroy-time-machine-01": {
+        "id": "dj-outro-kitty-cash-thundercat-and-james-fauntleroy-time-machine-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-kitty-cash-thundercat-and-james-fauntleroy-time-machine-01.m4a",
+        "duration": 5.47,
+        "label": "DJ Outro — Kitty Ca$h, Thundercat & James Fauntleroy",
+        "transcript": "So smooth, so kill. Take me back to the beginning of that song. That was Time Machine.",
+        "trackId": "track-2520"
+      },
+      "dj-outro-lcd-soundsystem-north-american-scum-01": {
+        "id": "dj-outro-lcd-soundsystem-north-american-scum-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-lcd-soundsystem-north-american-scum-01.m4a",
+        "duration": 6.63,
+        "label": "DJ Outro — LCD Soundsystem",
+        "transcript": "Huh, interesting sound. Never heard of them before. That was LCD Sound System with North American Scum.",
+        "trackId": "track-7030"
+      },
+      "dj-outro-mount-kimbie-monroe-01": {
+        "id": "dj-outro-mount-kimbie-monroe-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-mount-kimbie-monroe-01.m4a",
+        "duration": 5.67,
+        "label": "DJ Outro — Mount Kimbie",
+        "transcript": "When I die, play that one of my funeral, or I'll come back to haunt you. That was Monroe by Mount Kimby.",
+        "trackId": "track-2542"
+      },
+      "dj-outro-nation-of-language-across-that-fine-line-01": {
+        "id": "dj-outro-nation-of-language-across-that-fine-line-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-nation-of-language-across-that-fine-line-01.m4a",
+        "duration": 3.59,
+        "label": "DJ Outro — Nation of Language",
+        "transcript": "That was Nation of Language giving us a ride across that fine line.",
+        "trackId": "track-7095"
+      },
+      "dj-outro-neil-frances-you-move-me-01": {
+        "id": "dj-outro-neil-frances-you-move-me-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-neil-frances-you-move-me-01.m4a",
+        "duration": 7.73,
+        "label": "DJ Outro — NEIL FRANCES",
+        "transcript": "If that didn't move you, then you need more drugs, or you're paralyzed, in which case, my apologies. That was You Move Me by Neil Francis.",
+        "trackId": "track-2539"
+      },
+      "dj-outro-neil-frances-you-move-me-02": {
+        "id": "dj-outro-neil-frances-you-move-me-02",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-neil-frances-you-move-me-02.m4a",
+        "duration": 3.37,
+        "label": "DJ Outro — NEIL FRANCES",
+        "transcript": "Neil Francis has done it again. You're welcome, Stockyard FM.",
+        "trackId": "track-2539"
+      },
+      "dj-outro-pinkpantheress-illegal-01": {
+        "id": "dj-outro-pinkpantheress-illegal-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-pinkpantheress-illegal-01.m4a",
+        "duration": 2.69,
+        "label": "DJ Outro — PinkPantheress",
+        "transcript": "Fancy that. That was Allegal by Pink Panther Us.",
+        "trackId": "track-7048"
+      },
+      "dj-outro-roisin-murphy-overpowered-01": {
+        "id": "dj-outro-roisin-murphy-overpowered-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-roisin-murphy-overpowered-01.m4a",
+        "duration": 5.45,
+        "label": "DJ Outro — Róisín Murphy",
+        "transcript": "Just like licking a car battery, you heard overpowered by the always electrifying Roshin Murphy.",
+        "trackId": "track-7092"
+      },
+      "dj-outro-shygirl-empress-of-and-kingdom-4eva-01": {
+        "id": "dj-outro-shygirl-empress-of-and-kingdom-4eva-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-shygirl-empress-of-and-kingdom-4eva-01.m4a",
+        "duration": 7.19,
+        "label": "DJ Outro — Shygirl, Empress Of & Kingdom",
+        "transcript": "That was a wild ride baby. It's shy girl, empressove, and kingdom with forever. Which is how long that shit's gonna be at the top of the charts.",
+        "trackId": "track-2540"
+      },
+      "dj-outro-shygirl-empress-of-and-kingdom-4eva-02": {
+        "id": "dj-outro-shygirl-empress-of-and-kingdom-4eva-02",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-shygirl-empress-of-and-kingdom-4eva-02.m4a",
+        "duration": 2.67,
+        "label": "DJ Outro — Shygirl, Empress Of & Kingdom",
+        "transcript": "Nothing shy about that one. You just heard shy girl.",
+        "trackId": "track-2540"
+      },
+      "dj-outro-slayyyter-internet-star-01": {
+        "id": "dj-outro-slayyyter-internet-star-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-slayyyter-internet-star-01.m4a",
+        "duration": 3.73,
+        "label": "DJ Outro — Slayyyter",
+        "transcript": "You just had Slater with a stock child FM exclusive called internet star.",
+        "trackId": "track-2526"
+      },
+      "dj-outro-the-dare-interesting-01": {
+        "id": "dj-outro-the-dare-interesting-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-the-dare-interesting-01.m4a",
+        "duration": 4.87,
+        "label": "DJ Outro — The Dare",
+        "transcript": "That was interesting by the dare, which is pretty much what everyone says when I do some weird shit.",
+        "trackId": "track-2537"
+      },
+      "dj-outro-the-dare-interesting-02": {
+        "id": "dj-outro-the-dare-interesting-02",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-the-dare-interesting-02.m4a",
+        "duration": 3.25,
+        "label": "DJ Outro — The Dare",
+        "transcript": "That was my favorite artist, the dare, with a brand new song.",
+        "trackId": "track-2537"
+      },
+      "dj-outro-the-dare-interesting-03": {
+        "id": "dj-outro-the-dare-interesting-03",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-the-dare-interesting-03.m4a",
+        "duration": 2.15,
+        "label": "DJ Outro — The Dare",
+        "transcript": "Not gonna lie, the dare kinda killed that.",
+        "trackId": "track-2537"
+      },
+      "dj-outro-tommy-richman-million-dollar-baby-01": {
+        "id": "dj-outro-tommy-richman-million-dollar-baby-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-tommy-richman-million-dollar-baby-01.m4a",
+        "duration": 4.75,
+        "label": "DJ Outro — Tommy Richman",
+        "transcript": "Tommy isn't pregnant but he always delivers. That was Million Dollar Baby by Tommy Richmond.",
+        "trackId": "track-2527"
+      },
+      "dj-outro-underscores-do-it-01": {
+        "id": "dj-outro-underscores-do-it-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-underscores-do-it-01.m4a",
+        "duration": 4.81,
+        "label": "DJ Outro — underscores",
+        "transcript": "That was do it by underscores. And for whatever you just did, we cannot be held liable.",
+        "trackId": "track-2551"
+      },
+      "dj-outro-wet-leg-mangetout-the-dare-remix-01": {
+        "id": "dj-outro-wet-leg-mangetout-the-dare-remix-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-wet-leg-mangetout-the-dare-remix-01.m4a",
+        "duration": 7.05,
+        "label": "DJ Outro — Wet Leg",
+        "transcript": "The dance floor is on fire after that one, but we're just gonna let it burn baby. That was Dares remix of Man Get Out by Wetleg.",
+        "trackId": "track-7097"
+      },
+      "dj-outro-whomadewho-and-rampa-abu-simbel-01": {
+        "id": "dj-outro-whomadewho-and-rampa-abu-simbel-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-whomadewho-and-rampa-abu-simbel-01.m4a",
+        "duration": 4.97,
+        "label": "DJ Outro — WhoMadeWho & Rampa",
+        "transcript": "Ethereum Desert vibes there with Abu Simbal. Sick venue by the way. That was who made who?",
+        "trackId": "track-2528"
+      },
+      "dj-outro-zimmer90-what-love-is-01": {
+        "id": "dj-outro-zimmer90-what-love-is-01",
+        "file": "stations/stockyard-fm/audio/dj/dj-outro-zimmer90-what-love-is-01.m4a",
+        "duration": 4.51,
+        "label": "DJ Outro — Zimmer90",
+        "transcript": "I'm down bad for that one still, to be honest. That's them in 90 with What Love Is.",
+        "trackId": "track-2530"
+      }
+    }
+  }
+}
