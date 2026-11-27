@@ -13,7 +13,6 @@ const els = {
   fmNeedle: document.getElementById('fm-needle'),
   stationSwitcher: document.getElementById('station-switcher'),
 
-  stationArtwork: document.getElementById('station-artwork'),
   segmentBadge: document.getElementById('segment-badge'),
   stationName: document.getElementById('station-name'),
   stationTagline: document.getElementById('station-tagline'),
@@ -649,8 +648,6 @@ async function loadStation(stationId, autoPlay = false) {
   els.stationName.textContent = station.name;
   els.stationTagline.textContent = station.tagline || '';
   els.freqReadout.textContent = station.frequency || 'FM';
-  els.stationArtwork.src = station.artwork;
-  els.stationArtwork.alt = `${station.name} artwork`;
   setNeedleForFrequency(station.frequency);
   renderStationSwitcher();
 
