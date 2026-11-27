@@ -64,6 +64,7 @@ export class RadioEngine {
   constructor(manifest, options = {}) {
     this.manifest = manifest;
     this.djFrequency = options.djFrequency || 'radio'; // 'light' | 'radio' | 'heavy'
+    this.naturalFlow = Boolean(options.naturalFlow);
     this.trackMap = new Map(manifest.tracks.map((t) => [t.id, t]));
 
     this.trackBag = new ShuffleBag(manifest.tracks);
@@ -115,6 +116,10 @@ export class RadioEngine {
     if (['light', 'radio', 'heavy'].includes(freq)) {
       this.djFrequency = freq;
     }
+  }
+
+  setNaturalFlow(enabled) {
+    this.naturalFlow = Boolean(enabled);
   }
 
   addRequest(trackId) {
@@ -216,7 +221,7 @@ export class RadioEngine {
       if (welcome) {
         segments.push(this.makeDjSegment(welcome, 'welcome'));
       }
-      if (nextIntroBag) {
+      if (nextIntroBag && (!this.naturalFlow || isRequested || Math.random() < 0.65)) {
         const intro = nextIntroBag.next();
         if (intro) segments.push(this.makeDjSegment(intro, 'songIntro'));
       }
@@ -259,7 +264,7 @@ export class RadioEngine {
       maxClips: 3,
     };
 
-    const mustIntro = Boolean(nextIntroBag);
+    const mustIntro = (!this.naturalFlow || isRequested) && Boolean(nextIntroBag);
     const doBreak = mustOutro || mustIntro || Math.random() < cfg.breakChance;
 
     if (doBreak) {

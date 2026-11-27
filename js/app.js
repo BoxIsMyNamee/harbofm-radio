@@ -1,5 +1,5 @@
-import { RadioEngine } from './engine.js?v=4';
-import { LastFmClient } from './lastfm.js?v=4';
+import { RadioEngine } from './engine.js?v=6';
+import { LastFmClient } from './lastfm.js?v=6';
 
 const PREFS_KEY = 'harbofm_prefs_v1';
 
@@ -59,6 +59,7 @@ const els = {
 
   segBtns: Array.from(document.querySelectorAll('.seg-btn')),
   toggleTranscripts: document.getElementById('toggle-transcripts'),
+  toggleNaturalFlow: document.getElementById('toggle-natural-flow'),
 
   lfmStatusBadge: document.getElementById('lfm-status-badge'),
   lfmApiKey: document.getElementById('lfm-api-key'),
@@ -105,11 +106,12 @@ function loadPrefs() {
       return {
         djFrequency: ['light', 'radio', 'heavy'].includes(p.djFrequency) ? p.djFrequency : 'radio',
         showTranscripts: Boolean(p.showTranscripts),
+        naturalFlow: Boolean(p.naturalFlow),
         stationId: p.stationId || '',
       };
     }
   } catch (_) {}
-  return { djFrequency: 'radio', showTranscripts: false, stationId: '' };
+  return { djFrequency: 'radio', showTranscripts: false, naturalFlow: false, stationId: '' };
 }
 
 function savePrefs(partial) {
@@ -623,6 +625,7 @@ function renderPrefsUI() {
   });
 
   els.toggleTranscripts.checked = prefs.showTranscripts;
+  els.toggleNaturalFlow.checked = prefs.naturalFlow;
   renderTranscriptPanel();
 }
 
@@ -685,7 +688,10 @@ async function loadStation(stationId, autoPlay = false) {
   const resp = await fetch(station.manifest, { cache: 'no-cache' });
   currentManifest = await resp.json();
 
-  engine = new RadioEngine(currentManifest, { djFrequency: prefs.djFrequency });
+  engine = new RadioEngine(currentManifest, {
+    djFrequency: prefs.djFrequency,
+    naturalFlow: prefs.naturalFlow,
+  });
   currentSegment = null;
   isTunedIn = false;
   els.audio.pause();
@@ -899,6 +905,11 @@ els.segBtns.forEach((btn) => {
 els.toggleTranscripts.addEventListener('change', () => {
   savePrefs({ showTranscripts: els.toggleTranscripts.checked });
   renderPrefsUI();
+});
+
+els.toggleNaturalFlow.addEventListener('change', () => {
+  savePrefs({ naturalFlow: els.toggleNaturalFlow.checked });
+  engine?.setNaturalFlow(prefs.naturalFlow);
 });
 
 els.btnLfmConnect.addEventListener('click', () => {
