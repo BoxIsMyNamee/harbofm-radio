@@ -1,10 +1,35 @@
-import { RadioEngine } from './engine.js?v=9';
-import { LastFmClient } from './lastfm.js?v=9';
+import { RadioEngine } from './engine.js?v=10';
+import { LastFmClient } from './lastfm.js?v=10';
 
 const PREFS_KEY = 'harbofm_prefs_v1';
+const HISTORY_KEY = 'harbofm_history_v1';
+
+// Seeded from your recent Stockyard FM session so they're remembered on next launch
+const SEEDED_STOCKYARD_HISTORY = [
+  { id: 'track-2552', title: 'French Dip', artist: 'Psychic Mirrors', playedAt: '2026-11-27T19:06:00' },
+  { id: 'track-2555', title: 'One Night/All Night', artist: 'Justice & Tame Impala', playedAt: '2026-11-27T19:02:00' },
+  { id: 'track-2530', title: 'What Love Is', artist: 'Zimmer90', playedAt: '2026-11-27T19:01:00' },
+  { id: 'track-2557', title: 'I Wanna Be Your Slave', artist: 'Måneskin', playedAt: '2026-11-27T18:58:00' },
+  { id: 'track-2550', title: 'STORM I', artist: 'GENER8ION & Yung Lean', playedAt: '2026-11-27T18:55:00' },
+  { id: 'track-2539', title: 'You Move Me', artist: 'NEIL FRANCES', playedAt: '2026-11-27T18:50:00' },
+  { id: 'track-1902', title: 'Paradise', artist: 'ANOTR', playedAt: '2026-11-27T18:46:00' },
+  { id: 'track-7095', title: 'Across That Fine Line', artist: 'Nation of Language', playedAt: '2026-11-27T18:40:00' },
+  { id: 'track-2537', title: 'Interesting', artist: 'The Dare', playedAt: '2026-11-27T18:40:00' },
+  { id: 'track-2531', title: 'Playa Rosa', artist: 'Alex Frankel', playedAt: '2026-11-27T18:35:00' },
+  { id: 'track-7030', title: 'North American Scum', artist: 'LCD Soundsystem', playedAt: '2026-11-27T18:30:00' },
+  { id: 'track-2517', title: 'Hungry Child', artist: 'Hot Chip', playedAt: '2026-11-27T18:26:00' },
+  { id: 'track-7026', title: 'Emerge', artist: 'Fischerspooner', playedAt: '2026-11-27T18:23:00' },
+  { id: 'track-2534', title: 'Nightmare', artist: 'HEALTH', playedAt: '2026-11-27T18:19:00' },
+  { id: 'track-2502', title: 'Off The Grid', artist: '!!! ft. Meah Pace', playedAt: '2026-11-27T18:18:00' },
+];
+
+const isIOS =
+  /iP(hone|ad|od)/.test(navigator.userAgent) ||
+  (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 
 const els = {
   audio: document.getElementById('radio-audio'),
+  djAudio: document.getElementById('dj-audio'),
   onAirLamp: document.getElementById('on-air-lamp'),
   lampText: document.getElementById('lamp-text'),
   freqReadout: document.getElementById('freq-readout'),
@@ -48,6 +73,8 @@ const els = {
   },
   requestCountBadge: document.getElementById('request-count-badge'),
 
+  btnSkipRecent: document.getElementById('btn-skip-recent'),
+  btnClearHistory: document.getElementById('btn-clear-history'),
   upNextRow: document.getElementById('up-next-row'),
   upNextHint: document.getElementById('up-next-hint'),
   historyList: document.getElementById('history-list'),
@@ -86,7 +113,11 @@ let isTunedIn = false;
 let isSeeking = false;
 let toastTimer = null;
 
-// Scrobble tracking for active music track
+// Dual-deck voice-tracking overlap state
+let activeDeck = els.audio;
+let overlapTriggered = false;
+const volumeRamps = new WeakMap();
+
 let scrobbleState = {
   trackId: null,
   startedAtSec: 0,
@@ -98,6 +129,7 @@ let scrobbleState = {
 
 const lastfm = new LastFmClient(renderLastFmSettings);
 
+// --- Prefs & Persistent History ---
 function loadPrefs() {
   try {
     const raw = localStorage.getItem(PREFS_KEY);
@@ -106,12 +138,12 @@ function loadPrefs() {
       return {
         djFrequency: ['light', 'radio', 'heavy'].includes(p.djFrequency) ? p.djFrequency : 'radio',
         showTranscripts: Boolean(p.showTranscripts),
-        naturalFlow: Boolean(p.naturalFlow),
+        skipRecent: p.skipRecent !== false,
         stationId: p.stationId || '',
       };
     }
   } catch (_) {}
-  return { djFrequency: 'radio', showTranscripts: false, naturalFlow: false, stationId: '' };
+  return { djFrequency: 'radio', showTranscripts: false, skipRecent: true, stationId: '' };
 }
 
 function savePrefs(partial) {
@@ -121,6 +153,51 @@ function savePrefs(partial) {
   } catch (_) {}
 }
 
+function loadAllHistory() {
+  try {
+    const raw = localStorage.getItem(HISTORY_KEY);
+    if (raw) return JSON.parse(raw);
+  } catch (_) {}
+  return {};
+}
+
+function loadStationHistory(stationId) {
+  const all = loadAllHistory();
+  if (all[stationId]) {
+    return all[stationId];
+  }
+  if (stationId === 'stockyard-fm') {
+    const seeded = {
+      recentTrackIds: SEEDED_STOCKYARD_HISTORY.map((x) => x.id).reverse(),
+      history: SEEDED_STOCKYARD_HISTORY,
+    };
+    saveStationHistory(stationId, seeded);
+    return seeded;
+  }
+  return { recentTrackIds: [], history: [] };
+}
+
+function saveStationHistory(stationId, data) {
+  if (!stationId) return;
+  try {
+    const all = loadAllHistory();
+    all[stationId] = {
+      recentTrackIds: data.recentTrackIds || [],
+      history: data.history || [],
+    };
+    localStorage.setItem(HISTORY_KEY, JSON.stringify(all));
+  } catch (_) {}
+}
+
+function persistCurrentEngineHistory() {
+  if (!currentStation || !engine) return;
+  saveStationHistory(currentStation.id, {
+    recentTrackIds: engine.recentTrackIds,
+    history: engine.history,
+  });
+}
+
+// --- Helpers ---
 function showToast(msg) {
   els.toast.textContent = msg;
   els.toast.hidden = false;
@@ -138,10 +215,63 @@ function formatTime(sec) {
   return `${m}:${String(rem).padStart(2, '0')}`;
 }
 
-function formatClock(date) {
-  return date.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+function formatClock(dateVal) {
+  const d = dateVal instanceof Date ? dateVal : new Date(dateVal);
+  if (Number.isNaN(d.getTime())) return '';
+  return d.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
 }
 
+function isWirelessAirPlay() {
+  return Boolean(els.audio.webkitCurrentPlaybackTargetIsWireless);
+}
+
+function canOverlap() {
+  return !isIOS && !isWirelessAirPlay() && Boolean(els.djAudio);
+}
+
+function getOtherDeck(deck) {
+  return deck === els.audio ? els.djAudio : els.audio;
+}
+
+function cancelRamp(audioEl) {
+  const raf = volumeRamps.get(audioEl);
+  if (raf) {
+    cancelAnimationFrame(raf);
+    volumeRamps.delete(audioEl);
+  }
+}
+
+function rampVolume(audioEl, toVol, durationMs = 600) {
+  if (!audioEl || isIOS) return;
+  cancelRamp(audioEl);
+  const fromVol = Number.isFinite(audioEl.volume) ? audioEl.volume : 1;
+  const target = Math.max(0, Math.min(1, toVol));
+  if (durationMs <= 0 || Math.abs(target - fromVol) < 0.01) {
+    audioEl.volume = target;
+    return;
+  }
+  const start = performance.now();
+  const step = (now) => {
+    const t = Math.min(1, (now - start) / durationMs);
+    audioEl.volume = fromVol + (target - fromVol) * t;
+    if (t < 1) {
+      volumeRamps.set(audioEl, requestAnimationFrame(step));
+    } else {
+      volumeRamps.delete(audioEl);
+    }
+  };
+  volumeRamps.set(audioEl, requestAnimationFrame(step));
+}
+
+function stopBackgroundDeck(exceptDeck = null) {
+  for (const deck of [els.audio, els.djAudio]) {
+    if (deck && deck !== exceptDeck) {
+      cancelRamp(deck);
+      deck.pause();
+      deck.volume = 1;
+    }
+  }
+}
 
 // --- Sync Link (#hash) ---
 function toBase64Url(str) {
@@ -167,6 +297,7 @@ function checkImportSyncHash() {
     const data = JSON.parse(fromBase64Url(encoded));
     if (data.djFrequency) savePrefs({ djFrequency: data.djFrequency });
     if (typeof data.showTranscripts === 'boolean') savePrefs({ showTranscripts: data.showTranscripts });
+    if (typeof data.skipRecent === 'boolean') savePrefs({ skipRecent: data.skipRecent });
     if (data.lfm && typeof data.lfm === 'object') {
       lastfm.save({
         apiKey: data.lfm.apiKey || '',
@@ -187,6 +318,7 @@ async function copySyncLink() {
   const payload = {
     djFrequency: prefs.djFrequency,
     showTranscripts: prefs.showTranscripts,
+    skipRecent: prefs.skipRecent,
     lfm: lastfm.config,
   };
   const encoded = toBase64Url(JSON.stringify(payload));
@@ -210,7 +342,7 @@ async function copySyncLink() {
   }
 }
 
-// --- Media Session (iPhone & Mac Safari Lock Screen / Control Center) ---
+// --- Media Session (iPhone, Mac Safari & HomePod AirPlay) ---
 function setupMediaSessionHandlers() {
   if (!('mediaSession' in navigator)) return;
   const safeSet = (action, handler) => {
@@ -223,11 +355,11 @@ function setupMediaSessionHandlers() {
     if (!isTunedIn) {
       startBroadcast();
     } else {
-      els.audio.play().catch(() => {});
+      activeDeck.play().catch(() => {});
     }
   });
   safeSet('pause', () => {
-    els.audio.pause();
+    pauseAllDecks();
   });
   safeSet('nexttrack', () => {
     skipSegment();
@@ -239,11 +371,18 @@ function setupMediaSessionHandlers() {
     seekRelative(details?.seekOffset || 10);
   });
   safeSet('seekto', (details) => {
-    if (typeof details?.seekTime === 'number' && Number.isFinite(els.audio.duration)) {
-      els.audio.currentTime = Math.max(0, Math.min(els.audio.duration, details.seekTime));
+    if (typeof details?.seekTime === 'number' && Number.isFinite(activeDeck.duration)) {
+      activeDeck.currentTime = Math.max(0, Math.min(activeDeck.duration, details.seekTime));
       updateMediaSessionPosition();
     }
   });
+}
+
+function clearMediaSessionPosition() {
+  if (!('mediaSession' in navigator) || !navigator.mediaSession.setPositionState) return;
+  try {
+    navigator.mediaSession.setPositionState(null);
+  } catch (_) {}
 }
 
 function updateMediaSessionMetadata(seg) {
@@ -253,29 +392,30 @@ function updateMediaSessionMetadata(seg) {
     navigator.mediaSession.metadata = new MediaMetadata({
       title: seg.title,
       artist: seg.type === 'track' ? seg.artist : currentStation.name,
-      album: seg.type === 'track' ? currentStation.name : currentStation.tagline || currentStation.name,
-      artwork: [
-        { src: absArt, sizes: '512x512', type: 'image/png' },
-      ],
+      album:
+        seg.type === 'track'
+          ? seg.track?.album || currentStation.name
+          : currentStation.tagline || currentStation.name,
+      artwork: [{ src: absArt, sizes: '512x512', type: 'image/png' }],
     });
   } catch (_) {}
 }
 
 function updateMediaSessionPosition() {
   if (!('mediaSession' in navigator) || !navigator.mediaSession.setPositionState) return;
-  const dur = els.audio.duration;
-  const pos = els.audio.currentTime;
+  const dur = activeDeck.duration;
+  const pos = activeDeck.currentTime;
   if (!Number.isFinite(dur) || dur <= 0) return;
   try {
     navigator.mediaSession.setPositionState({
       duration: dur,
-      playbackRate: els.audio.playbackRate || 1,
+      playbackRate: activeDeck.playbackRate || 1,
       position: Math.max(0, Math.min(dur, pos || 0)),
     });
   } catch (_) {}
 }
 
-// --- Playback Core (Single Persistent <audio> Element) ---
+// --- Playback Core ---
 function resetScrobbleState(seg) {
   scrobbleState = {
     trackId: seg?.type === 'track' ? seg.id : null,
@@ -288,14 +428,59 @@ function resetScrobbleState(seg) {
   renderLfmPill();
 }
 
-function playSegment(seg, seekOffset = null) {
+function pauseAllDecks() {
+  for (const d of [els.audio, els.djAudio]) {
+    if (d) {
+      cancelRamp(d);
+      d.pause();
+    }
+  }
+  updatePlayButtonUI(false);
+}
+
+function playSegment(seg, { seekOffset = null, overlapFrom = null, fadeInUnderDj = false } = {}) {
   if (!seg) return;
+
+  // Choose target deck: always use #radio-audio on iOS / AirPlay / music tracks; use alternate deck for smooth desktop overlaps
+  let targetDeck = els.audio;
+  if (overlapFrom && canOverlap()) {
+    targetDeck = getOtherDeck(overlapFrom);
+  } else {
+    stopBackgroundDeck(els.audio);
+    targetDeck = els.audio;
+  }
+
+  activeDeck = targetDeck;
   currentSegment = seg;
+  overlapTriggered = false;
   pendingSeekOffset = seekOffset;
   resetScrobbleState(seg);
 
-  els.audio.src = seg.file;
-  const playPromise = els.audio.play();
+  clearMediaSessionPosition();
+  cancelRamp(targetDeck);
+
+  if (fadeInUnderDj && canOverlap()) {
+    targetDeck.volume = 0.24;
+  } else {
+    targetDeck.volume = 1;
+  }
+
+  targetDeck.src = seg.file;
+  targetDeck.load();
+  const playPromise = targetDeck.play();
+
+  if (fadeInUnderDj && canOverlap()) {
+    // Keep track tucked under the tail of the DJ's voice, then rise smoothly to full volume
+    setTimeout(() => {
+      if (activeDeck === targetDeck && !targetDeck.paused) {
+        rampVolume(targetDeck, 1.0, 1600);
+      }
+    }, 900);
+  }
+
+  if (seg.type === 'track') {
+    persistCurrentEngineHistory();
+  }
 
   renderNowPlaying();
   renderHistory();
@@ -328,27 +513,56 @@ function getNextBroadcastSegment() {
   return engine ? engine.nextSegment() : null;
 }
 
+function peekNextBroadcastSegment() {
+  if (forwardSegments.length > 0) {
+    return forwardSegments[forwardSegments.length - 1];
+  }
+  return engine ? engine.peekNextSegment() : null;
+}
+
 function startBroadcast() {
   if (!engine) return;
   isTunedIn = true;
   playedSegments = [];
   forwardSegments = [];
+  stopBackgroundDeck(null);
   const seg = getNextBroadcastSegment();
   if (seg) {
     playSegment(seg);
   }
 }
 
-function advanceToNextSegment(seekOffset = null) {
+function advanceToNextSegment({ seekOffset = null, overlap = false } = {}) {
   if (!engine) return;
-  if (currentSegment) {
-    playedSegments.push(currentSegment);
+  const outgoingDeck = activeDeck;
+  const outgoingSeg = currentSegment;
+
+  if (outgoingSeg) {
+    playedSegments.push(outgoingSeg);
     if (playedSegments.length > 30) playedSegments.shift();
   }
   const seg = getNextBroadcastSegment();
-  if (seg) {
-    playSegment(seg, seekOffset);
+  if (!seg) return;
+
+  if (overlap && canOverlap() && outgoingSeg) {
+    if (outgoingSeg.type === 'track' && seg.type === 'dj') {
+      // Duck outgoing song smoothly underneath the DJ outro/ident
+      rampVolume(outgoingDeck, 0.22, 750);
+      playSegment(seg, { seekOffset, overlapFrom: outgoingDeck, fadeInUnderDj: false });
+      return;
+    }
+    if (outgoingSeg.type === 'dj' && seg.type === 'track') {
+      // Bring new song in softly underneath the tail of the DJ intro/ident
+      playSegment(seg, { seekOffset, overlapFrom: outgoingDeck, fadeInUnderDj: true });
+      return;
+    }
+    if (outgoingSeg.type === 'dj' && seg.type === 'dj') {
+      playSegment(seg, { seekOffset, overlapFrom: outgoingDeck, fadeInUnderDj: false });
+      return;
+    }
   }
+
+  playSegment(seg, { seekOffset });
 }
 
 function skipSegment() {
@@ -357,13 +571,15 @@ function skipSegment() {
     startBroadcast();
     return;
   }
-  advanceToNextSegment();
+  stopBackgroundDeck(null);
+  advanceToNextSegment({ overlap: false });
 }
 
 function seekRelative(deltaSec) {
   if (!isTunedIn || !currentSegment) return;
-  const dur = Number.isFinite(els.audio.duration) ? els.audio.duration : currentSegment.duration || 0;
-  const cur = els.audio.currentTime || 0;
+  stopBackgroundDeck(activeDeck);
+  const dur = Number.isFinite(activeDeck.duration) ? activeDeck.duration : currentSegment.duration || 0;
+  const cur = activeDeck.currentTime || 0;
   const target = cur + deltaSec;
 
   if (target < 0) {
@@ -372,9 +588,10 @@ function seekRelative(deltaSec) {
       forwardSegments.push(currentSegment);
       const prevDur = prevSeg.duration || 0;
       const prevTarget = Math.max(0, prevDur + target);
-      playSegment(prevSeg, prevTarget);
+      stopBackgroundDeck(null);
+      playSegment(prevSeg, { seekOffset: prevTarget });
     } else {
-      els.audio.currentTime = 0;
+      activeDeck.currentTime = 0;
       scrobbleState.lastTimeUpdate = 0;
       updateProgressUI();
       updateMediaSessionPosition();
@@ -384,12 +601,14 @@ function seekRelative(deltaSec) {
 
   if (dur > 0 && target >= dur) {
     const overflow = target - dur;
-    advanceToNextSegment(overflow);
+    stopBackgroundDeck(null);
+    advanceToNextSegment({ seekOffset: overflow, overlap: false });
     return;
   }
 
-  els.audio.currentTime = Math.max(0, Math.min(dur - 0.25, target));
-  scrobbleState.lastTimeUpdate = els.audio.currentTime;
+  overlapTriggered = false;
+  activeDeck.currentTime = Math.max(0, Math.min(dur - 0.25, target));
+  scrobbleState.lastTimeUpdate = activeDeck.currentTime;
   updateProgressUI();
   updateMediaSessionPosition();
 }
@@ -402,13 +621,13 @@ function updatePlayButtonUI(playing) {
 
   if (!playing) {
     els.onAirLamp.dataset.state = 'standby';
-    els.lampText.textContent = isTunedIn ? 'PAUSED' : 'STANDBY';
+    els.lampText.textContent = isTunedIn ? 'Paused' : 'Standby';
   } else if (currentSegment?.type === 'dj') {
     els.onAirLamp.dataset.state = 'dj';
-    els.lampText.textContent = 'ON MIC';
+    els.lampText.textContent = 'On Mic';
   } else {
     els.onAirLamp.dataset.state = 'live';
-    els.lampText.textContent = 'ON AIR';
+    els.lampText.textContent = 'On Air';
   }
 
   if ('mediaSession' in navigator) {
@@ -440,17 +659,17 @@ function renderTranscriptPanel() {
     return;
   }
   els.transcriptPanel.hidden = false;
-  els.transcriptSpeaker.textContent = currentSegment.title || 'ON MIC';
+  els.transcriptSpeaker.textContent = currentSegment.title || 'On Mic';
   const kindLabels = {
-    welcome: 'WELCOME',
-    songIntro: 'TRACK INTRO',
-    songOutro: 'TRACK OUTRO',
-    genericIntro: 'DJ BREAK',
-    genericOutro: 'DJ BREAK',
-    ident: 'STATION IDENT',
-    timeLine: currentSegment.timeOfDay ? `${currentSegment.timeOfDay.toUpperCase()} LINE` : 'DJ LINE',
+    welcome: 'Welcome',
+    songIntro: 'Track Intro',
+    songOutro: 'Track Outro',
+    genericIntro: 'DJ Break',
+    genericOutro: 'DJ Break',
+    ident: 'Station Ident',
+    timeLine: currentSegment.timeOfDay ? `${currentSegment.timeOfDay} line` : 'DJ Line',
   };
-  els.transcriptTag.textContent = kindLabels[currentSegment.kind] || 'LIVE TRANSCRIPT';
+  els.transcriptTag.textContent = kindLabels[currentSegment.kind] || 'Transcript';
   els.transcriptBody.textContent = text;
 }
 
@@ -488,12 +707,12 @@ function renderNowPlaying() {
   els.reqPill.hidden = !currentSegment.isRequested;
   renderLfmPill();
   renderTranscriptPanel();
-  updatePlayButtonUI(!els.audio.paused);
+  updatePlayButtonUI(!activeDeck.paused);
 }
 
 function updateProgressUI() {
-  const cur = els.audio.currentTime || 0;
-  const dur = Number.isFinite(els.audio.duration) ? els.audio.duration : currentSegment?.duration || 0;
+  const cur = activeDeck.currentTime || 0;
+  const dur = Number.isFinite(activeDeck.duration) ? activeDeck.duration : currentSegment?.duration || 0;
   const pct = dur > 0 ? Math.max(0, Math.min(100, (cur / dur) * 100)) : 0;
 
   els.progressFill.style.width = `${pct}%`;
@@ -504,8 +723,20 @@ function updateProgressUI() {
 }
 
 // --- History & Request Early ---
+function renderRecentControls() {
+  const count = engine ? engine.recentTrackIds.length : 0;
+  els.btnSkipRecent.textContent = prefs.skipRecent
+    ? `Skip Recent (${count})`
+    : `Remembered (${count})`;
+  els.btnSkipRecent.classList.toggle('active', prefs.skipRecent);
+  els.btnSkipRecent.setAttribute('aria-pressed', String(prefs.skipRecent));
+  els.btnClearHistory.hidden = count === 0;
+}
+
 function renderHistory() {
   if (!engine) return;
+  renderRecentControls();
+
   const nextTrack = engine.peekNextTrack();
   if (engine.requestQueue.length > 0 && nextTrack) {
     els.upNextRow.hidden = false;
@@ -626,6 +857,7 @@ function renderPrefsUI() {
 
   els.toggleTranscripts.checked = prefs.showTranscripts;
   renderTranscriptPanel();
+  renderRecentControls();
 }
 
 function renderLastFmSettings() {
@@ -643,7 +875,7 @@ function renderLastFmSettings() {
   const hasSession = Boolean(lastfm.config.sk);
   const hasKeys = lastfm.isConfigured();
 
-  els.btnLfmConnect.textContent = hasSession ? 'Reconnect Last.fm' : 'Save & Connect Last.fm';
+  els.btnLfmConnect.textContent = hasSession ? 'Reconnect Last.fm' : 'Save & Connect';
   els.btnLfmDisconnect.hidden = !hasSession;
   els.btnLfmClear.hidden = !hasKeys && !hasSession;
   els.lfmEnabledRow.hidden = !hasSession;
@@ -687,14 +919,21 @@ async function loadStation(stationId, autoPlay = false) {
   const resp = await fetch(station.manifest, { cache: 'no-cache' });
   currentManifest = await resp.json();
 
+  const savedHist = loadStationHistory(station.id);
   engine = new RadioEngine(currentManifest, {
     djFrequency: prefs.djFrequency,
-    naturalFlow: prefs.naturalFlow,
+    skipRecent: prefs.skipRecent,
+    initialRecentIds: savedHist.recentTrackIds,
+    initialHistory: savedHist.history,
   });
+
   currentSegment = null;
+  playedSegments = [];
+  forwardSegments = [];
+  overlapTriggered = false;
   isTunedIn = false;
-  els.audio.pause();
-  els.audio.removeAttribute('src');
+  pauseAllDecks();
+  activeDeck = els.audio;
   els.audioStatus.textContent = '';
 
   renderNowPlaying();
@@ -707,74 +946,113 @@ async function loadStation(stationId, autoPlay = false) {
   }
 }
 
-// --- Audio Events ---
-els.audio.addEventListener('playing', () => {
-  els.audioStatus.textContent = '';
-  updatePlayButtonUI(true);
-  updateMediaSessionPosition();
-});
+// --- Dual-Deck Audio Events ---
+function bindDeckEvents(deck) {
+  if (!deck) return;
 
-els.audio.addEventListener('pause', () => {
-  updatePlayButtonUI(false);
-});
+  deck.addEventListener('playing', () => {
+    if (deck !== activeDeck) return;
+    els.audioStatus.textContent = '';
+    updatePlayButtonUI(true);
+    updateMediaSessionPosition();
+  });
 
-els.audio.addEventListener('waiting', () => {
-  if (isTunedIn) els.audioStatus.textContent = 'Buffering...';
-});
+  deck.addEventListener('pause', () => {
+    if (deck !== activeDeck) return;
+    updatePlayButtonUI(false);
+  });
 
-els.audio.addEventListener('loadedmetadata', () => {
-  if (pendingSeekOffset !== null && Number.isFinite(els.audio.duration) && els.audio.duration > 0) {
-    const clamped = Math.max(0, Math.min(els.audio.duration - 0.25, pendingSeekOffset));
-    els.audio.currentTime = clamped;
-    scrobbleState.lastTimeUpdate = clamped;
-    pendingSeekOffset = null;
-  }
-  updateProgressUI();
-  updateMediaSessionPosition();
-});
+  deck.addEventListener('waiting', () => {
+    if (deck === activeDeck && isTunedIn) els.audioStatus.textContent = 'Buffering...';
+  });
 
-els.audio.addEventListener('timeupdate', () => {
-  if (!isSeeking) updateProgressUI();
-
-  // Last.fm Scrobble check (music tracks only, at 50% or 4 minutes)
-  if (
-    currentSegment?.type === 'track' &&
-    lastfm.isConnected() &&
-    !scrobbleState.scrobbled &&
-    !els.audio.paused
-  ) {
-    const cur = els.audio.currentTime || 0;
-    const dur = Number.isFinite(els.audio.duration) ? els.audio.duration : currentSegment.duration || 0;
-    const delta = cur - scrobbleState.lastTimeUpdate;
-    if (delta > 0 && delta < 3.5) {
-      scrobbleState.accumulatedSec += delta;
+  deck.addEventListener('loadedmetadata', () => {
+    if (deck !== activeDeck) return;
+    if (pendingSeekOffset !== null && Number.isFinite(deck.duration) && deck.duration > 0) {
+      const clamped = Math.max(0, Math.min(deck.duration - 0.25, pendingSeekOffset));
+      deck.currentTime = clamped;
+      scrobbleState.lastTimeUpdate = clamped;
+      pendingSeekOffset = null;
     }
-    scrobbleState.lastTimeUpdate = cur;
+    updateProgressUI();
+    updateMediaSessionPosition();
+  });
 
-    const threshold = Math.min(dur * 0.5, 240);
-    if (dur >= 30 && scrobbleState.accumulatedSec >= threshold) {
-      scrobbleState.scrobbled = true;
-      renderLfmPill('Scrobbled');
-      lastfm.scrobble(currentSegment.track, scrobbleState.startedAtSec);
+  deck.addEventListener('timeupdate', () => {
+    if (deck !== activeDeck) return;
+    if (!isSeeking) updateProgressUI();
+
+    const cur = deck.currentTime || 0;
+    const dur = Number.isFinite(deck.duration) ? deck.duration : currentSegment?.duration || 0;
+
+    // Last.fm Scrobble check (music tracks only, at 50% or 4 minutes)
+    if (
+      currentSegment?.type === 'track' &&
+      lastfm.isConnected() &&
+      !scrobbleState.scrobbled &&
+      !deck.paused
+    ) {
+      const delta = cur - scrobbleState.lastTimeUpdate;
+      if (delta > 0 && delta < 3.5) {
+        scrobbleState.accumulatedSec += delta;
+      }
+      scrobbleState.lastTimeUpdate = cur;
+
+      const threshold = Math.min(dur * 0.5, 240);
+      if (dur >= 30 && scrobbleState.accumulatedSec >= threshold) {
+        scrobbleState.scrobbled = true;
+        renderLfmPill('Scrobbled');
+        lastfm.scrobble(currentSegment.track, scrobbleState.startedAtSec);
+      }
     }
-  }
-});
 
-els.audio.addEventListener('ended', () => {
-  if (isTunedIn) {
-    advanceToNextSegment();
-  }
-});
+    // Natural Radio Overlap / Voice-Tracking (Mac / Desktop when not on AirPlay)
+    if (isTunedIn && !deck.paused && !overlapTriggered && canOverlap() && dur > 0) {
+      const remaining = dur - cur;
+      const nextSeg = peekNextBroadcastSegment();
+      if (!nextSeg) return;
 
-els.audio.addEventListener('error', () => {
-  if (!isTunedIn) return;
-  els.audioStatus.textContent = 'Signal drop — advancing...';
-  setTimeout(() => {
-    if (isTunedIn && els.audio.error) {
-      advanceToNextSegment();
+      let leadSec = 0;
+      if (currentSegment?.type === 'track' && nextSeg.type === 'dj' && cur > 5) {
+        leadSec = 3.2; // DJ outro / ident starts talking over final 3.2s of track
+      } else if (currentSegment?.type === 'dj' && nextSeg.type === 'track' && dur >= 3.2) {
+        leadSec = 2.3; // Incoming song fades in underneath last 2.3s of DJ intro
+      } else if (currentSegment?.type === 'dj' && nextSeg.type === 'dj' && dur >= 1.5) {
+        leadSec = 0.35; // Tight radio board segue between consecutive DJ clips
+      }
+
+      if (leadSec > 0 && remaining <= leadSec && remaining > 0.15) {
+        overlapTriggered = true;
+        advanceToNextSegment({ overlap: true });
+      }
     }
-  }, 900);
-});
+  });
+
+  deck.addEventListener('ended', () => {
+    if (deck !== activeDeck) {
+      // Background outgoing track finished fading underneath DJ
+      cancelRamp(deck);
+      deck.volume = 1;
+      return;
+    }
+    if (isTunedIn && !overlapTriggered) {
+      advanceToNextSegment({ overlap: false });
+    }
+  });
+
+  deck.addEventListener('error', () => {
+    if (deck !== activeDeck || !isTunedIn) return;
+    els.audioStatus.textContent = 'Signal drop — advancing...';
+    setTimeout(() => {
+      if (deck === activeDeck && isTunedIn && deck.error) {
+        advanceToNextSegment({ overlap: false });
+      }
+    }, 900);
+  });
+}
+
+bindDeckEvents(els.audio);
+bindDeckEvents(els.djAudio);
 
 // --- UI Event Listeners ---
 els.btnPlay.addEventListener('click', () => {
@@ -782,10 +1060,10 @@ els.btnPlay.addEventListener('click', () => {
     startBroadcast();
     return;
   }
-  if (els.audio.paused) {
-    els.audio.play().catch(() => {});
+  if (activeDeck.paused) {
+    activeDeck.play().catch(() => {});
   } else {
-    els.audio.pause();
+    pauseAllDecks();
   }
 });
 
@@ -793,13 +1071,13 @@ els.btnBack10.addEventListener('click', () => seekRelative(-10));
 els.btnFwd10.addEventListener('click', () => seekRelative(10));
 els.btnSkip.addEventListener('click', () => skipSegment());
 
-// Tap & drag progress bar seeking
 function seekFromClientX(clientX) {
-  if (!isTunedIn || !Number.isFinite(els.audio.duration) || els.audio.duration <= 0) return;
+  if (!isTunedIn || !Number.isFinite(activeDeck.duration) || activeDeck.duration <= 0) return;
   const rect = els.progressTrack.getBoundingClientRect();
   const ratio = Math.max(0, Math.min(1, (clientX - rect.left) / rect.width));
-  els.audio.currentTime = ratio * els.audio.duration;
-  scrobbleState.lastTimeUpdate = els.audio.currentTime;
+  overlapTriggered = false;
+  activeDeck.currentTime = ratio * activeDeck.duration;
+  scrobbleState.lastTimeUpdate = activeDeck.currentTime;
   updateProgressUI();
   updateMediaSessionPosition();
 }
@@ -847,6 +1125,26 @@ els.tabBtns.forEach((btn) => {
       renderCrate();
     }
   });
+});
+
+// Recent memory controls
+els.btnSkipRecent.addEventListener('click', () => {
+  savePrefs({ skipRecent: !prefs.skipRecent });
+  engine?.setSkipRecent(prefs.skipRecent);
+  renderRecentControls();
+  showToast(
+    prefs.skipRecent
+      ? 'Skipping already-played songs first'
+      : 'Full shuffle (may replay recent songs)'
+  );
+});
+
+els.btnClearHistory.addEventListener('click', () => {
+  if (!engine || !currentStation) return;
+  engine.clearHistory();
+  saveStationHistory(currentStation.id, { recentTrackIds: [], history: [] });
+  renderHistory();
+  showToast('Cleared listening history for this station');
 });
 
 // Station switcher
@@ -935,6 +1233,7 @@ els.toggleLfmEnabled.addEventListener('change', () => {
 
 els.btnCopySync.addEventListener('click', copySyncLink);
 
+// --- AirPlay / HomePod Reliability ---
 function setupAirPlay() {
   if (!els.btnAirplay) return;
   const audio = els.audio;
@@ -961,7 +1260,17 @@ function setupAirPlay() {
     });
 
     const syncWireless = () => {
-      els.btnAirplay.classList.toggle('active', Boolean(audio.webkitCurrentPlaybackTargetIsWireless));
+      const wireless = Boolean(audio.webkitCurrentPlaybackTargetIsWireless);
+      els.btnAirplay.classList.toggle('active', wireless);
+      if (wireless) {
+        // Keep HomePod AirPlay strictly on single #radio-audio deck so AirPlay 2 never breaks/greys out
+        stopBackgroundDeck(els.audio);
+        if (activeDeck !== els.audio && currentSegment) {
+          const pos = activeDeck.currentTime || 0;
+          activeDeck = els.audio;
+          playSegment(currentSegment, { seekOffset: pos });
+        }
+      }
     };
     audio.addEventListener('webkitcurrentplaybacktargetiswirelesschanged', syncWireless);
     syncWireless();

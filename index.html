@@ -18,11 +18,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="styles.css?v=9" />
+  <link rel="stylesheet" href="styles.css?v=10" />
 </head>
 <body>
-  <!-- Single persistent audio element for iPhone Safari Lock Screen & background reliability -->
+  <!-- Persistent audio elements: #radio-audio for music/AirPlay/Lock Screen, #dj-audio for overlapping DJ voice-tracking -->
   <audio id="radio-audio" playsinline preload="auto" x-webkit-airplay="allow"></audio>
+  <audio id="dj-audio" playsinline preload="auto" x-webkit-airplay="allow"></audio>
 
   <div class="chassis-shell">
     <main class="receiver" aria-label="HarboFM Radio Receiver">
@@ -136,6 +137,10 @@
 
       <!-- Panel 1: Recently Played -->
       <section class="tab-panel active" id="panel-tuner" role="tabpanel" aria-labelledby="tab-tuner">
+        <div class="recent-controls">
+          <button type="button" class="chip-btn active" id="btn-skip-recent" aria-pressed="true">Skip Recent (0)</button>
+          <button type="button" class="text-btn" id="btn-clear-history">Reset</button>
+        </div>
         <div class="panel-heading-row" id="up-next-row" hidden>
           <span class="panel-hint" id="up-next-hint"></span>
         </div>
@@ -239,6 +244,6 @@
     <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
   </div>
 
-  <script type="module" src="js/app.js?v=9"></script>
+  <script type="module" src="js/app.js?v=10"></script>
 </body>
 </html>

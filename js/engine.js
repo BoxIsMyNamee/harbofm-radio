@@ -64,7 +64,7 @@ export class RadioEngine {
   constructor(manifest, options = {}) {
     this.manifest = manifest;
     this.djFrequency = options.djFrequency || 'radio'; // 'light' | 'radio' | 'heavy'
-    this.naturalFlow = Boolean(options.naturalFlow);
+    this.skipRecent = options.skipRecent !== false;
     this.trackMap = new Map(manifest.tracks.map((t) => [t.id, t]));
 
     this.trackBag = new ShuffleBag(manifest.tracks);
@@ -103,8 +103,10 @@ export class RadioEngine {
 
     this.requestQueue = []; // array of trackIds
     this.pendingSegments = []; // upcoming audio segments ready to play
-    this.recentTrackIds = []; // last few played trackIds to prevent repeats
-    this.history = []; // played music tracks
+    this.recentTrackIds = Array.isArray(options.initialRecentIds)
+      ? options.initialRecentIds.filter((id) => this.trackMap.has(id))
+      : [];
+    this.history = Array.isArray(options.initialHistory) ? [...options.initialHistory] : [];
     this.hasWelcomed = false;
     this.lastTrack = null;
     this.lastWasRequested = false;
@@ -118,8 +120,13 @@ export class RadioEngine {
     }
   }
 
-  setNaturalFlow(enabled) {
-    this.naturalFlow = Boolean(enabled);
+  setSkipRecent(enabled) {
+    this.skipRecent = Boolean(enabled);
+  }
+
+  clearHistory() {
+    this.recentTrackIds = [];
+    this.history = [];
   }
 
   addRequest(trackId) {
@@ -202,7 +209,11 @@ export class RadioEngine {
         return { track, isRequested: true };
       }
     }
-    const exclude = new Set(this.recentTrackIds.slice(-6));
+    const maxExclude = Math.max(1, this.manifest.tracks.length - 1);
+    const excludeList = this.skipRecent
+      ? this.recentTrackIds.slice(-maxExclude)
+      : this.recentTrackIds.slice(-6);
+    const exclude = new Set(excludeList);
     const track = this.trackBag.next(exclude);
     return { track, isRequested: false };
   }
@@ -332,6 +343,14 @@ export class RadioEngine {
     return segments;
   }
 
+  peekNextSegment() {
+    if (this.pendingSegments.length === 0) {
+      const block = this.planNextBlock();
+      this.pendingSegments.push(...block);
+    }
+    return this.pendingSegments[0] || null;
+  }
+
   nextSegment() {
     if (this.pendingSegments.length === 0) {
       const block = this.planNextBlock();
@@ -342,16 +361,17 @@ export class RadioEngine {
       this.lastTrack = seg.track;
       this.lastWasRequested = Boolean(seg.isRequested);
       this.recentTrackIds.push(seg.track.id);
-      if (this.recentTrackIds.length > 20) this.recentTrackIds.shift();
+      if (this.recentTrackIds.length > 60) this.recentTrackIds.shift();
       this.tracksSinceIdent += 1;
       this.tracksSinceTimeLine += 1;
       this.history.unshift({
+        id: seg.track.id,
         artist: seg.track.artist,
         title: seg.track.title,
         isRequested: seg.isRequested,
-        playedAt: new Date(),
+        playedAt: new Date().toISOString(),
       });
-      if (this.history.length > 15) this.history.pop();
+      if (this.history.length > 30) this.history.pop();
     }
     return seg;
   }
