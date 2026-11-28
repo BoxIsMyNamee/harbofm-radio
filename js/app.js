@@ -1,5 +1,5 @@
-import { RadioEngine } from './engine.js?v=10';
-import { LastFmClient } from './lastfm.js?v=10';
+import { RadioEngine } from './engine.js?v=11';
+import { LastFmClient } from './lastfm.js?v=11';
 
 const PREFS_KEY = 'harbofm_prefs_v1';
 const HISTORY_KEY = 'harbofm_history_v1';
@@ -441,10 +441,13 @@ function pauseAllDecks() {
 function playSegment(seg, { seekOffset = null, overlapFrom = null, fadeInUnderDj = false } = {}) {
   if (!seg) return;
 
-  // Choose target deck: always use #radio-audio on iOS / AirPlay / music tracks; use alternate deck for smooth desktop overlaps
+  // Always keep music tracks on #radio-audio (the AirPlay & MediaSession owner); use #dj-audio only for desktop DJ overlaps
   let targetDeck = els.audio;
   if (overlapFrom && canOverlap()) {
-    targetDeck = getOtherDeck(overlapFrom);
+    targetDeck = seg.type === 'track' ? els.audio : getOtherDeck(overlapFrom);
+    if (targetDeck === overlapFrom) {
+      targetDeck = getOtherDeck(overlapFrom);
+    }
   } else {
     stopBackgroundDeck(els.audio);
     targetDeck = els.audio;
@@ -456,7 +459,6 @@ function playSegment(seg, { seekOffset = null, overlapFrom = null, fadeInUnderDj
   pendingSeekOffset = seekOffset;
   resetScrobbleState(seg);
 
-  clearMediaSessionPosition();
   cancelRamp(targetDeck);
 
   if (fadeInUnderDj && canOverlap()) {
@@ -466,7 +468,6 @@ function playSegment(seg, { seekOffset = null, overlapFrom = null, fadeInUnderDj
   }
 
   targetDeck.src = seg.file;
-  targetDeck.load();
   const playPromise = targetDeck.play();
 
   if (fadeInUnderDj && canOverlap()) {
@@ -954,6 +955,7 @@ function bindDeckEvents(deck) {
     if (deck !== activeDeck) return;
     els.audioStatus.textContent = '';
     updatePlayButtonUI(true);
+    updateMediaSessionMetadata(currentSegment);
     updateMediaSessionPosition();
   });
 
@@ -975,6 +977,7 @@ function bindDeckEvents(deck) {
       pendingSeekOffset = null;
     }
     updateProgressUI();
+    updateMediaSessionMetadata(currentSegment);
     updateMediaSessionPosition();
   });
 

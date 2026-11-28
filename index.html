@@ -18,12 +18,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="styles.css?v=10" />
+  <link rel="stylesheet" href="styles.css?v=11" />
 </head>
 <body>
-  <!-- Persistent audio elements: #radio-audio for music/AirPlay/Lock Screen, #dj-audio for overlapping DJ voice-tracking -->
+  <!-- Persistent audio elements: #radio-audio owns AirPlay & MediaSession; #dj-audio handles desktop DJ voice-tracking -->
   <audio id="radio-audio" playsinline preload="auto" x-webkit-airplay="allow"></audio>
-  <audio id="dj-audio" playsinline preload="auto" x-webkit-airplay="allow"></audio>
+  <audio id="dj-audio" playsinline preload="auto" x-webkit-airplay="deny"></audio>
 
   <div class="chassis-shell">
     <main class="receiver" aria-label="HarboFM Radio Receiver">
@@ -244,6 +244,6 @@
     <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
   </div>
 
-  <script type="module" src="js/app.js?v=10"></script>
+  <script type="module" src="js/app.js?v=11"></script>
 </body>
 </html>
