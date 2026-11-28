@@ -100,6 +100,37 @@ html, body {
   color: var(--accent);
 }
 
+.top-bar-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.airplay-btn {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: var(--ink-secondary);
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.airplay-btn:hover {
+  color: var(--ink-primary);
+  background: rgba(242, 239, 247, 0.06);
+}
+
+.airplay-btn.active {
+  color: var(--accent);
+  background: var(--accent-dim);
+}
+
 .on-air-lamp {
   display: inline-flex;
   align-items: center;

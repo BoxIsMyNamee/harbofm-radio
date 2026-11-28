@@ -1,5 +1,5 @@
-import { RadioEngine } from './engine.js?v=7';
-import { LastFmClient } from './lastfm.js?v=7';
+import { RadioEngine } from './engine.js?v=8';
+import { LastFmClient } from './lastfm.js?v=8';
 
 const PREFS_KEY = 'harbofm_prefs_v1';
 
@@ -8,6 +8,7 @@ const els = {
   onAirLamp: document.getElementById('on-air-lamp'),
   lampText: document.getElementById('lamp-text'),
   freqReadout: document.getElementById('freq-readout'),
+  btnAirplay: document.getElementById('btn-airplay'),
   stationSwitcher: document.getElementById('station-switcher'),
 
   segmentBadge: document.getElementById('segment-badge'),
@@ -934,10 +935,48 @@ els.toggleLfmEnabled.addEventListener('change', () => {
 
 els.btnCopySync.addEventListener('click', copySyncLink);
 
+function setupAirPlay() {
+  if (!els.btnAirplay) return;
+  const audio = els.audio;
+
+  if (typeof audio.webkitShowPlaybackTargetPicker === 'function') {
+    els.btnAirplay.hidden = false;
+
+    audio.addEventListener('webkitplaybacktargetavailabilitychanged', (e) => {
+      if (e.availability === 'available') {
+        els.btnAirplay.hidden = false;
+      }
+    });
+
+    const syncWireless = () => {
+      els.btnAirplay.classList.toggle('active', Boolean(audio.webkitCurrentPlaybackTargetIsWireless));
+    };
+    audio.addEventListener('webkitcurrentplaybacktargetiswirelesschanged', syncWireless);
+    syncWireless();
+
+    els.btnAirplay.addEventListener('click', () => {
+      try {
+        audio.webkitShowPlaybackTargetPicker();
+      } catch (err) {
+        console.warn('AirPlay picker failed:', err);
+      }
+    });
+    return;
+  }
+
+  if (audio.remote && typeof audio.remote.prompt === 'function') {
+    els.btnAirplay.hidden = false;
+    els.btnAirplay.addEventListener('click', () => {
+      audio.remote.prompt().catch(() => {});
+    });
+  }
+}
+
 // --- Boot ---
 async function init() {
   checkImportSyncHash();
   setupMediaSessionHandlers();
+  setupAirPlay();
   renderPrefsUI();
   renderLastFmSettings();
 
