@@ -1,5 +1,5 @@
-import { RadioEngine } from './engine.js?v=6';
-import { LastFmClient } from './lastfm.js?v=6';
+import { RadioEngine } from './engine.js?v=7';
+import { LastFmClient } from './lastfm.js?v=7';
 
 const PREFS_KEY = 'harbofm_prefs_v1';
 
@@ -59,7 +59,6 @@ const els = {
 
   segBtns: Array.from(document.querySelectorAll('.seg-btn')),
   toggleTranscripts: document.getElementById('toggle-transcripts'),
-  toggleNaturalFlow: document.getElementById('toggle-natural-flow'),
 
   lfmStatusBadge: document.getElementById('lfm-status-badge'),
   lfmApiKey: document.getElementById('lfm-api-key'),
@@ -625,7 +624,6 @@ function renderPrefsUI() {
   });
 
   els.toggleTranscripts.checked = prefs.showTranscripts;
-  els.toggleNaturalFlow.checked = prefs.naturalFlow;
   renderTranscriptPanel();
 }
 
@@ -905,11 +903,6 @@ els.segBtns.forEach((btn) => {
 els.toggleTranscripts.addEventListener('change', () => {
   savePrefs({ showTranscripts: els.toggleTranscripts.checked });
   renderPrefsUI();
-});
-
-els.toggleNaturalFlow.addEventListener('change', () => {
-  savePrefs({ naturalFlow: els.toggleNaturalFlow.checked });
-  engine?.setNaturalFlow(prefs.naturalFlow);
 });
 
 els.btnLfmConnect.addEventListener('click', () => {

@@ -214,6 +214,8 @@ export class RadioEngine {
 
     const nextIntroBag = this.songIntroBags.get(nextTrack.id);
 
+    const isHeavy = this.djFrequency === 'heavy';
+
     // 1. First tune-in welcome (Harrison & Victoria)
     if (!this.hasWelcomed) {
       this.hasWelcomed = true;
@@ -221,7 +223,7 @@ export class RadioEngine {
       if (welcome) {
         segments.push(this.makeDjSegment(welcome, 'welcome'));
       }
-      if (nextIntroBag && (!this.naturalFlow || isRequested || Math.random() < 0.65)) {
+      if (nextIntroBag && (isHeavy || isRequested || (this.djFrequency === 'radio' && Math.random() < 0.6))) {
         const intro = nextIntroBag.next();
         if (intro) segments.push(this.makeDjSegment(intro, 'songIntro'));
       }
@@ -232,39 +234,39 @@ export class RadioEngine {
     // 2. Between-track transition based on DJ Frequency
     const prevTrack = this.lastTrack;
     const prevOutroBag = prevTrack ? this.songOutroBags.get(prevTrack.id) : null;
-    const mustOutro = this.lastWasRequested && Boolean(prevOutroBag);
+    const mustOutro = (isHeavy || this.lastWasRequested) && Boolean(prevOutroBag);
 
     const cfg = {
       light: {
-        breakChance: 0.40,
-        outroChance: 0.35,
-        midChance: 0.25,
-        introChance: 0.45,
+        breakChance: 0.30,
+        outroChance: 0.25,
+        midChance: 0.20,
+        introChance: 0.35,
         maxClips: 1,
       },
       radio: {
-        breakChance: 0.85,
-        outroChance: 0.78,
+        breakChance: 0.78,
+        outroChance: 0.55,
         midChance: 0.42,
-        introChance: 0.78,
+        introChance: 0.68,
         maxClips: 3,
       },
       heavy: {
-        breakChance: 0.96,
-        outroChance: 0.92,
+        breakChance: 1.0,
+        outroChance: 1.0,
         midChance: 0.72,
-        introChance: 0.92,
+        introChance: 1.0,
         maxClips: 3,
       },
     }[this.djFrequency] || {
-      breakChance: 0.85,
-      outroChance: 0.78,
+      breakChance: 0.78,
+      outroChance: 0.55,
       midChance: 0.42,
-      introChance: 0.78,
+      introChance: 0.68,
       maxClips: 3,
     };
 
-    const mustIntro = (!this.naturalFlow || isRequested) && Boolean(nextIntroBag);
+    const mustIntro = (isHeavy || isRequested) && Boolean(nextIntroBag);
     const doBreak = mustOutro || mustIntro || Math.random() < cfg.breakChance;
 
     if (doBreak) {
