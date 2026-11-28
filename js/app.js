@@ -1,5 +1,5 @@
-import { RadioEngine } from './engine.js?v=8';
-import { LastFmClient } from './lastfm.js?v=8';
+import { RadioEngine } from './engine.js?v=9';
+import { LastFmClient } from './lastfm.js?v=9';
 
 const PREFS_KEY = 'harbofm_prefs_v1';
 
@@ -938,14 +938,26 @@ els.btnCopySync.addEventListener('click', copySyncLink);
 function setupAirPlay() {
   if (!els.btnAirplay) return;
   const audio = els.audio;
+  let webkitAvailability = 'unknown';
+
+  const ensureAudioPrimed = () => {
+    if (!audio.getAttribute('src') && currentManifest) {
+      const sample =
+        currentManifest.dj?.welcomes?.[0]?.file ||
+        currentManifest.tracks?.[0]?.file;
+      if (sample) {
+        audio.src = sample;
+        audio.load();
+      }
+    }
+  };
 
   if (typeof audio.webkitShowPlaybackTargetPicker === 'function') {
     els.btnAirplay.hidden = false;
 
     audio.addEventListener('webkitplaybacktargetavailabilitychanged', (e) => {
-      if (e.availability === 'available') {
-        els.btnAirplay.hidden = false;
-      }
+      webkitAvailability = e.availability || 'unknown';
+      els.btnAirplay.hidden = false;
     });
 
     const syncWireless = () => {
@@ -955,10 +967,15 @@ function setupAirPlay() {
     syncWireless();
 
     els.btnAirplay.addEventListener('click', () => {
+      ensureAudioPrimed();
       try {
         audio.webkitShowPlaybackTargetPicker();
+        if (webkitAvailability === 'not-available') {
+          showToast('No AirPlay devices found on this network');
+        }
       } catch (err) {
         console.warn('AirPlay picker failed:', err);
+        showToast('AirPlay picker unavailable — tap Tune In first');
       }
     });
     return;
@@ -967,7 +984,14 @@ function setupAirPlay() {
   if (audio.remote && typeof audio.remote.prompt === 'function') {
     els.btnAirplay.hidden = false;
     els.btnAirplay.addEventListener('click', () => {
-      audio.remote.prompt().catch(() => {});
+      ensureAudioPrimed();
+      audio.remote.prompt().catch((err) => {
+        if (err?.name === 'NotFoundError') {
+          showToast('No AirPlay or Cast devices found');
+        } else if (err?.name !== 'AbortError') {
+          showToast('Use macOS Control Center / Safari to switch AirPlay output');
+        }
+      });
     });
   }
 }
